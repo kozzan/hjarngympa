@@ -1440,3 +1440,13 @@ test('SITE-60: korsordshjälp keeps the title under CTR test since 2026-11-12', 
   execFileSync('python3', [path.join(ROOT, 'tools/build.py')], { cwd: ROOT, stdio: 'pipe' });
   assert.strictEqual(builtPage('verktyg/korsordshjalp').title, 'Korsordshjälp – hitta ord från längd och kända bokstäver');
 });
+
+test('kungen targets "kungen patiens" in title, H1 and description', () => {
+  execFileSync('python3', [path.join(ROOT, 'tools/build.py')], { cwd: ROOT, stdio: 'pipe' });
+  const { title, desc, h1 } = builtPage('kungen');
+  assert.match(title, /^Kungen patiens/);
+  assert.match(title, /gratis/);
+  assert.match(h1, /Kungen.*patiens/);
+  assert.match(desc, /Kungen patiens/);
+  assert.ok(title.length <= 70 && desc.length >= 70 && desc.length <= 160, `${title.length} / ${desc.length}`);
+});
