@@ -1450,3 +1450,11 @@ test('kungen targets "kungen patiens" in title, H1 and description', () => {
   assert.match(desc, /Kungen patiens/);
   assert.ok(title.length <= 70 && desc.length >= 70 && desc.length <= 160, `${title.length} / ${desc.length}`);
 });
+
+test('dagens ord answers "wordle på svenska" in the description and a section, without touching the title under test', () => {
+  execFileSync('python3', [path.join(ROOT, 'tools/build.py')], { cwd: ROOT, stdio: 'pipe' });
+  const { page, title, desc } = builtPage('dagens-ord');
+  assert.match(desc, /Wordle på svenska/);
+  assert.match(page, /<h2>Wordle på svenska<\/h2>/);
+  assert.doesNotMatch(title, /Wordle/);
+});
