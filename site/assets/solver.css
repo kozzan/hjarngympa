@@ -13,6 +13,19 @@
   padding: 0 16px;
 }
 #rack::placeholder { color: var(--muted); opacity: .6; }
+/* Korsordshjälp's two fields had no rule at all and rendered as the browser's
+   default ~13px box: under the 17px floor and the 48px tap target. */
+#pattern, #clue {
+  flex: 1; min-width: 0; height: 56px;
+  border: 2px solid var(--accent); border-radius: 10px;
+  background: var(--bg); color: var(--ink);
+  padding: 0 16px;
+}
+#pattern { font: 400 23px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+#clue { font: 400 19px/1 var(--sans); }
+#pattern::placeholder, #clue::placeholder { color: var(--muted); opacity: .6; }
+.search-card label.mono { display: block; margin: 0 0 12px; }
+.search-card .pill { margin-top: 16px; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
 .filters label {

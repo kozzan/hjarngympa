@@ -1,18 +1,25 @@
 <!--meta
 title: Korsordshjälp – hitta ord från längd och kända bokstäver
-desc: Hitta ordet i korsordet: skriv längden och bokstäverna du har, till exempel k_rs__d, så får du alla svenska ord som passar. Gratis, utan konto.
+desc: Skriv ledtråden och antal bokstäver, eller bokstäverna du har som k_rs__d, så får du svenska ord och synonymer som passar. Gratis, utan konto.
 head: <link rel="stylesheet" href="/assets/solver.css">
 priority: 1.0
 -->
 <div class="wrap cols">
   <div>
-    <h1>Korsordshjälp</h1>
-    <p class="lead">Skriv ett understreck för varje bokstav du saknar, och
-    bokstäverna du redan har på sin plats.</p>
+    <h1>Korsordshjälp: ledtråd och antal bokstäver</h1>
+    <p class="lead">Skriv ledtråden och hur många bokstäver svaret har. Vet du
+    redan några bokstäver skriver du dem på sin plats och ett understreck för
+    varje ruta du saknar.</p>
 
     <form class="card search-card" id="korsord">
-      <p class="mono">Till exempel <code>k_rs__d</code> för ett sjubokstavsord
-      som börjar på k.</p>
+      <label class="mono" for="clue">Ledtråd (frivilligt)</label>
+      <div class="rack-row">
+        <input id="clue" name="clue" type="text" inputmode="text"
+               autocomplete="off" autocapitalize="none" spellcheck="false"
+               placeholder="chef">
+      </div>
+      <p class="mono" style="margin-top:16px">Antal bokstäver, eller mönstret: <code>4</code>
+      eller <code>k_rs__d</code> för ett sjubokstavsord som börjar på k.</p>
       <div class="rack-row">
         <input id="pattern" name="pattern" type="text" inputmode="latin"
                autocomplete="off" autocapitalize="none" spellcheck="false"
@@ -27,6 +34,21 @@ priority: 1.0
     <div class="ad ad-336x280">ANNONS 336×280</div>
 
     <div class="prose" style="margin-top:48px">
+      <h2>Sök på ledtråden</h2>
+      <p>Skriv ledtrådens ord i den övre rutan och antal bokstäver i den undre,
+      till exempel <strong>boss</strong> och <code>4</code>. Du får först ord
+      som betyder samma sak eller ligger nära, sorterade med de närmaste
+      först, och bara de som har rätt längd. Har du fler bokstäver klara
+      skriver du mönstret i stället för siffran, så krymper listan.</p>
+      <p>Ledtråden får gärna vara böjd, som <strong>bossen</strong> eller
+      <strong>hundar</strong>: verktyget prövar grundformen om den böjda inte
+      finns. Står ledtråden med flera ord söker det på det sista först, eftersom
+      det oftast är huvudordet.</p>
+      <p>Synonymerna kommer från Folkets synonymlexikon och från SALDO, och de
+      hittar inte allt. I vårt eget prov med tusen vanliga ledtrådar fanns
+      svaret bland förslagen i drygt hälften av fallen. Finns inget passande
+      förslag visar verktyget i stället alla ord som passar mönstret.</p>
+
       <h2>Så skriver du mönstret</h2>
       <p>Ett tecken per ruta. Bokstäverna du redan fått fram skriver du som de
       är, och för varje tom ruta skriver du <code>_</code>. Har du ett ord på
@@ -100,9 +122,9 @@ priority: 1.0
       </ul>
 
       <h2>Krysset, kryptiskt och det som inte går att söka på</h2>
-      <p>Verktyget hjälper med <strong>mönstret</strong>, alltså rutorna. Det
-      löser inte ledtrådar. I ett vanligt svenskt kryss är det oftast nog —
-      ledtråden är en synonym och mönstret avgör vilken.</p>
+      <p>I ett vanligt svenskt kryss är ledtråden oftast en synonym, och då
+      räcker ledtrådssökningen tillsammans med mönstret. Gåtlika ledtrådar,
+      där svaret är en ordlek, går däremot inte att slå upp.</p>
       <p>I ett <strong>kryptiskt</strong> korsord är ledtråden själva pusslet:
       den innehåller en definition och en instruktion, ofta ett anagram eller
       en dold förkortning. Där får du fram kandidaterna här och avgör själv
@@ -116,6 +138,9 @@ priority: 1.0
       ord på fem bokstäver.</p>
 
       <h2>Vanliga frågor</h2>
+      <h3>Kan jag söka på ledtråd och antal bokstäver?</h3>
+      <p>Ja. Skriv ledtråden i den övre rutan och antal bokstäver, till exempel
+      <code>5</code>, i den undre. Du får synonymer med just den längden.</p>
       <h3>Hur skriver jag en okänd ruta?</h3>
       <p>Med <code>_</code>, <code>?</code>, <code>.</code> eller mellanslag —
       alla fyra fungerar. Ett tecken per ruta.</p>
