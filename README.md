@@ -53,6 +53,19 @@ curl -O https://svn.spraakbanken.gu.se/sb-arkiv/pub/lexikon/kelly/kelly.xml
 python3 tools/build-wordlist.py saldom.xml kelly.xml site/data/
 ```
 
+The korsordshjälp clue index (`site/data/syn/`, 524 files, ~39 MB, one per
+two-letter clue prefix) is built from SALDO's sense relations and Folkets
+synonymlexikon:
+
+```bash
+curl -O https://svn.spraakbanken.gu.se/sb-arkiv/pub/lmf/saldo/saldo.xml
+curl -O https://folkets-lexikon.csc.kth.se/lexikon/synpairs.xml
+python3 tools/build-synonyms.py saldo.xml synpairs.xml site/data/syn/
+```
+
+Synlex's licence requires its copyright notice on every copy: it is in each
+file's `notice` field and on `/om/`. Keep both.
+
 | File | Size | Used by |
 |---|---|---|
 | `words.txt` | 740k forms, 8.6 MB | nothing yet (future korsordshjälp) |

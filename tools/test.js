@@ -724,6 +724,48 @@ test('korsord: case and surrounding space do not change the result', () => {
   assert.deepStrictEqual(Kors.search(['hus'], '  H_S  ').shown, ['hus']);
 });
 
+test('korsord: a bare number means that many unknown letters', () => {
+  assert.strictEqual(Kors.lengthOf('5'), 5);
+  assert.deepStrictEqual(Kors.search(['kliv', 'steg', 'chef'], '4').shown, ['kliv', 'steg', 'chef']);
+  assert.ok(!Kors.isSearchable('1') && !Kors.isSearchable('16'));
+});
+
+test('korsord: a clue file name keeps å ä ö apart and stays ASCII', () => {
+  assert.strictEqual(Kors.shardName('åra'), '1r');
+  assert.strictEqual(Kors.shardName('ärm'), '2r');
+  assert.strictEqual(Kors.shardName('öde'), '3d');
+  assert.strictEqual(Kors.shardName('ostbit'), 'os');
+});
+
+test('korsord: an inflected clue falls back to its stem, the typed form first', () => {
+  const k = Kors.clueKeys('Bossen');
+  assert.strictEqual(k[0], 'bossen');
+  assert.ok(k.includes('boss'));
+  assert.ok(Kors.clueKeys('ö').length === 0, 'a stem keeps two letters');
+  assert.strictEqual(Kors.clueKeys('stor stenmassa')[0], 'stenmassa', 'the head noun goes first');
+});
+
+test('korsord: clue candidates are filtered by the pattern and the typed form wins', () => {
+  const shards = { bo: { boss: ['chef', 'skrot', 'vd', 'kapten'] }, hu: { hund: ['vovve', 'byracka'], hunda: ['fel'] } };
+  assert.deepStrictEqual(Kors.fromClue(shards, 'bossen', '4'), { key: 'boss', shown: ['chef'] });
+  assert.deepStrictEqual(Kors.fromClue(shards, 'boss', 'k_____').shown, ['kapten']);
+  assert.deepStrictEqual(Kors.fromClue(shards, 'hund', '5').shown, ['vovve']);
+  assert.deepStrictEqual(Kors.fromClue(shards, 'okänd', '4'), { key: null, shown: [] });
+});
+
+test('korsord: the clue index is shipped, named the way the page asks for it, and small per file', () => {
+  const dir = path.join(ROOT, 'dist/data/syn');
+  const files = fs.readdirSync(dir);
+  assert.ok(files.length > 400, 'one file per two-letter prefix');
+  for (const f of files) assert.match(f, /^[a-z0-9]{2}\.json$/);
+  const bo = JSON.parse(fs.readFileSync(path.join(dir, 'bo.json'), 'utf8'));
+  assert.match(bo.notice, /Viggo Kann KTH 2009/, 'Synlex licence: the copyright notice travels with the data');
+  assert.ok(bo.clues.boss.includes('chef'));
+  assert.ok(Kors.fromClue({ bo: bo.clues }, 'bossen', '4').shown.includes('chef'));
+  const biggest = Math.max(...files.map((f) => fs.statSync(path.join(dir, f)).size));
+  assert.ok(biggest < 1.5e6, `biggest clue file ${biggest} B; ~1.1 MB raw / 250 KB gz expected`);
+});
+
 test('korsord: the 8.6 MB words.txt is not deployed, only the length shards', () => {
   // The whole point of sharding. If words.txt ever lands in dist again someone
   // will fetch it, and it will be an 8.6 MB download on a phone.

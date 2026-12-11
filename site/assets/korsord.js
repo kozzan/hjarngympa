@@ -7,6 +7,7 @@
   var K = window.KorsordCore;
   var form = document.getElementById('korsord');
   var input = document.getElementById('pattern');
+  var clueIn = document.getElementById('clue');
   var listEl = document.getElementById('kresults');
   var countEl = document.getElementById('kcount');
   var live = document.getElementById('live');
@@ -34,7 +35,25 @@
     return pending[n];
   }
 
-  var shown = 0, current = { total: 0, shown: [] };
+  /* Clue files, one per two-letter prefix (site/data/syn/), cached like the shards. */
+  var clueFiles = {}, cluePending = {};
+  function loadClueFile(name) {
+    if (clueFiles[name]) return Promise.resolve(clueFiles[name]);
+    if (cluePending[name]) return cluePending[name];
+    cluePending[name] = fetch((window.BASE_PATH || '') + '/data/syn/' + name + '.json')
+      .then(function (r) { return r.ok ? r.json() : { clues: {} }; })   // no file = no clue starts that way
+      .then(function (d) { clueFiles[name] = d.clues; return d.clues; });
+    return cluePending[name];
+  }
+  function loadClue(clue) {
+    var names = [];
+    K.clueKeys(clue).forEach(function (k) {
+      var n = K.shardName(k); if (names.indexOf(n) === -1) names.push(n);
+    });
+    return Promise.all(names.map(loadClueFile)).then(function () { return clueFiles; });
+  }
+
+  var shown = 0, current = { total: 0, shown: [] }, note = '';
 
   function render(more) {
     if (!more) listEl.innerHTML = '';
@@ -52,9 +71,9 @@
     shown += slice.length;
 
     if (current.total === 0) {
-      countEl.textContent = 'Inga ord matchar det mönstret.';
+      countEl.textContent = note + 'Inga ord matchar det mönstret.';
     } else if (current.total > shown) {
-      countEl.textContent = current.total + ' träffar, visar ' + shown + '.';
+      countEl.textContent = note + current.total + ' träffar, visar ' + shown + '.';
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'pill pill-outline';
@@ -63,8 +82,8 @@
       countEl.appendChild(document.createTextNode(' '));
       countEl.appendChild(btn);
     } else {
-      countEl.textContent = current.total === 1
-        ? 'Ett ord matchar.' : current.total + ' ord matchar.';
+      countEl.textContent = note + (current.total === 1
+        ? 'Ett ord matchar.' : current.total + ' ord matchar.');
     }
     if (live) live.textContent = countEl.textContent;
   }
@@ -83,11 +102,28 @@
       return;
     }
 
+    var clue = clueIn ? clueIn.value.trim() : '';
     countEl.textContent = 'Laddar ordlistan…';
-    loadShard(n).then(function (words) {
-      current = K.search(words, pattern, Infinity);
-      shown = 0;
-      render(false);
+    (clue ? loadClue(clue) : Promise.resolve(null)).then(function (files) {
+      if (files) {
+        var c = K.fromClue(files, clue, pattern);
+        if (c.shown.length) {
+          note = 'Förslag till ”' + clue + '”: ';
+          current = { total: c.shown.length, shown: c.shown };
+          shown = 0;
+          render(false);
+          return;
+        }
+        note = (c.key ? 'Inga förslag till ”' + clue + '” har rätt längd' : 'Ledtråden ”' + clue + '” finns inte i synonymlistan') +
+               ', så här är alla ord som passar mönstret. ';
+      } else {
+        note = '';
+      }
+      return loadShard(n).then(function (words) {
+        current = K.search(words, pattern, Infinity);
+        shown = 0;
+        render(false);
+      });
     }).catch(function () {
       countEl.textContent = 'Kunde inte ladda ordlistan. Försök igen.';
     });
