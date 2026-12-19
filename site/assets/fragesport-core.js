@@ -10,7 +10,7 @@
 }(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
 
-  var EPOCH = '2026-12-21';   // quiz #1 -- set to the launch day, never move after
+  var EPOCH = '2026-12-19';   // quiz #1 -- set to the launch day, never move after
   var PER_DAY = 5;
 
   // ponytail: mulberry32 + FNV-1a duplicated from dagens-korsord-core.js;
