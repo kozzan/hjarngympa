@@ -54,6 +54,10 @@ python3 tools/build-wordlist.py saldom.xml kelly.xml site/data/
 python3 tools/build-wordlist.py --only6 saldom.xml kelly.xml site/data/   # Ordle lists only
 ```
 
+Never re-run `--only6` once Ordle is live: newer source data changes the list
+before the fixed-seed shuffle, so every past and future Ordle answer would
+move. A regeneration needs a new Ordle epoch.
+
 The korsordshjälp clue index (`site/data/syn/`, 524 files, ~39 MB, one per
 two-letter clue prefix) is built from SALDO's sense relations and Folkets
 synonymlexikon:

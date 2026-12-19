@@ -75,6 +75,8 @@ def past_words_html(answers, today, epoch=EPOCH, days=7):
     items = []
     for back in range(1, days + 1):
         d = today - datetime.timedelta(days=back)
+        if d < epoch:  # a new game has no answers from before its first day
+            break
         w = answers[(d - epoch).days % len(answers)]
         items.append(
             f'<li>{d.day} {MONTHS[d.month - 1]}: '

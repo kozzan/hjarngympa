@@ -585,6 +585,16 @@ test('ordle lists past answers exactly as the game picked them, never today', ()
   assert.match(page, /data-cols="6" data-epoch="2026-12-18"/, 'board epoch must match ORDLE_EPOCH in build.py');
 });
 
+test('ordle never lists answers from before the game existed', () => {
+  execFileSync('python3', [path.join(ROOT, 'tools/build.py')], {
+    cwd: ROOT, env: { ...process.env, TODAY: '2026-12-20' }, stdio: 'pipe',
+  });
+  const page = fs.readFileSync(path.join(ROOT, 'dist/ordle/index.html'), 'utf8');
+  const list = page.match(/<ul class="past-words">([\s\S]*?)<\/ul>/)[1];
+  assert.match(list, /18 december:/);
+  assert.doesNotMatch(list, /17 december:/);
+});
+
 test('every JSON-LD block parses and only carries absolute URLs', () => {
   // A trailing comma here is invisible until Search Console rejects the page
   // weeks later, so parse the built output with a real parser.
