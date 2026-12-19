@@ -2,10 +2,14 @@
 """Build the Swedish word lists from Språkbanken data (both CC BY 4.0).
 
     python3 tools/build-wordlist.py saldom.xml kelly.xml site/data/
+    python3 tools/build-wordlist.py --only6 saldom.xml kelly.xml site/data/
 
 Emits:
   words.txt   every playable form, for the solvers (~740k)
   words5.txt  common 5-letter answers for the daily game, frequency-ranked
+
+--only6 writes words6.txt / words6all.txt (Ordle) and nothing else, so newer
+Språkbanken data can never change a Dagens ord answer as a side effect.
 
 The two lists exist for different reasons. The solver wants maximum
 coverage: a rare inflection someone can legally play in Wordfeud must be
@@ -13,7 +17,7 @@ found. The daily game wants the opposite -- only words a normal person
 knows, or the puzzle is unfair and players leave, which is the one thing
 the whole site cannot afford.
 """
-import re, sys, os
+import random, re, sys, os
 
 SW = set("abcdefghijklmnopqrstuvwxyzåäö")
 POS_RE = re.compile(r'att="partOfSpeech" val="([^"]*)"')
@@ -66,13 +70,10 @@ def parse_kelly(path):
     return out
 
 
-def main(saldom_path, kelly_path, out_dir):
-    words, proper = parse_saldom(saldom_path)
-    kelly = parse_kelly(kelly_path)
-
+def daily_answers(kelly, words, proper, length):
     answers, seen = [], set()
     for lemma, pos, wpm in kelly:
-        if len(lemma) != 5 or not playable(lemma):
+        if len(lemma) != length or not playable(lemma):
             continue
         if pos not in ANSWER_POS or lemma in proper or lemma in seen:
             continue
@@ -83,6 +84,27 @@ def main(saldom_path, kelly_path, out_dir):
         seen.add(lemma)
         answers.append((lemma, wpm))
     answers.sort(key=lambda r: -r[1])
+    return answers
+
+
+def main6(saldom_path, kelly_path, out_dir):
+    words, proper = parse_saldom(saldom_path)
+    answers = [w for w, _ in daily_answers(parse_kelly(kelly_path), words, proper, 6)]
+    # Stored pre-shuffled (fixed seed) so the pick stays list[day % len] in
+    # both dagens-ord.js and build.py, yet tomorrow's word is not simply the
+    # next most common one. Never reseed: it would change every past answer.
+    random.Random(6).shuffle(answers)
+    valid6 = sorted(w for w in words if len(w) == 6)
+    for name, lines in (("words6.txt", answers), ("words6all.txt", valid6)):
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
+            f.write("\n".join(lines))
+    print(f"{len(valid6):>7} valid 6-letter guesses, {len(answers)} daily answers "
+          f"({len(answers)/365:.1f} years)")
+
+
+def main(saldom_path, kelly_path, out_dir):
+    words, proper = parse_saldom(saldom_path)
+    answers = daily_answers(parse_kelly(kelly_path), words, proper, 5)
 
     os.makedirs(out_dir, exist_ok=True)
     all_path = os.path.join(out_dir, "words.txt")
@@ -117,4 +139,7 @@ def main(saldom_path, kelly_path, out_dir):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    if sys.argv[1] == "--only6":
+        main6(*sys.argv[2:5])
+    else:
+        main(*sys.argv[1:4])

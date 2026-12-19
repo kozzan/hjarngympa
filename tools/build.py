@@ -63,17 +63,21 @@ def mount_ads(html):
 # the day. Only past days, in Swedish time: build time can never spoil today.
 # ponytail: the list is as fresh as the last deploy, hence the daily cron in
 # deploy.yml; each entry carries its date, so a stale build is never wrong.
-EPOCH = datetime.date(2026, 1, 1)  # must match EPOCH in dagens-ord.js
+EPOCH = datetime.date(2026, 1, 1)  # must match data-epoch on dagens-ord's board
+ORDLE_EPOCH = datetime.date(2026, 12, 18)  # must match data-epoch on ordle's board
 MONTHS = ("januari februari mars april maj juni juli augusti september "
           "oktober november december").split()
 PAST_WORDS_MARK = "<!--past-words-->"
+PAST_WORDS6_MARK = "<!--past-words-6-->"
 
 
-def past_words_html(answers, today, days=7):
+def past_words_html(answers, today, epoch=EPOCH, days=7):
     items = []
     for back in range(1, days + 1):
         d = today - datetime.timedelta(days=back)
-        w = answers[(d - EPOCH).days % len(answers)]
+        if d < epoch:  # a new game has no answers from before its first day
+            break
+        w = answers[(d - epoch).days % len(answers)]
         items.append(
             f'<li>{d.day} {MONTHS[d.month - 1]}: '
             f'<a href="https://svenska.se/?q={quote(w)}"><strong>{w.upper()}</strong></a></li>'
@@ -158,6 +162,8 @@ def main():
 
     answers = open(os.path.join(SITE, "data", "words5.txt"), encoding="utf-8").read().split()
     past_words = past_words_html(answers, today_in_sweden())
+    answers6 = open(os.path.join(SITE, "data", "words6.txt"), encoding="utf-8").read().split()
+    past_words6 = past_words_html(answers6, today_in_sweden(), ORDLE_EPOCH)
 
     pages_dir = os.path.join(SITE, "pages")
     routes = []
@@ -180,7 +186,7 @@ def main():
                 bodyclass=meta.get("bodyclass", ""),
                 head=meta.get("head", ""),
                 ogtype=meta.get("ogtype", "website"),
-                body=body.replace(PAST_WORDS_MARK, past_words),
+                body=body.replace(PAST_WORDS_MARK, past_words).replace(PAST_WORDS6_MARK, past_words6),
             )
             page = mount_ads(page)
             if BASE_PATH:
@@ -192,7 +198,7 @@ def main():
             # job is to send it somewhere else.
             if (meta.get("sitemap") or "").strip().lower() not in ("no", "false"):
                 routes.append((route, meta.get("priority", "0.7"),
-                               lastmod(src, PAST_WORDS_MARK in body)))
+                               lastmod(src, PAST_WORDS_MARK in body or PAST_WORDS6_MARK in body)))
 
     for sub in ("assets", "data"):
         src = os.path.join(SITE, sub)

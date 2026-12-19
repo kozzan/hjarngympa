@@ -51,7 +51,12 @@ Regenerated only when Språkbanken publishes new data:
 curl -O https://svn.spraakbanken.gu.se/sb-arkiv/pub/lmf/saldom/saldom.xml
 curl -O https://svn.spraakbanken.gu.se/sb-arkiv/pub/lexikon/kelly/kelly.xml
 python3 tools/build-wordlist.py saldom.xml kelly.xml site/data/
+python3 tools/build-wordlist.py --only6 saldom.xml kelly.xml site/data/   # Ordle lists only
 ```
+
+Never re-run `--only6` once Ordle is live: newer source data changes the list
+before the fixed-seed shuffle, so every past and future Ordle answer would
+move. A regeneration needs a new Ordle epoch.
 
 The korsordshjälp clue index (`site/data/syn/`, 524 files, ~39 MB, one per
 two-letter clue prefix) is built from SALDO's sense relations and Folkets
@@ -72,6 +77,8 @@ file's `notice` field and on `/om/`. Keep both.
 | `words9.txt` | 240k forms, 538 KB gz | Wordfeud rack solver |
 | `words5all.txt` | 13 779 forms | validating a guess in Dagens ord |
 | `words5.txt` | 952 curated | picking the daily answer |
+| `words6all.txt` | 27 453 forms | validating a guess in Ordle |
+| `words6.txt` | 1005 curated, seeded-shuffled | picking Ordle's daily answer (never reshuffle) |
 | `korsord-ledtradar.json` | 1729 words + clues, 21 KB gz | Dagens korsord: one new clue per common word (Kelly A1–A2, 3–9 letters), checked by tests in `tools/test.js` |
 
 SALDO and Kelly are **CC BY 4.0** (Språkbanken Text, Göteborgs universitet).

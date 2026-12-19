@@ -5,11 +5,18 @@
 (function () {
   'use strict';
 
-  var ROWS = 6, COLS = 5;
-  var EPOCH = Date.UTC(2026, 0, 1);      // puzzle #1 was 2026-01-01
-  var KEY = 'dagens-ord';
-
+  // One script, two games: Dagens ord (5 letters) and Ordle (6). The page's
+  // board carries the settings; the defaults are Dagens ord's, which must
+  // never change -- they decide every past and future answer.
   var board = document.getElementById('board');
+  var cfg = board.dataset;
+  var ROWS = 6, COLS = +(cfg.cols || 5);
+  var ep = (cfg.epoch || '2026-01-01').split('-');
+  var EPOCH = Date.UTC(+ep[0], ep[1] - 1, +ep[2]);   // puzzle #1's date
+  var KEY = cfg.key || 'dagens-ord';
+  var NAME = cfg.name || 'Dagens ord';
+  board.style.setProperty('--cols', COLS);
+
   var keyboard = document.getElementById('keyboard');
   var meta = document.getElementById('meta');
   var live = document.getElementById('live');
@@ -247,9 +254,9 @@
         return m === 'ok' ? '🟩' : m === 'near' ? '🟨' : '⬜';
       }).join('');
     }).join('\n');
-    return 'hjärngympa — Dagens ord ' + puzzleNo + '\n' +
+    return 'hjärngympa — ' + NAME + ' ' + puzzleNo + '\n' +
       (status === 'won' ? guesses.length : 'X') + '/' + ROWS + '\n\n' + grid +
-      '\n\nhttps://hjarngympa.se/dagens-ord/';
+      '\n\nhttps://hjarngympa.se' + location.pathname;
   }
 
   function tick() {
@@ -283,7 +290,7 @@
 
   buildKeyboard();
 
-  text((window.BASE_PATH || '') + '/data/words5.txt').then(function (body) {
+  text((window.BASE_PATH || '') + '/data/words' + COLS + '.txt').then(function (body) {
     answers = body.split('\n').filter(Boolean);
     puzzleNo = puzzleIndex();
     answer = answers[((puzzleNo % answers.length) + answers.length) % answers.length];
@@ -297,7 +304,7 @@
     if (status !== 'playing') showResult(status === 'won');
 
     // Guess validation is a nice-to-have; the game is playable without it.
-    return text((window.BASE_PATH || '') + '/data/words5all.txt').then(function (b) {
+    return text((window.BASE_PATH || '') + '/data/words' + COLS + 'all.txt').then(function (b) {
       valid = new Set(b.split('\n').filter(Boolean));
     });
   }).catch(function (err) {

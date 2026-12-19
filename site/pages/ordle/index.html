@@ -1,0 +1,166 @@
+<!--meta
+title: Ordle – dagens ord med sex bokstäver, gratis | hjärngympa
+desc: Ordle på svenska: gissa dagens ord på sex bokstäver med sex försök. Nytt ord varje dag, samma för alla, med å, ä och ö. Gratis, utan konto och app.
+head: <link rel="stylesheet" href="/assets/games.css">
+priority: 1.0
+-->
+<div class="ad ad-320x100 mobile-ad">ANNONS 320×100</div>
+
+<div class="game">
+  <h1>Ordle <span class="h1-sub">– sex bokstäver</span></h1>
+  <p class="mono game-meta" id="meta">Laddar…</p>
+
+  <div id="board" data-cols="6" data-epoch="2026-12-18" data-key="ordle" data-name="Ordle" aria-label="Spelplan"></div>
+
+  <p class="mono kbd-hint">Skriv med tangentbordet · ENTER för att gissa · BACKSTEG för att radera</p>
+  <div id="keyboard" aria-label="Tangentbord"></div>
+  <p class="mono kbd-hint-mobile" style="font-size:13px">Du kan också skriva med ett fysiskt tangentbord.</p>
+
+  <div id="result" hidden>
+    <h2 data-h>Snyggt jobbat!</h2>
+    <p data-word></p>
+    <div class="stats">
+      <div class="stat"><b data-streak>0</b><span>dagar i rad</span></div>
+      <div class="stat"><b data-pct>0%</b><span>lösta</span></div>
+      <div class="stat"><b data-played>0</b><span>spelade</span></div>
+    </div>
+    <div class="result-actions">
+      <button class="pill" type="button" data-share>Dela resultat</button>
+    </div>
+    <p class="mono" data-countdown style="margin-top:20px"></p>
+    <div class="ad ad-336x280">ANNONS 336×280</div>
+    <a class="pill pill-outline" href="/dagens-ord/">Spela dagens ord med fem bokstäver →</a>
+  </div>
+</div>
+
+  <div class="ad ad-336x280 desktop-ad">ANNONS 336×280</div>
+
+<div id="toast" hidden role="status"></div>
+<p id="live" class="visually-hidden" aria-live="polite"></p>
+
+<div class="wrap" style="margin-top:48px">
+  <div class="prose" style="margin:0 auto">
+    <h2>Så spelar du</h2>
+    <p>Ordle är en ordlek där du har sex försök på dig att gissa dagens svenska
+    ord, och ordet är alltid sex bokstäver långt. Skriv ett giltigt svenskt ord
+    på sex bokstäver och tryck ENTER. Efter varje gissning får du veta hur nära
+    du var:</p>
+    <ul>
+      <li><strong>Grön med ✓</strong> — rätt bokstav på rätt plats.</li>
+      <li><strong>Gul med streckad ram och →</strong> — bokstaven finns i ordet,
+      men på en annan plats.</li>
+      <li><strong>Grå med ×</strong> — bokstaven finns inte i ordet.</li>
+    </ul>
+    <p>Ett nytt ord kommer varje dag vid midnatt, och alla som spelar får samma
+    ord samma dag. Ordle är syskonet till <a href="/dagens-ord/">dagens ord</a>:
+    samma regler, men en bokstav längre och därmed en annan sorts utmaning.</p>
+
+    <h2>Tidigare dagars ord</h2>
+    <p>Här är svaren från den senaste veckan. Klicka på ett ord för att slå upp
+    det i Svenska Akademiens ordböcker. Dagens ord visas aldrig här — det får du
+    gissa själv.</p>
+    <!--past-words-6-->
+
+    <h2>Vad skiljer sex bokstäver från fem?</h2>
+    <p>En bokstav till låter som en liten skillnad, men den ändrar hur spelet
+    känns. Med fem bokstäver finns det ofta bara en handfull ord kvar efter två
+    gissningar. Med sex bokstäver finns det betydligt fler giltiga ord att välja
+    mellan — vår ordlista godkänner drygt 27 000 sexbokstavsord som gissningar —
+    så de första försöken behöver arbeta hårdare.</p>
+    <p>Samtidigt får du mer information per rad. Sex rutor betyder sex bokstäver
+    testade per gissning, och svenska sexbokstavsord följer ofta tydliga mönster.
+    Många slutar på vanliga ändelser som <em>-are</em>, <em>-ning</em>,
+    <em>-else</em> eller <em>-het</em>, och många verb har formen konsonant,
+    vokal, konsonant i början. Ser du ett grönt <strong>E</strong> näst sist
+    och ett grönt <strong>R</strong> sist är det värt att fundera på om ordet
+    slutar på <em>-are</em> eller <em>-ere</em>.</p>
+
+    <h2>Ett bra första ord</h2>
+    <p>Det första ordet gissar du helt utan information, så välj ett ord med sex
+    <em>olika</em> bokstäver och minst två, gärna tre, vokaler. Ord som
+    <em>sorlet</em>, <em>kantor</em> eller <em>trasig</em> testar flera av de
+    vanligaste svenska bokstäverna på en gång. Undvik ord med dubbelbokstav i
+    första försöket: varje upprepad bokstav är en ruta som inte lär dig något
+    nytt.</p>
+    <p>Andra gissningen är ofta viktigare än den första. Fastna inte i att flytta
+    runt de gula bokstäverna du redan hittat. Testa hellre sex helt nya
+    bokstäver, även om ordet inte kan vara svaret. Efter två sådana rader känner
+    du tolv av alfabetets vanligaste bokstäver, och resten av spelet handlar om
+    att pussla ihop dem.</p>
+
+    <h2>Dubbla bokstäver</h2>
+    <p>Sexbokstavsord har oftare dubbla bokstäver än femställiga, så det är bra
+    att veta hur de markeras. Om svaret innehåller <em>ett</em> L och du gissar
+    ett ord med <em>två</em>, markeras bara det ena. En exakt träff tar sin
+    bokstav först — det andra L:et blir grått. Ett grått L betyder alltså inte
+    alltid att bokstaven saknas; det kan betyda att du redan hittat alla L som
+    finns.</p>
+
+    <h2>Om orden</h2>
+    <p>Svaren dras ur en lista på drygt tusen vanliga svenska ord — substantiv,
+    verb och adjektiv som de flesta känner igen — hämtade ur svenska
+    frekvensdata från Språkbanken. Inga egennamn, inga förkortningar och inga
+    ovanliga böjningsformer. Som gissning får du däremot använda vilket giltigt
+    svenskt sexbokstavsord som helst ur den stora ordlistan.</p>
+
+    <h2>Sviten och statistiken</h2>
+    <p>Dagar i rad, andel lösta och antal spelade dagar sparas lokalt i din
+    webbläsare. Ordle och dagens ord har var sin statistik, så du kan spela båda
+    samma dag utan att de krockar. Det finns inget konto och ingenting skickas
+    någonstans. <strong>Dela resultat</strong> kopierar rutmönstret utan
+    bokstäverna, så du kan visa hur det gick utan att avslöja ordet.</p>
+
+    <h2>Vanliga frågor</h2>
+    <h3>Vad är Ordle?</h3>
+    <p>Ordle är en svensk ordlek i samma stil som Wordle: gissa ett hemligt ord
+    med hjälp av färgade ledtrådar. Här är ordet sex bokstäver långt och du har
+    sex försök.</p>
+    <h3>När byts ordet?</h3>
+    <p>Vid midnatt. Nedräkningen i resultatrutan visar hur länge det är kvar.</p>
+    <h3>Får alla samma ord?</h3>
+    <p>Ja. Ordet räknas fram ur datumet, så alla som spelar samma dag har samma
+    svar och kan jämföra resultat.</p>
+    <h3>Räknas å, ä och ö som a och o?</h3>
+    <p>Nej, de är egna bokstäver. Ett A avslöjar aldrig ett Å eller ett Ä.</p>
+    <h3>Varför godkänns inte min gissning?</h3>
+    <p>Gissningen måste vara ett svenskt ord på exakt sex bokstäver som finns i
+    ordlistan. Namn och förkortningar räknas inte.</p>
+    <h3>Kostar det något?</h3>
+    <p>Nej. Ordle är gratis, utan konto och utan app, och spelas direkt i
+    webbläsaren på dator, surfplatta eller mobil. Sajten bekostas av
+    annonser.</p>
+
+    <h2>Fler ordlekar</h2>
+    <p>Vill du ha något snabbare finns <a href="/dagens-ord/">dagens ord</a> med
+    fem bokstäver. <a href="/hanga-gubbe/">Hänga gubbe</a> låter dig gissa ett
+    ord en bokstav i taget, och <a href="/korsord/">dagens korsord</a> är ett
+    nytt lätt korsord varje dag.</p>
+</div>
+</div>
+
+<script src="/assets/wordgame-core.js"></script>
+<script src="/assets/dagens-ord.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Ordle",
+  "description": "En svensk ordlek: gissa dagens ord på sex bokstäver med sex försök. Samma ord för alla.",
+  "url": "https://hjarngympa.se/ordle/",
+  "inLanguage": "sv-SE",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any / webbläsare",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "SEK"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hjärngympa",
+    "url": "https://hjarngympa.se/"
+  }
+}
+</script>
