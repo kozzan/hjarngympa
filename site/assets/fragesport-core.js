@@ -72,6 +72,17 @@
     return { no: n + 1, questions: questions };
   }
 
+  // Saved state is per day; only the running totals survive a date change.
+  // Keeping yesterday's `done` locked today's quiz after its first answer.
+  function forDate(saved, dateStr) {
+    saved = saved || {};
+    if (saved.date === dateStr) return saved;
+    var s = {};
+    if ('played' in saved) s.played = saved.played;
+    if ('best' in saved) s.best = saved.best;
+    return s;
+  }
+
   function shareText(no, marks) {
     var score = marks.filter(Boolean).length;
     return 'hjärngympa — Dagens frågesport #' + no + '\n' + score + '/' + marks.length + ' ' +
@@ -79,5 +90,5 @@
       '\n\nhttps://hjarngympa.se/fragesport/';
   }
 
-  return { EPOCH: EPOCH, PER_DAY: PER_DAY, swedishDate: swedishDate, dayNumber: dayNumber, today: today, shareText: shareText };
+  return { EPOCH: EPOCH, PER_DAY: PER_DAY, swedishDate: swedishDate, dayNumber: dayNumber, today: today, forDate: forDate, shareText: shareText };
 }));

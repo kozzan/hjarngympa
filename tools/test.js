@@ -1656,3 +1656,11 @@ test('frågesport page aims at "frågesport" and links in', () => {
   const words = page.match(/<main[\s\S]*<\/main>/)[0].replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean);
   assert.ok(words.length >= 600, `only ${words.length} words`);
 });
+
+test('frågesport: a saved day from yesterday cannot leak into today', () => {
+  const old = { date: '2026-12-18', picks: [0, 1, 2, 3, 0], done: true, played: 4, best: 4 };
+  assert.deepStrictEqual(Quiz.forDate(old, '2026-12-19'), { played: 4, best: 4 });
+  const same = { date: '2026-12-19', picks: [0, null, null, null, null], played: 4, best: 4 };
+  assert.deepStrictEqual(Quiz.forDate(same, '2026-12-19'), same);
+  assert.deepStrictEqual(Quiz.forDate(null, '2026-12-19'), {});
+});

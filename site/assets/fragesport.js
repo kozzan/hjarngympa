@@ -14,7 +14,7 @@
   var quiz = null, picks = [null, null, null, null, null], at = 0;
 
   function load() {
-    try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
+    try { return Core.forDate(JSON.parse(localStorage.getItem(KEY)), date); } catch (e) { return {}; }
   }
   function save(extra) {
     var s = load();
