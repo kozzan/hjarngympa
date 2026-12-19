@@ -1555,3 +1555,51 @@ test('dagens ord answers "wordle på svenska" in the description and a section, 
   assert.match(page, /<h2>Wordle på svenska<\/h2>/);
   assert.doesNotMatch(title, /Wordle/);
 });
+
+// ------------------------------------------------------------ frågesport ---
+
+const Quiz = require(path.join(ROOT, 'site/assets/fragesport-core.js'));
+const fakeBank = (n) => Array.from({ length: n }, (_, i) => ({
+  q: 'Q' + i, options: ['rätt' + i, 'fel a' + i, 'fel b' + i, 'fel c' + i], answer: 0, why: 'w', source: 'https://x', cat: 'natur',
+}));
+
+test('frågesport: the date is Swedish', () => {
+  assert.strictEqual(Quiz.swedishDate(new Date('2026-12-21T23:30:00Z')), '2026-12-22');
+  assert.strictEqual(Quiz.swedishDate(new Date('2026-12-21T22:59:00Z')), '2026-12-21');
+});
+
+test('frågesport: day N takes questions 5N..5N+4 and wraps', () => {
+  const bank = fakeBank(23);
+  const t = (d) => Quiz.today(bank, d, '2026-12-21');
+  assert.deepStrictEqual(t('2026-12-21').questions.map((x) => x.q), ['Q0', 'Q1', 'Q2', 'Q3', 'Q4']);
+  assert.strictEqual(t('2026-12-21').no, 1);
+  assert.deepStrictEqual(t('2026-12-22').questions.map((x) => x.q), ['Q5', 'Q6', 'Q7', 'Q8', 'Q9']);
+  assert.deepStrictEqual(t('2026-12-25').questions.map((x) => x.q), ['Q0', 'Q1', 'Q2', 'Q3', 'Q4']);
+  assert.strictEqual(Quiz.dayNumber('2026-12-20', '2026-12-21'), -1);
+});
+
+test('frågesport: options are shuffled per date but the answer follows its text', () => {
+  const bank = fakeBank(300);
+  let moved = false;
+  for (let d = 0; d < 60; d++) {
+    const date = new Date(Date.UTC(2026, 11, 21 + d)).toISOString().slice(0, 10);
+    const { questions } = Quiz.today(bank, date, '2026-12-21');
+    for (const x of questions) {
+      const i = +x.q.slice(1);
+      assert.strictEqual(x.options[x.answer], 'rätt' + i, date);
+      assert.deepStrictEqual([...x.options].sort(), [...bank[i].options].sort());
+      if (x.answer !== 0) moved = true;
+    }
+    assert.deepStrictEqual(Quiz.today(bank, date, '2026-12-21'), Quiz.today(bank, date, '2026-12-21'));
+  }
+  assert.ok(moved, 'correct option never moved');
+  assert.strictEqual(bank[0].answer, 0, 'the bank itself must not be mutated');
+});
+
+test('frågesport: the share text carries score and marks, never an answer', () => {
+  const s = Quiz.shareText(3, [true, false, true, true, false]);
+  assert.match(s, /#3/);
+  assert.match(s, /3\/5/);
+  assert.match(s, /✅❌✅✅❌/);
+  assert.doesNotMatch(s, /rätt|fel/);
+});
