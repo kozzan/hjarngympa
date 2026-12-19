@@ -22,7 +22,10 @@
 /* ---------- Dagens ord ---------- */
 
 #board { display: grid; gap: 8px; justify-content: center; margin-bottom: 32px; }
-.row { display: grid; grid-template-columns: repeat(5, 60px); gap: 8px; }
+.row { display: grid; grid-template-columns: repeat(var(--cols, 5), var(--tile, 60px)); gap: var(--gap, 8px); }
+/* Ordle: six tiles + gaps must fit a 360px phone (6 x 50 + 5 x 6 = 330). */
+#board[data-cols="6"] { --tile: 50px; --gap: 6px; }
+#board[data-cols="6"] .tile { height: 50px; font-size: 26px; }
 
 .tile {
   position: relative;
@@ -101,8 +104,10 @@
 
 .kbd-hint { display: none; }
 @media (min-width: 760px) {
-  .row { grid-template-columns: repeat(5, 72px); gap: 10px; }
+  #board { --tile: 72px; --gap: 10px; }
   .tile { height: 72px; font-size: 34px; }
+  #board[data-cols="6"] { --tile: 64px; --gap: 8px; }
+  #board[data-cols="6"] .tile { height: 64px; font-size: 30px; }
   #keyboard { display: none; }
   .kbd-hint { display: block; }
 }
