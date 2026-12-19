@@ -1,0 +1,5007 @@
+[
+ {
+  "q": "Vilken är Sveriges största sjö?",
+  "options": [
+   "Vänern",
+   "Vättern",
+   "Mälaren",
+   "Storsjön"
+  ],
+  "answer": 0,
+  "why": "Vänern är omkring 5 450 km² stor och är både Sveriges och EU:s största sjö.",
+  "source": "https://sv.wikipedia.org/wiki/V%C3%A4nern",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år valdes Gustav Vasa till kung?",
+  "options": [
+   "1523",
+   "1397",
+   "1611",
+   "1658"
+  ],
+  "answer": 0,
+  "why": "Gustav Vasa valdes till kung i Strängnäs den 6 juni 1523, det datum som i dag är nationaldag.",
+  "source": "https://sv.wikipedia.org/wiki/Gustav_Vasa",
+  "cat": "historia"
+ },
+ {
+  "q": "Hur många ben har en spindel?",
+  "options": [
+   "Åtta",
+   "Sex",
+   "Tio",
+   "Tolv"
+  ],
+  "answer": 0,
+  "why": "Spindlar har åtta ben, till skillnad från insekter som har sex.",
+  "source": "https://sv.wikipedia.org/wiki/Spindlar",
+  "cat": "natur"
+ },
+ {
+  "q": "Hur många bokstäver har det svenska alfabetet?",
+  "options": [
+   "29",
+   "26",
+   "28",
+   "30"
+  ],
+  "answer": 0,
+  "why": "Det svenska alfabetet har 29 bokstäver: de 26 i det latinska alfabetet plus å, ä och ö.",
+  "source": "https://sv.wikipedia.org/wiki/Svenska_alfabetet",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev böckerna om Pippi Långstrump?",
+  "options": [
+   "Astrid Lindgren",
+   "Selma Lagerlöf",
+   "Elsa Beskow",
+   "Maria Gripe"
+  ],
+  "answer": 0,
+  "why": "Astrid Lindgren gav ut den första boken om Pippi Långstrump 1945.",
+  "source": "https://sv.wikipedia.org/wiki/Pippi_L%C3%A5ngstrump",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket kemiskt tecken har grundämnet guld?",
+  "options": [
+   "Au",
+   "Ag",
+   "Gd",
+   "Go"
+  ],
+  "answer": 0,
+  "why": "Guld har kemiskt tecken Au, efter latinets aurum. Ag är silver.",
+  "source": "https://sv.wikipedia.org/wiki/Guld",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många spelare har ett fotbollslag på planen samtidigt?",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "12"
+  ],
+  "answer": 0,
+  "why": "Ett fotbollslag har elva spelare på planen, målvakten inräknad.",
+  "source": "https://sv.wikipedia.org/wiki/Fotboll",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken fisk är surströmming gjord av?",
+  "options": [
+   "Östersjösill",
+   "Makrill",
+   "Skarpsill",
+   "Gädda"
+  ],
+  "answer": 0,
+  "why": "Surströmming är strömming, alltså sill från Östersjön, som konserverats genom jäsning.",
+  "source": "https://sv.wikipedia.org/wiki/Surstr%C3%B6mming",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket datum är Sveriges nationaldag?",
+  "options": [
+   "6 juni",
+   "1 maj",
+   "24 juni",
+   "6 november"
+  ],
+  "answer": 0,
+  "why": "Nationaldagen firas den 6 juni, till minne av Gustav Vasas val 1523 och regeringsformen 1809.",
+  "source": "https://sv.wikipedia.org/wiki/Sveriges_nationaldag",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket är Sveriges högsta berg?",
+  "options": [
+   "Kebnekaise",
+   "Sarektjåkkå",
+   "Helagsfjället",
+   "Áhkká"
+  ],
+  "answer": 0,
+  "why": "Kebnekaise i Lappland är Sveriges högsta berg, drygt 2 000 meter över havet.",
+  "source": "https://sv.wikipedia.org/wiki/Kebnekaise",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vad hette regalskeppet som sjönk på sin jungfrufärd i Stockholm 1628?",
+  "options": [
+   "Vasa",
+   "Kronan",
+   "Svärdet",
+   "Mars"
+  ],
+  "answer": 0,
+  "why": "Vasa sjönk i Stockholms hamn 1628, bärgades 1961 och visas i dag på Vasamuseet.",
+  "source": "https://sv.wikipedia.org/wiki/Vasa_%28skepp%29",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken fågel valdes till Sveriges nationalfågel 1962?",
+  "options": [
+   "Koltrast",
+   "Talgoxe",
+   "Gråsparv",
+   "Kungsörn"
+  ],
+  "answer": 0,
+  "why": "Koltrasten utsågs till nationalfågel 1962 i en omröstning bland Dagens Nyheters läsare. Den valdes på nytt i en omröstning 2015.",
+  "source": "https://sv.wikipedia.org/wiki/Koltrast",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder det latinska uttrycket \"carpe diem\"?",
+  "options": [
+   "Fånga dagen",
+   "Jag kom, jag såg, jag segrade",
+   "Tärningen är kastad",
+   "I vinet finns sanningen"
+  ],
+  "answer": 0,
+  "why": "Carpe diem kommer från den romerske poeten Horatius och betyder ungefär \"fånga dagen\".",
+  "source": "https://sv.wikipedia.org/wiki/Carpe_diem",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilket år vann ABBA Eurovision Song Contest med \"Waterloo\"?",
+  "options": [
+   "1974",
+   "1972",
+   "1976",
+   "1980"
+  ],
+  "answer": 0,
+  "why": "ABBA vann med \"Waterloo\" i Brighton i England den 6 april 1974.",
+  "source": "https://sv.wikipedia.org/wiki/Waterloo_%28s%C3%A5ng%29",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vid hur många grader Celsius kokar vatten vid normalt lufttryck?",
+  "options": [
+   "100",
+   "90",
+   "110",
+   "120"
+  ],
+  "answer": 0,
+  "why": "Vid normalt lufttryck vid havsytan kokar vatten vid 100 °C. På höga berg kokar det vid lägre temperatur.",
+  "source": "https://sv.wikipedia.org/wiki/Kokpunkt",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken stad hölls olympiska sommarspelen 1912?",
+  "options": [
+   "Stockholm",
+   "Helsingfors",
+   "London",
+   "Paris"
+  ],
+  "answer": 0,
+  "why": "Olympiska sommarspelen 1912 hölls i Stockholm, med Stockholms stadion som huvudarena.",
+  "source": "https://sv.wikipedia.org/wiki/Olympiska_sommarspelen_1912",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken dag äter man traditionellt semlor?",
+  "options": [
+   "Fettisdagen",
+   "Askonsdagen",
+   "Påskdagen",
+   "Valborgsmässoafton"
+  ],
+  "answer": 0,
+  "why": "Fettisdagen, dagen före askonsdagen, är semlans dag och den sista dagen före fastan.",
+  "source": "https://sv.wikipedia.org/wiki/Fettisdagen",
+  "cat": "mat"
+ },
+ {
+  "q": "Hur många landskap har Sverige?",
+  "options": [
+   "25",
+   "21",
+   "24",
+   "29"
+  ],
+  "answer": 0,
+  "why": "Sverige har 25 landskap, från Skåne i söder till Lappland i norr.",
+  "source": "https://sv.wikipedia.org/wiki/Sveriges_landskap",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter Finlands huvudstad på svenska?",
+  "options": [
+   "Helsingfors",
+   "Åbo",
+   "Tammerfors",
+   "Uleåborg"
+  ],
+  "answer": 0,
+  "why": "Helsingfors (Helsinki på finska) är Finlands huvudstad och största stad.",
+  "source": "https://sv.wikipedia.org/wiki/Helsingfors",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år föll Berlinmuren?",
+  "options": [
+   "1989",
+   "1991",
+   "1985",
+   "1968"
+  ],
+  "answer": 0,
+  "why": "Berlinmuren öppnades den 9 november 1989, och Tyskland återförenades året därpå.",
+  "source": "https://sv.wikipedia.org/wiki/Berlinmuren",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken av de här fåglarna kan inte flyga?",
+  "options": [
+   "Pingvin",
+   "Albatross",
+   "Skarv",
+   "Lunnefågel"
+  ],
+  "answer": 0,
+  "why": "Pingviner kan inte flyga; vingarna har blivit fenor som de använder för att simma.",
+  "source": "https://sv.wikipedia.org/wiki/Pingviner",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas ett ord med motsatt betydelse, som \"varm\" och \"kall\"?",
+  "options": [
+   "Antonym",
+   "Synonym",
+   "Homonym",
+   "Akronym"
+  ],
+  "answer": 0,
+  "why": "Ett ord med motsatt betydelse kallas antonym. En synonym betyder i stället samma sak.",
+  "source": "https://sv.wikipedia.org/wiki/Antonym",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem målade Mona Lisa?",
+  "options": [
+   "Leonardo da Vinci",
+   "Michelangelo",
+   "Rafael",
+   "Rembrandt"
+  ],
+  "answer": 0,
+  "why": "Leonardo da Vinci målade Mona Lisa i början av 1500-talet. Tavlan hänger på Louvren i Paris.",
+  "source": "https://sv.wikipedia.org/wiki/Mona_Lisa",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vem uppfann dynamiten?",
+  "options": [
+   "Alfred Nobel",
+   "Anders Celsius",
+   "Carl von Linné",
+   "Jöns Jacob Berzelius"
+  ],
+  "answer": 0,
+  "why": "Alfred Nobel tog patent på dynamiten 1867. Förmögenheten blev senare grunden för Nobelpriset.",
+  "source": "https://sv.wikipedia.org/wiki/Dynamit",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur långt är ett maratonlopp?",
+  "options": [
+   "42,195 km",
+   "40 km",
+   "42,5 km",
+   "45 km"
+  ],
+  "answer": 0,
+  "why": "Maratondistansen är 42,195 kilometer. Längden kommer från loppet vid OS i London 1908.",
+  "source": "https://sv.wikipedia.org/wiki/Maraton",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är huvudingrediensen i guacamole?",
+  "options": [
+   "Avokado",
+   "Ärtor",
+   "Gurka",
+   "Paprika"
+  ],
+  "answer": 0,
+  "why": "Guacamole är en mexikansk röra gjord på mosad avokado.",
+  "source": "https://sv.wikipedia.org/wiki/Guacamole",
+  "cat": "mat"
+ },
+ {
+  "q": "På vilken holme ligger Riksdagshuset i Stockholm?",
+  "options": [
+   "Helgeandsholmen",
+   "Riddarholmen",
+   "Skeppsholmen",
+   "Kastellholmen"
+  ],
+  "answer": 0,
+  "why": "Riksdagshuset ligger på Helgeandsholmen, mellan Gamla stan och Norrmalm.",
+  "source": "https://sv.wikipedia.org/wiki/Riksdagshuset_i_Stockholm",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken är Sveriges största ö?",
+  "options": [
+   "Gotland",
+   "Öland",
+   "Orust",
+   "Hisingen"
+  ],
+  "answer": 0,
+  "why": "Gotland är knappt 3 000 km² och är Sveriges till ytan största ö.",
+  "source": "https://sv.wikipedia.org/wiki/Gotland",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken drottning stod bakom Kalmarunionen 1397?",
+  "options": [
+   "Margareta",
+   "Kristina",
+   "Ulrika Eleonora",
+   "Lovisa Ulrika"
+  ],
+  "answer": 0,
+  "why": "Drottning Margareta enade Danmark, Norge och Sverige i Kalmarunionen, som bildades 1397.",
+  "source": "https://sv.wikipedia.org/wiki/Kalmarunionen",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad kallas en ung häst?",
+  "options": [
+   "Föl",
+   "Kalv",
+   "Kid",
+   "Kulting"
+  ],
+  "answer": 0,
+  "why": "Ett hästföl är en ung häst. Kalv används om nötkreatur, kid om getter och kulting om grisar.",
+  "source": "https://sv.wikipedia.org/wiki/H%C3%A4st",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket språk är officiellt i Brasilien?",
+  "options": [
+   "Portugisiska",
+   "Spanska",
+   "Franska",
+   "Engelska"
+  ],
+  "answer": 0,
+  "why": "Brasilien var en portugisisk koloni, och portugisiska är landets officiella språk.",
+  "source": "https://sv.wikipedia.org/wiki/Brasilien",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev \"Nils Holgerssons underbara resa genom Sverige\"?",
+  "options": [
+   "Selma Lagerlöf",
+   "Astrid Lindgren",
+   "August Strindberg",
+   "Viktor Rydberg"
+  ],
+  "answer": 0,
+  "why": "Selma Lagerlöf skrev boken som en geografibok för skolan; den kom ut 1906–1907.",
+  "source": "https://sv.wikipedia.org/wiki/Nils_Holgerssons_underbara_resa_genom_Sverige",
+  "cat": "kultur"
+ },
+ {
+  "q": "Hur många planeter finns i vårt solsystem?",
+  "options": [
+   "Åtta",
+   "Nio",
+   "Sju",
+   "Tio"
+  ],
+  "answer": 0,
+  "why": "Solsystemet har åtta planeter sedan Pluto 2006 omklassades till dvärgplanet.",
+  "source": "https://sv.wikipedia.org/wiki/Solsystemet",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken sport förknippas med Björn Borg?",
+  "options": [
+   "Tennis",
+   "Golf",
+   "Bordtennis",
+   "Badminton"
+  ],
+  "answer": 0,
+  "why": "Björn Borg vann Wimbledon fem år i rad, 1976–1980.",
+  "source": "https://sv.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilket land kommer pizza Margherita från?",
+  "options": [
+   "Italien",
+   "Grekland",
+   "Spanien",
+   "Frankrike"
+  ],
+  "answer": 0,
+  "why": "Pizza Margherita kommer från Neapel i Italien och sägs vara uppkallad efter drottning Margherita.",
+  "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+  "cat": "mat"
+ },
+ {
+  "q": "Hur många län har Sverige?",
+  "options": [
+   "21",
+   "25",
+   "20",
+   "24"
+  ],
+  "answer": 0,
+  "why": "Sverige är sedan 1998 indelat i 21 län.",
+  "source": "https://sv.wikipedia.org/wiki/Sveriges_l%C3%A4n",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken flod rinner genom Paris?",
+  "options": [
+   "Seine",
+   "Loire",
+   "Rhône",
+   "Garonne"
+  ],
+  "answer": 0,
+  "why": "Seine rinner genom Paris på sin väg mot Engelska kanalen.",
+  "source": "https://sv.wikipedia.org/wiki/Seine",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år gick Sverige över till högertrafik?",
+  "options": [
+   "1967",
+   "1955",
+   "1972",
+   "1961"
+  ],
+  "answer": 0,
+  "why": "Omläggningen skedde på dagen H, söndagen den 3 september 1967.",
+  "source": "https://sv.wikipedia.org/wiki/Dagen_H",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket djur är världens största?",
+  "options": [
+   "Blåval",
+   "Afrikansk elefant",
+   "Valhaj",
+   "Kaskelot"
+  ],
+  "answer": 0,
+  "why": "Blåvalen kan bli över 30 meter lång och är, så vitt man vet, det största djur som någonsin har levt.",
+  "source": "https://sv.wikipedia.org/wiki/Bl%C3%A5val",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket av de här orden är ett palindrom?",
+  "options": [
+   "Kajak",
+   "Kanot",
+   "Paddel",
+   "Segel"
+  ],
+  "answer": 0,
+  "why": "Ett palindrom läses likadant framifrån och bakifrån, som kajak.",
+  "source": "https://sv.wikipedia.org/wiki/Palindrom",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem regisserade filmen \"Det sjunde inseglet\"?",
+  "options": [
+   "Ingmar Bergman",
+   "Bo Widerberg",
+   "Lasse Hallström",
+   "Jan Troell"
+  ],
+  "answer": 0,
+  "why": "Ingmar Bergman skrev och regisserade Det sjunde inseglet, som hade premiär 1957.",
+  "source": "https://sv.wikipedia.org/wiki/Det_sjunde_inseglet",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken svensk har gett namn åt en temperaturskala?",
+  "options": [
+   "Anders Celsius",
+   "Anders Ångström",
+   "Svante Arrhenius",
+   "Carl von Linné"
+  ],
+  "answer": 0,
+  "why": "Anders Celsius presenterade sin hundragradiga skala 1742.",
+  "source": "https://sv.wikipedia.org/wiki/Anders_Celsius",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många ringar finns i den olympiska symbolen?",
+  "options": [
+   "Fem",
+   "Fyra",
+   "Sex",
+   "Sju"
+  ],
+  "answer": 0,
+  "why": "De fem ringarna står för de fem bebodda världsdelar som deltar i spelen.",
+  "source": "https://sv.wikipedia.org/wiki/Olympiska_ringarna",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad kallas den gröna såsen av basilika, pinjenötter, olivolja och parmesan?",
+  "options": [
+   "Pesto",
+   "Aioli",
+   "Tzatziki",
+   "Chimichurri"
+  ],
+  "answer": 0,
+  "why": "Pesto alla genovese kommer från Genua i Italien.",
+  "source": "https://sv.wikipedia.org/wiki/Pesto",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken är Sveriges näst största stad?",
+  "options": [
+   "Göteborg",
+   "Malmö",
+   "Uppsala",
+   "Västerås"
+  ],
+  "answer": 0,
+  "why": "Göteborg är Sveriges näst största stad efter Stockholm.",
+  "source": "https://sv.wikipedia.org/wiki/G%C3%B6teborg",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket är världens största hav?",
+  "options": [
+   "Stilla havet",
+   "Atlanten",
+   "Indiska oceanen",
+   "Norra ishavet"
+  ],
+  "answer": 0,
+  "why": "Stilla havet är jordens största och djupaste ocean och täcker ungefär en tredjedel av jordytan.",
+  "source": "https://sv.wikipedia.org/wiki/Stilla_havet",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken svensk kung stupade i slaget vid Lützen 1632?",
+  "options": [
+   "Gustav II Adolf",
+   "Karl XII",
+   "Gustav III",
+   "Karl X Gustav"
+  ],
+  "answer": 0,
+  "why": "Gustav II Adolf stupade vid Lützen under trettioåriga kriget den 6 november 1632.",
+  "source": "https://sv.wikipedia.org/wiki/Slaget_vid_L%C3%BCtzen",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken är Smålands landskapsblomma?",
+  "options": [
+   "Linnea",
+   "Blåsippa",
+   "Prästkrage",
+   "Kungsljus"
+  ],
+  "answer": 0,
+  "why": "Linnean, uppkallad efter Carl von Linné, är Smålands landskapsblomma.",
+  "source": "https://sv.wikipedia.org/wiki/Linnea_(v%C3%A4xt)",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad är plural av \"mus\"?",
+  "options": [
+   "Möss",
+   "Mussar",
+   "Mössar",
+   "Musor"
+  ],
+  "answer": 0,
+  "why": "Mus böjs oregelbundet: en mus, flera möss.",
+  "source": "https://sv.wiktionary.org/wiki/mus",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev romanen \"Röda rummet\"?",
+  "options": [
+   "August Strindberg",
+   "Hjalmar Söderberg",
+   "Vilhelm Moberg",
+   "Pär Lagerkvist"
+  ],
+  "answer": 0,
+  "why": "Röda rummet kom ut 1879 och var August Strindbergs genombrott som författare.",
+  "source": "https://sv.wikipedia.org/wiki/R%C3%B6da_rummet",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken gas släpper växter ut vid fotosyntesen?",
+  "options": [
+   "Syre",
+   "Koldioxid",
+   "Kväve",
+   "Väte"
+  ],
+  "answer": 0,
+  "why": "Vid fotosyntesen tar växter upp koldioxid och vatten och avger syre.",
+  "source": "https://sv.wikipedia.org/wiki/Fotosyntes",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vad heter skidloppet mellan Sälen och Mora?",
+  "options": [
+   "Vasaloppet",
+   "Engelbrektsloppet",
+   "Birkebeinerrittet",
+   "Finlandia-hiihto"
+  ],
+  "answer": 0,
+  "why": "Vasaloppet går mellan Berga by i Sälen och Mora och kördes första gången 1922.",
+  "source": "https://sv.wikipedia.org/wiki/Vasaloppet",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilket datum firas kanelbullens dag?",
+  "options": [
+   "4 oktober",
+   "4 november",
+   "12 december",
+   "1 maj"
+  ],
+  "answer": 0,
+  "why": "Kanelbullens dag den 4 oktober instiftades av Hembakningsrådet 1999.",
+  "source": "https://sv.wikipedia.org/wiki/Kanelbullens_dag",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken färg har korset i Sveriges flagga?",
+  "options": [
+   "Gult",
+   "Vitt",
+   "Blått",
+   "Rött"
+  ],
+  "answer": 0,
+  "why": "Sveriges flagga har ett gult kors på blå botten.",
+  "source": "https://sv.wikipedia.org/wiki/Sveriges_flagga",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter Islands huvudstad?",
+  "options": [
+   "Reykjavik",
+   "Akureyri",
+   "Tórshavn",
+   "Nuuk"
+  ],
+  "answer": 0,
+  "why": "Reykjavik är Islands huvudstad. Tórshavn är Färöarnas och Nuuk Grönlands huvudstad.",
+  "source": "https://sv.wikipedia.org/wiki/Reykjavik",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem var den första människan som gick på månen?",
+  "options": [
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Jurij Gagarin",
+   "Michael Collins"
+  ],
+  "answer": 0,
+  "why": "Neil Armstrong klev ut på månen natten till den 21 juli 1969 (svensk tid) under Apollo 11. Buzz Aldrin följde efter honom.",
+  "source": "https://sv.wikipedia.org/wiki/Neil_Armstrong",
+  "cat": "historia"
+ },
+ {
+  "q": "Hur många hjärtan har en bläckfisk?",
+  "options": [
+   "Tre",
+   "Ett",
+   "Två",
+   "Åtta"
+  ],
+  "answer": 0,
+  "why": "Bläckfiskar har tre hjärtan: två som pumpar blod genom gälarna och ett som pumpar det ut i kroppen.",
+  "source": "https://sv.wikipedia.org/wiki/Bl%C3%A4ckfiskar",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilken ordklass hör ordet \"och\" till?",
+  "options": [
+   "Konjunktion",
+   "Preposition",
+   "Adverb",
+   "Pronomen"
+  ],
+  "answer": 0,
+  "why": "\"Och\" är en konjunktion: det binder ihop ord, satsdelar eller satser av samma slag.",
+  "source": "https://sv.wikipedia.org/wiki/Konjunktion_(ordklass)",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev romanserien om utvandrarna Karl Oskar och Kristina?",
+  "options": [
+   "Vilhelm Moberg",
+   "Ivar Lo-Johansson",
+   "Harry Martinson",
+   "Eyvind Johnson"
+  ],
+  "answer": 0,
+  "why": "Vilhelm Moberg skrev Utvandrarserien i fyra delar, utgivna 1949–1959.",
+  "source": "https://sv.wikipedia.org/wiki/Utvandrarserien",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vad mäts i enheten hertz?",
+  "options": [
+   "Frekvens",
+   "Effekt",
+   "Tryck",
+   "Spänning"
+  ],
+  "answer": 0,
+  "why": "Hertz anger svängningar per sekund, alltså frekvens. Effekt mäts i watt och spänning i volt.",
+  "source": "https://sv.wikipedia.org/wiki/Hertz",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många hål har en vanlig fullstor golfbana?",
+  "options": [
+   "18",
+   "9",
+   "12",
+   "24"
+  ],
+  "answer": 0,
+  "why": "En fullstor golfbana har 18 hål. Det finns också kortare banor med 9 hål.",
+  "source": "https://sv.wikipedia.org/wiki/Golf",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken sylt äter man traditionellt till köttbullar?",
+  "options": [
+   "Lingonsylt",
+   "Hjortronsylt",
+   "Blåbärssylt",
+   "Jordgubbssylt"
+  ],
+  "answer": 0,
+  "why": "Köttbullar serveras traditionellt med lingonsylt, potatis och gräddsås.",
+  "source": "https://sv.wikipedia.org/wiki/K%C3%B6ttbullar",
+  "cat": "mat"
+ },
+ {
+  "q": "Vad heter Sveriges nationalsång?",
+  "options": [
+   "Du gamla, du fria",
+   "Sverige",
+   "Vårt land",
+   "Kungssången"
+  ],
+  "answer": 0,
+  "why": "\"Du gamla, du fria\" skrevs av Richard Dybeck och räknas som Sveriges nationalsång.",
+  "source": "https://sv.wikipedia.org/wiki/Du_gamla%2C_du_fria",
+  "cat": "sverige"
+ },
+ {
+  "q": "I vilket landskap ligger Kiruna?",
+  "options": [
+   "Lappland",
+   "Jämtland",
+   "Härjedalen",
+   "Ångermanland"
+  ],
+  "answer": 0,
+  "why": "Kiruna ligger i landskapet Lappland, i Norrbottens län.",
+  "source": "https://sv.wikipedia.org/wiki/Kiruna",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år röstade kvinnor för första gången i ett val till riksdagens andra kammare?",
+  "options": [
+   "1921",
+   "1909",
+   "1945",
+   "1932"
+  ],
+  "answer": 0,
+  "why": "Riksdagen fattade det första beslutet om kvinnlig rösträtt 1919 och det slutliga 1921. Andrakammarvalet 1921 var det första där kvinnor fick rösta.",
+  "source": "https://sv.wikipedia.org/wiki/Kvinnlig_r%C3%B6str%C3%A4tt_i_Sverige",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket av de här djuren går i dvala på vintern?",
+  "options": [
+   "Igelkott",
+   "Räv",
+   "Hare",
+   "Älg"
+  ],
+  "answer": 0,
+  "why": "Igelkotten går i vinterdvala från ungefär oktober till april. Räv, hare och älg är aktiva hela vintern.",
+  "source": "https://sv.wikipedia.org/wiki/Igelkott",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder ordet \"smultronställe\"?",
+  "options": [
+   "En favoritplats",
+   "En bärbuske",
+   "Ett café",
+   "En sommarstuga"
+  ],
+  "answer": 0,
+  "why": "Ett smultronställe är en älskad, ofta undanskymd plats som man gärna återvänder till och som inte är så lätt för andra att hitta.",
+  "source": "https://sv.wikipedia.org/wiki/Smultronst%C3%A4llet",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem komponerade \"Midsommarvaka\"?",
+  "options": [
+   "Hugo Alfvén",
+   "Wilhelm Stenhammar",
+   "Franz Berwald",
+   "Lars-Erik Larsson"
+  ],
+  "answer": 0,
+  "why": "Hugo Alfvén skrev Midsommarvaka, även kallad Svensk rapsodi nr 1, år 1903.",
+  "source": "https://sv.wikipedia.org/wiki/Midsommarvaka",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vem formulerade relativitetsteorin?",
+  "options": [
+   "Albert Einstein",
+   "Isaac Newton",
+   "Niels Bohr",
+   "Max Planck"
+  ],
+  "answer": 0,
+  "why": "Albert Einstein lade fram den speciella relativitetsteorin 1905 och den allmänna 1915.",
+  "source": "https://sv.wikipedia.org/wiki/Relativitetsteori",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken sport tävlade Ingemar Stenmark?",
+  "options": [
+   "Alpin skidåkning",
+   "Längdskidåkning",
+   "Backhoppning",
+   "Skidskytte"
+  ],
+  "answer": 0,
+  "why": "Ingemar Stenmark vann 86 världscuptävlingar i slalom och storslalom.",
+  "source": "https://sv.wikipedia.org/wiki/Ingemar_Stenmark",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken krydda ger lussekatter deras gula färg?",
+  "options": [
+   "Saffran",
+   "Gurkmeja",
+   "Kardemumma",
+   "Kanel"
+  ],
+  "answer": 0,
+  "why": "Saffran, som utvinns ur saffranskrokusens pistillmärken, ger lussekatterna deras gula färg.",
+  "source": "https://sv.wikipedia.org/wiki/Lussekatt",
+  "cat": "mat"
+ },
+ {
+  "q": "I vilken stad står skyskrapan Turning Torso?",
+  "options": [
+   "Malmö",
+   "Göteborg",
+   "Stockholm",
+   "Helsingborg"
+  ],
+  "answer": 0,
+  "why": "Turning Torso i Västra hamnen i Malmö invigdes 2005 och ritades av Santiago Calatrava.",
+  "source": "https://sv.wikipedia.org/wiki/Turning_Torso",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket hav ligger mellan Norge, Sverige och Jylland?",
+  "options": [
+   "Skagerrak",
+   "Bottenviken",
+   "Ålands hav",
+   "Rigabukten"
+  ],
+  "answer": 0,
+  "why": "Skagerrak är havet mellan Norges sydkust, Sveriges västkust och Jylland i Danmark.",
+  "source": "https://sv.wikipedia.org/wiki/Skagerrak",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken svensk kung sköts på en maskeradbal på Operan 1792?",
+  "options": [
+   "Gustav III",
+   "Gustav IV Adolf",
+   "Karl XIII",
+   "Adolf Fredrik"
+  ],
+  "answer": 0,
+  "why": "Gustav III sköts av Jacob Johan Anckarström på en maskeradbal i mars 1792 och dog nästan två veckor senare.",
+  "source": "https://sv.wikipedia.org/wiki/Gustav_III",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad kallas en rådjurshona?",
+  "options": [
+   "Get",
+   "Hind",
+   "Kviga",
+   "Sto"
+  ],
+  "answer": 0,
+  "why": "Rådjurshonan kallas get och hanen bock. Hind används om hjorthonor, till exempel kronhjort.",
+  "source": "https://sv.wikipedia.org/wiki/R%C3%A5djur",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas ett ord som bildats av begynnelsebokstäverna i flera ord, som \"NATO\"?",
+  "options": [
+   "Akronym",
+   "Antonym",
+   "Homofon",
+   "Palindrom"
+  ],
+  "answer": 0,
+  "why": "En akronym är en förkortning som uttalas som ett ord, bildad av begynnelsebokstäver, som NATO.",
+  "source": "https://sv.wikipedia.org/wiki/Akronym",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev pjäsen \"Hamlet\"?",
+  "options": [
+   "William Shakespeare",
+   "Christopher Marlowe",
+   "Henrik Ibsen",
+   "Molière"
+  ],
+  "answer": 0,
+  "why": "William Shakespeare skrev Hamlet omkring år 1600.",
+  "source": "https://sv.wikipedia.org/wiki/Hamlet",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket är det vanligaste grundämnet i jordens atmosfär?",
+  "options": [
+   "Kväve",
+   "Syre",
+   "Argon",
+   "Väte"
+  ],
+  "answer": 0,
+  "why": "Luften består till omkring 78 procent av kväve och 21 procent av syre.",
+  "source": "https://sv.wikipedia.org/wiki/Jordens_atmosf%C3%A4r",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många perioder spelas i en ordinarie ishockeymatch?",
+  "options": [
+   "Tre",
+   "Två",
+   "Fyra",
+   "Fem"
+  ],
+  "answer": 0,
+  "why": "En ishockeymatch spelas i tre perioder om 20 minuters effektiv tid.",
+  "source": "https://sv.wikipedia.org/wiki/Ishockey",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är kalops?",
+  "options": [
+   "En köttgryta",
+   "En fiskrätt",
+   "En efterrätt",
+   "Ett bröd"
+  ],
+  "answer": 0,
+  "why": "Kalops är en svensk gryta med nötkött, lök och kryddpeppar, ofta serverad med rödbetor.",
+  "source": "https://sv.wikipedia.org/wiki/Kalops",
+  "cat": "mat"
+ },
+ {
+  "q": "Vad heter bron mellan Malmö och Köpenhamn?",
+  "options": [
+   "Öresundsbron",
+   "Stora Bältbron",
+   "Högakustenbron",
+   "Ölandsbron"
+  ],
+  "answer": 0,
+  "why": "Öresundsbron öppnade år 2000 och förbinder Malmö med Köpenhamn.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%96resundsbron",
+  "cat": "sverige"
+ },
+ {
+  "q": "I vilket land ligger Cheopspyramiden?",
+  "options": [
+   "Egypten",
+   "Mexiko",
+   "Sudan",
+   "Irak"
+  ],
+  "answer": 0,
+  "why": "Cheopspyramiden står på Gizaplatån utanför Kairo i Egypten och är den största av pyramiderna där.",
+  "source": "https://sv.wikipedia.org/wiki/Cheopspyramiden",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år upplöstes unionen mellan Sverige och Norge?",
+  "options": [
+   "1905",
+   "1814",
+   "1918",
+   "1864"
+  ],
+  "answer": 0,
+  "why": "Unionen som bildats 1814 upplöstes 1905, och Norge blev ett självständigt kungarike.",
+  "source": "https://sv.wikipedia.org/wiki/Unionsuppl%C3%B6sningen_1905",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket är Sveriges största landlevande däggdjur?",
+  "options": [
+   "Älg",
+   "Brunbjörn",
+   "Ren",
+   "Kronhjort"
+  ],
+  "answer": 0,
+  "why": "Älgen är Sveriges största landdjur; en vuxen tjur kan väga uppemot 500–600 kg.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%84lg",
+  "cat": "natur"
+ },
+ {
+  "q": "Vem skapade Mumintrollen?",
+  "options": [
+   "Tove Jansson",
+   "Astrid Lindgren",
+   "Gunilla Bergström",
+   "Elsa Beskow"
+  ],
+  "answer": 0,
+  "why": "Den finlandssvenska konstnären och författaren Tove Jansson skapade Mumintrollen på 1940-talet.",
+  "source": "https://sv.wikipedia.org/wiki/Tove_Jansson",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken är Europas längsta flod?",
+  "options": [
+   "Volga",
+   "Donau",
+   "Rhen",
+   "Dnepr"
+  ],
+  "answer": 0,
+  "why": "Volga i Ryssland är över 3 500 km lång och mynnar i Kaspiska havet.",
+  "source": "https://sv.wikipedia.org/wiki/Volga",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem blev Sveriges första kvinnliga statsminister?",
+  "options": [
+   "Magdalena Andersson",
+   "Mona Sahlin",
+   "Anna Lindh",
+   "Margot Wallström"
+  ],
+  "answer": 0,
+  "why": "Magdalena Andersson valdes till statsminister i november 2021 som den första kvinnan på posten.",
+  "source": "https://sv.wikipedia.org/wiki/Magdalena_Andersson",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket är världens snabbaste landdjur?",
+  "options": [
+   "Gepard",
+   "Lejon",
+   "Gasell",
+   "Struts"
+  ],
+  "answer": 0,
+  "why": "Geparden kan springa i omkring 100 km/h under korta sträckor.",
+  "source": "https://sv.wikipedia.org/wiki/Gepard",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder det engelska ordet \"butterfly\"?",
+  "options": [
+   "Fjäril",
+   "Smörblomma",
+   "Fluga",
+   "Humla"
+  ],
+  "answer": 0,
+  "why": "Butterfly är engelska för fjäril.",
+  "source": "https://en.wiktionary.org/wiki/butterfly",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev \"Mio, min Mio\"?",
+  "options": [
+   "Astrid Lindgren",
+   "Maria Gripe",
+   "Selma Lagerlöf",
+   "Barbro Lindgren"
+  ],
+  "answer": 0,
+  "why": "Mio, min Mio av Astrid Lindgren kom ut 1954.",
+  "source": "https://sv.wikipedia.org/wiki/Mio%2C_min_Mio",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken är den kemiska formeln för vatten?",
+  "options": [
+   "H₂O",
+   "CO₂",
+   "O₂",
+   "NaCl"
+  ],
+  "answer": 0,
+  "why": "En vattenmolekyl består av två väteatomer och en syreatom, H₂O.",
+  "source": "https://sv.wikipedia.org/wiki/Vatten",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många spelare har ett ishockeylag på isen samtidigt, målvakten inräknad?",
+  "options": [
+   "Sex",
+   "Fem",
+   "Sju",
+   "Elva"
+  ],
+  "answer": 0,
+  "why": "Ett ishockeylag har fem utespelare och en målvakt på isen.",
+  "source": "https://sv.wikipedia.org/wiki/Ishockey",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är huvudingrediensen i hummus?",
+  "options": [
+   "Kikärter",
+   "Linser",
+   "Vita bönor",
+   "Gröna ärter"
+  ],
+  "answer": 0,
+  "why": "Hummus görs av mosade kikärter med sesampasta, citron och vitlök.",
+  "source": "https://sv.wikipedia.org/wiki/Hummus",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket är Sveriges största landskap till ytan?",
+  "options": [
+   "Lappland",
+   "Jämtland",
+   "Dalarna",
+   "Ångermanland"
+  ],
+  "answer": 0,
+  "why": "Lappland är Sveriges till ytan största landskap.",
+  "source": "https://sv.wikipedia.org/wiki/Lappland,_Sverige",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket land brukar beskrivas som format som en stövel?",
+  "options": [
+   "Italien",
+   "Grekland",
+   "Portugal",
+   "Kroatien"
+  ],
+  "answer": 0,
+  "why": "Den italienska halvön liknar en stövel som sparkar mot Sicilien.",
+  "source": "https://sv.wikipedia.org/wiki/Italien",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år inträffade Stockholms blodbad?",
+  "options": [
+   "1520",
+   "1523",
+   "1397",
+   "1611"
+  ],
+  "answer": 0,
+  "why": "Under Stockholms blodbad i november 1520 lät den danske kungen Kristian II avrätta omkring 80–100 personer.",
+  "source": "https://sv.wikipedia.org/wiki/Stockholms_blodbad",
+  "cat": "historia"
+ },
+ {
+  "q": "Hur många ben har en insekt?",
+  "options": [
+   "Sex",
+   "Åtta",
+   "Fyra",
+   "Tio"
+  ],
+  "answer": 0,
+  "why": "Insekter har tre benpar, alltså sex ben, som sitter på mellankroppen. Spindlar, som har åtta ben, är inte insekter.",
+  "source": "https://sv.wikipedia.org/wiki/Insekter",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket ord är en synonym till \"snabb\"?",
+  "options": [
+   "Kvick",
+   "Trög",
+   "Tung",
+   "Lugn"
+  ],
+  "answer": 0,
+  "why": "Kvick betyder snabb. De andra orden betyder snarare motsatsen.",
+  "source": "https://svenska.se/so/?sok=kvick",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken svensk popgrupp hade en världshit med \"The Sign\"?",
+  "options": [
+   "Ace of Base",
+   "Roxette",
+   "Europe",
+   "The Cardigans"
+  ],
+  "answer": 0,
+  "why": "Ace of Base från Göteborg fick en världshit med \"The Sign\", som toppade Billboardlistan i USA.",
+  "source": "https://sv.wikipedia.org/wiki/Ace_of_Base",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken är solsystemets största planet?",
+  "options": [
+   "Jupiter",
+   "Saturnus",
+   "Neptunus",
+   "Uranus"
+  ],
+  "answer": 0,
+  "why": "Jupiter är solsystemets största planet, med en diameter elva gånger jordens.",
+  "source": "https://sv.wikipedia.org/wiki/Jupiter",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken stad spelas tennisturneringen Wimbledon?",
+  "options": [
+   "London",
+   "Paris",
+   "New York",
+   "Melbourne"
+  ],
+  "answer": 0,
+  "why": "Wimbledon spelas i London och är den äldsta av de fyra Grand Slam-turneringarna. Den spelades första gången 1877.",
+  "source": "https://sv.wikipedia.org/wiki/Wimbledonm%C3%A4sterskapen",
+  "cat": "sport"
+ },
+ {
+  "q": "Från vilket land kommer paella?",
+  "options": [
+   "Spanien",
+   "Portugal",
+   "Italien",
+   "Mexiko"
+  ],
+  "answer": 0,
+  "why": "Paella är en risrätt från Valencia i Spanien.",
+  "source": "https://sv.wikipedia.org/wiki/Paella",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken är Sveriges tredje största stad?",
+  "options": [
+   "Malmö",
+   "Uppsala",
+   "Linköping",
+   "Örebro"
+  ],
+  "answer": 0,
+  "why": "Malmö är Sveriges tredje största stad efter Stockholm och Göteborg.",
+  "source": "https://sv.wikipedia.org/wiki/Malm%C3%B6",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken är världens största varma öken?",
+  "options": [
+   "Sahara",
+   "Gobi",
+   "Kalahari",
+   "Atacama"
+  ],
+  "answer": 0,
+  "why": "Sahara i Nordafrika är världens största varma öken, omkring 9 miljoner km².",
+  "source": "https://sv.wikipedia.org/wiki/Sahara",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år började andra världskriget?",
+  "options": [
+   "1939",
+   "1914",
+   "1941",
+   "1936"
+  ],
+  "answer": 0,
+  "why": "Andra världskriget började när Tyskland anföll Polen den 1 september 1939.",
+  "source": "https://sv.wikipedia.org/wiki/Andra_v%C3%A4rldskriget",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken av de här svamparna är dödligt giftig?",
+  "options": [
+   "Vit flugsvamp",
+   "Kantarell",
+   "Karljohansvamp",
+   "Trattkantarell"
+  ],
+  "answer": 0,
+  "why": "Vit flugsvamp är dödligt giftig och står för majoriteten av de dödliga svampförgiftningarna i Sverige.",
+  "source": "https://sv.wikipedia.org/wiki/Vit_flugsvamp",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas ord som uttalas likadant men stavas olika, som \"jul\" och \"hjul\"?",
+  "options": [
+   "Homofoner",
+   "Synonymer",
+   "Antonymer",
+   "Akronymer"
+  ],
+  "answer": 0,
+  "why": "Homofoner är ord som låter lika men stavas olika och betyder olika saker.",
+  "source": "https://sv.wikipedia.org/wiki/Homofon",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem målade \"Skriet\"?",
+  "options": [
+   "Edvard Munch",
+   "Vincent van Gogh",
+   "Carl Larsson",
+   "Anders Zorn"
+  ],
+  "answer": 0,
+  "why": "Den norske konstnären Edvard Munch målade Skriet i flera versioner, den första 1893.",
+  "source": "https://sv.wikipedia.org/wiki/Skriet",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken stjärna ligger närmast jorden?",
+  "options": [
+   "Solen",
+   "Proxima Centauri",
+   "Sirius",
+   "Polstjärnan"
+  ],
+  "answer": 0,
+  "why": "Solen är den närmaste stjärnan. Näst närmast är Proxima Centauri, drygt fyra ljusår bort.",
+  "source": "https://sv.wikipedia.org/wiki/Solen",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vad heter det stora travloppet som körs på Solvalla varje vår?",
+  "options": [
+   "Elitloppet",
+   "Svenskt Travderby",
+   "Kriteriet",
+   "Hambletonian"
+  ],
+  "answer": 0,
+  "why": "Elitloppet körs på Solvalla i Stockholm i slutet av maj sedan 1952.",
+  "source": "https://sv.wikipedia.org/wiki/Elitloppet",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken frukt torkas till russin?",
+  "options": [
+   "Vindruvor",
+   "Plommon",
+   "Fikon",
+   "Dadlar"
+  ],
+  "answer": 0,
+  "why": "Russin är torkade vindruvor. Torkade plommon kallas katrinplommon.",
+  "source": "https://sv.wikipedia.org/wiki/Russin",
+  "cat": "mat"
+ },
+ {
+  "q": "I vilken stad ligger nöjesparken Liseberg?",
+  "options": [
+   "Göteborg",
+   "Stockholm",
+   "Malmö",
+   "Uppsala"
+  ],
+  "answer": 0,
+  "why": "Liseberg i Göteborg öppnade 1923.",
+  "source": "https://sv.wikipedia.org/wiki/Liseberg",
+  "cat": "sverige"
+ },
+ {
+  "q": "På vilken ö ligger större delen av Köpenhamn?",
+  "options": [
+   "Själland",
+   "Fyn",
+   "Bornholm",
+   "Lolland"
+  ],
+  "answer": 0,
+  "why": "Köpenhamn ligger på östra Själland och delvis på Amager.",
+  "source": "https://sv.wikipedia.org/wiki/K%C3%B6penhamn",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem förlorade slaget vid Waterloo 1815?",
+  "options": [
+   "Napoleon Bonaparte",
+   "Ludvig XIV",
+   "Karl den store",
+   "Ludvig XVI"
+  ],
+  "answer": 0,
+  "why": "Napoleon besegrades vid Waterloo i dagens Belgien i juni 1815 och skickades i exil till Sankta Helena.",
+  "source": "https://sv.wikipedia.org/wiki/Slaget_vid_Waterloo",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken är världens största fågel?",
+  "options": [
+   "Struts",
+   "Emu",
+   "Albatross",
+   "Kondor"
+  ],
+  "answer": 0,
+  "why": "Strutsen är världens största och tyngsta fågel och kan bli över 2,5 meter hög.",
+  "source": "https://sv.wikipedia.org/wiki/Struts",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad heter Svenska Akademiens ordlista i förkortad form?",
+  "options": [
+   "SAOL",
+   "SAOB",
+   "NE",
+   "SO"
+  ],
+  "answer": 0,
+  "why": "Svenska Akademiens ordlista, SAOL, anger hur svenska ord stavas och böjs.",
+  "source": "https://sv.wikipedia.org/wiki/Svenska_Akademiens_ordlista",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken svensk konstnär är känd för bilderna från hemmet Lilla Hyttnäs i Sundborn?",
+  "options": [
+   "Carl Larsson",
+   "Anders Zorn",
+   "Bruno Liljefors",
+   "John Bauer"
+  ],
+  "answer": 0,
+  "why": "Carl Larssons akvareller från hemmet i Sundborn, samlade i Ett hem, blev mycket populära.",
+  "source": "https://sv.wikipedia.org/wiki/Carl_Larsson",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vem upptäckte penicillinet?",
+  "options": [
+   "Alexander Fleming",
+   "Louis Pasteur",
+   "Marie Curie",
+   "Robert Koch"
+  ],
+  "answer": 0,
+  "why": "Alexander Fleming upptäckte penicillinet 1928.",
+  "source": "https://sv.wikipedia.org/wiki/Penicillin",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur lång är en bassäng av olympisk storlek?",
+  "options": [
+   "50 meter",
+   "25 meter",
+   "100 meter",
+   "33 meter"
+  ],
+  "answer": 0,
+  "why": "Olympiska simtävlingar avgörs i en 50-metersbassäng.",
+  "source": "https://sv.wikipedia.org/wiki/Simbass%C3%A4ng",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad äter man traditionellt på torsdagar i Sverige?",
+  "options": [
+   "Ärtsoppa och pannkakor",
+   "Fiskgratäng",
+   "Pytt i panna",
+   "Köttbullar"
+  ],
+  "answer": 0,
+  "why": "Ärtsoppa med pannkakor på torsdagar är en gammal svensk tradition.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%84rtsoppa",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken stad kallas \"ruinernas och rosornas stad\"?",
+  "options": [
+   "Visby",
+   "Kalmar",
+   "Lund",
+   "Ystad"
+  ],
+  "answer": 0,
+  "why": "Visby på Gotland kallas ruinernas och rosornas stad och är ett världsarv.",
+  "source": "https://sv.wikipedia.org/wiki/Visby",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken bergskedja räknas som gränsen mellan Europa och Asien?",
+  "options": [
+   "Uralbergen",
+   "Alperna",
+   "Karpaterna",
+   "Pyrenéerna"
+  ],
+  "answer": 0,
+  "why": "Uralbergen i Ryssland räknas traditionellt som gränsen mellan Europa och Asien.",
+  "source": "https://sv.wikipedia.org/wiki/Uralbergen",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år sjönk Titanic?",
+  "options": [
+   "1912",
+   "1905",
+   "1915",
+   "1921"
+  ],
+  "answer": 0,
+  "why": "Titanic gick på ett isberg och sjönk natten till den 15 april 1912 under sin första resa.",
+  "source": "https://sv.wikipedia.org/wiki/RMS_Titanic",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket av de här djuren kan flyga?",
+  "options": [
+   "Fladdermus",
+   "Ekorre",
+   "Igelkott",
+   "Hermelin"
+  ],
+  "answer": 0,
+  "why": "Fladdermöss är de enda däggdjur som verkligen kan flyga.",
+  "source": "https://sv.wikipedia.org/wiki/Fladderm%C3%B6ss",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket av de här språken är inte ett nordiskt språk med germanskt ursprung?",
+  "options": [
+   "Finska",
+   "Norska",
+   "Isländska",
+   "Danska"
+  ],
+  "answer": 0,
+  "why": "Finska tillhör den finsk-ugriska språkfamiljen, medan norska, isländska och danska är nordgermanska språk.",
+  "source": "https://sv.wikipedia.org/wiki/Finska",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev romanen \"Doktor Glas\"?",
+  "options": [
+   "Hjalmar Söderberg",
+   "August Strindberg",
+   "Selma Lagerlöf",
+   "Verner von Heidenstam"
+  ],
+  "answer": 0,
+  "why": "Doktor Glas av Hjalmar Söderberg kom ut 1905.",
+  "source": "https://sv.wikipedia.org/wiki/Doktor_Glas",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vid hur många grader Celsius fryser vatten vid normalt lufttryck?",
+  "options": [
+   "0",
+   "−4",
+   "4",
+   "−10"
+  ],
+  "answer": 0,
+  "why": "Vatten fryser till is vid 0 °C vid normalt lufttryck.",
+  "source": "https://sv.wikipedia.org/wiki/Is",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken svensk vann herrsingeln i Wimbledon 1988?",
+  "options": [
+   "Stefan Edberg",
+   "Mats Wilander",
+   "Björn Borg",
+   "Joakim Nyström"
+  ],
+  "answer": 0,
+  "why": "Stefan Edberg vann Wimbledon 1988 och igen 1990.",
+  "source": "https://sv.wikipedia.org/wiki/Stefan_Edberg",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken ost är känd för sina stora hål?",
+  "options": [
+   "Emmentaler",
+   "Brie",
+   "Cheddar",
+   "Gorgonzola"
+  ],
+  "answer": 0,
+  "why": "Den schweiziska osten Emmentaler är känd för sina stora hål.",
+  "source": "https://sv.wikipedia.org/wiki/Emmentaler",
+  "cat": "mat"
+ },
+ {
+  "q": "Hur många ledamöter har Sveriges riksdag?",
+  "options": [
+   "349",
+   "299",
+   "350",
+   "400"
+  ],
+  "answer": 0,
+  "why": "Riksdagen har 349 ledamöter sedan valet 1976.",
+  "source": "https://sv.wikipedia.org/wiki/Sveriges_riksdag",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter Norges längsta fjord?",
+  "options": [
+   "Sognefjorden",
+   "Hardangerfjorden",
+   "Geirangerfjorden",
+   "Oslofjorden"
+  ],
+  "answer": 0,
+  "why": "Sognefjorden på Vestlandet är 205 km lång och därmed Norges längsta fjord. På sitt djupaste ställe är den 1 308 meter djup.",
+  "source": "https://sv.wikipedia.org/wiki/Sognefjorden",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken svensk kung förlorade slaget vid Poltava 1709?",
+  "options": [
+   "Karl XII",
+   "Gustav II Adolf",
+   "Karl XI",
+   "Fredrik I"
+  ],
+  "answer": 0,
+  "why": "Karl XII:s armé besegrades av Peter den stores ryska armé vid Poltava i nuvarande Ukraina 1709.",
+  "source": "https://sv.wikipedia.org/wiki/Slaget_vid_Poltava",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad kallas en grupp vargar?",
+  "options": [
+   "Flock",
+   "Hjord",
+   "Stim",
+   "Svärm"
+  ],
+  "answer": 0,
+  "why": "Vargar lever i flockar, ofta ett föräldrapar med sina ungar.",
+  "source": "https://sv.wikipedia.org/wiki/Varg",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder det franska ordet \"merci\"?",
+  "options": [
+   "Tack",
+   "Hej",
+   "Förlåt",
+   "Varsågod"
+  ],
+  "answer": 0,
+  "why": "Merci betyder tack på franska.",
+  "source": "https://en.wiktionary.org/wiki/merci",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilket svenskt band hade en världshit med \"The Final Countdown\"?",
+  "options": [
+   "Europe",
+   "Roxette",
+   "ABBA",
+   "Ace of Base"
+  ],
+  "answer": 0,
+  "why": "Europe släppte \"The Final Countdown\" 1986.",
+  "source": "https://sv.wikipedia.org/wiki/The_Final_Countdown_%28s%C3%A5ng%29",
+  "cat": "kultur"
+ },
+ {
+  "q": "Ungefär hur många ben har en vuxen människa?",
+  "options": [
+   "206",
+   "186",
+   "256",
+   "306"
+  ],
+  "answer": 0,
+  "why": "Ett vuxet människoskelett har omkring 206 ben. Nyfödda har fler, som sedan växer ihop.",
+  "source": "https://sv.wikipedia.org/wiki/M%C3%A4nniskans_skelett",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken av de här sporterna kan man slå en \"strike\"?",
+  "options": [
+   "Bowling",
+   "Golf",
+   "Curling",
+   "Tennis"
+  ],
+  "answer": 0,
+  "why": "En strike i bowling är när alla tio käglor faller på första klotet.",
+  "source": "https://sv.wikipedia.org/wiki/Bowling",
+  "cat": "sport"
+ },
+ {
+  "q": "Vanilj kommer från fröskidorna av vilken sorts växt?",
+  "options": [
+   "En orkidé",
+   "En palm",
+   "En ros",
+   "En kaktus"
+  ],
+  "answer": 0,
+  "why": "Vanilj kommer från fröskidorna av vaniljorkidén.",
+  "source": "https://sv.wikipedia.org/wiki/Vanilj",
+  "cat": "mat"
+ },
+ {
+  "q": "I vilken by tillverkas de klassiska dalahästarna?",
+  "options": [
+   "Nusnäs",
+   "Gränna",
+   "Orrefors",
+   "Kosta"
+  ],
+  "answer": 0,
+  "why": "De kända dalahästarna tillverkas i Nusnäs utanför Mora i Dalarna.",
+  "source": "https://sv.wikipedia.org/wiki/Dalah%C3%A4st",
+  "cat": "sverige"
+ },
+ {
+  "q": "I vilket land ligger inkastaden Machu Picchu?",
+  "options": [
+   "Peru",
+   "Bolivia",
+   "Chile",
+   "Ecuador"
+  ],
+  "answer": 0,
+  "why": "Machu Picchu ligger i Anderna i Peru och byggdes på 1400-talet.",
+  "source": "https://sv.wikipedia.org/wiki/Machu_Picchu",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år blev Sverige medlem i EU?",
+  "options": [
+   "1995",
+   "1991",
+   "1999",
+   "1986"
+  ],
+  "answer": 0,
+  "why": "Sverige gick med i Europeiska unionen den 1 januari 1995, efter en folkomröstning 1994.",
+  "source": "https://sv.wikipedia.org/wiki/Europeiska_unionen",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken är Sveriges enda giftiga orm?",
+  "options": [
+   "Huggorm",
+   "Snok",
+   "Hasselsnok",
+   "Kopparödla"
+  ],
+  "answer": 0,
+  "why": "Huggormen är Sveriges enda giftorm. Kopparödlan är en benlös ödla, inte en orm.",
+  "source": "https://sv.wikipedia.org/wiki/Huggorm",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad står förkortningen \"osv.\" för?",
+  "options": [
+   "och så vidare",
+   "om så vill",
+   "och sedan vidare",
+   "ombud sökes vidare"
+  ],
+  "answer": 0,
+  "why": "Osv. är en förkortning av \"och så vidare\".",
+  "source": "https://svenska.se/saol/?sok=osv",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem komponerade \"De fyra årstiderna\"?",
+  "options": [
+   "Antonio Vivaldi",
+   "Johann Sebastian Bach",
+   "Wolfgang Amadeus Mozart",
+   "Georg Friedrich Händel"
+  ],
+  "answer": 0,
+  "why": "Antonio Vivaldi skrev de fyra violinkonserterna som kallas De fyra årstiderna; de gavs ut 1725.",
+  "source": "https://sv.wikipedia.org/wiki/De_fyra_%C3%A5rstiderna",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken svensk naturforskare införde det tvådelade systemet för att namnge växter och djur?",
+  "options": [
+   "Carl von Linné",
+   "Anders Celsius",
+   "Emanuel Swedenborg",
+   "Pehr Kalm"
+  ],
+  "answer": 0,
+  "why": "Carl von Linné införde de vetenskapliga tvåordsnamnen, som Homo sapiens, på 1700-talet.",
+  "source": "https://sv.wikipedia.org/wiki/Carl_von_Linn%C3%A9",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många poäng ger en touchdown i amerikansk fotboll?",
+  "options": [
+   "6",
+   "3",
+   "7",
+   "2"
+  ],
+  "answer": 0,
+  "why": "En touchdown ger sex poäng; laget kan sedan försöka få en eller två extrapoäng.",
+  "source": "https://sv.wikipedia.org/wiki/Amerikansk_fotboll",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken tårta täcks traditionellt av grön marsipan?",
+  "options": [
+   "Prinsesstårta",
+   "Budapestbakelse",
+   "Sachertårta",
+   "Schwarzwaldtårta"
+  ],
+  "answer": 0,
+  "why": "Prinsesstårtan kallades först grön tårta. Receptet publicerades 1939 i en uppföljare till Prinsessornas kokbok av Jenny Åkerström.",
+  "source": "https://sv.wikipedia.org/wiki/Prinsesst%C3%A5rta",
+  "cat": "mat"
+ },
+ {
+  "q": "I vilken stad ligger friluftsmuseet Skansen?",
+  "options": [
+   "Stockholm",
+   "Göteborg",
+   "Uppsala",
+   "Malmö"
+  ],
+  "answer": 0,
+  "why": "Skansen på Djurgården i Stockholm grundades 1891 av Artur Hazelius.",
+  "source": "https://sv.wikipedia.org/wiki/Skansen",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter Österrikes huvudstad?",
+  "options": [
+   "Wien",
+   "Salzburg",
+   "Graz",
+   "Innsbruck"
+  ],
+  "answer": 0,
+  "why": "Wien, vid floden Donau, är Österrikes huvudstad och största stad.",
+  "source": "https://sv.wikipedia.org/wiki/Wien",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken vikingatida handelsstad låg på Björkö i Mälaren?",
+  "options": [
+   "Birka",
+   "Hedeby",
+   "Sigtuna",
+   "Uppåkra"
+  ],
+  "answer": 0,
+  "why": "Birka på Björkö var en viktig handelsplats under vikingatiden och är i dag ett världsarv.",
+  "source": "https://sv.wikipedia.org/wiki/Birka",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad äter koalan nästan uteslutande?",
+  "options": [
+   "Eukalyptusblad",
+   "Bambu",
+   "Gräs",
+   "Insekter"
+  ],
+  "answer": 0,
+  "why": "Koalan lever nästan bara på blad från eukalyptusträd.",
+  "source": "https://sv.wikipedia.org/wiki/Koala",
+  "cat": "natur"
+ },
+ {
+  "q": "Hur många nationella minoritetsspråk har Sverige?",
+  "options": [
+   "Fem",
+   "Tre",
+   "Sju",
+   "Två"
+  ],
+  "answer": 0,
+  "why": "Finska, meänkieli, samiska, romani chib och jiddisch är nationella minoritetsspråk sedan år 2000.",
+  "source": "https://sv.wikipedia.org/wiki/Minoritetsspr%C3%A5k_i_Sverige",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev \"Hundra år av ensamhet\"?",
+  "options": [
+   "Gabriel García Márquez",
+   "Pablo Neruda",
+   "Jorge Luis Borges",
+   "Isabel Allende"
+  ],
+  "answer": 0,
+  "why": "Den colombianske författaren Gabriel García Márquez gav ut romanen 1967.",
+  "source": "https://sv.wikipedia.org/wiki/Hundra_%C3%A5r_av_ensamhet",
+  "cat": "kultur"
+ },
+ {
+  "q": "Ungefär hur snabbt färdas ljuset i vakuum?",
+  "options": [
+   "300 000 km/s",
+   "30 000 km/s",
+   "3 000 km/s",
+   "3 miljoner km/s"
+  ],
+  "answer": 0,
+  "why": "Ljusets hastighet i vakuum är knappt 300 000 kilometer per sekund.",
+  "source": "https://sv.wikipedia.org/wiki/Ljusets_hastighet",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Var hölls olympiska vinterspelen 1994?",
+  "options": [
+   "Lillehammer",
+   "Albertville",
+   "Nagano",
+   "Calgary"
+  ],
+  "answer": 0,
+  "why": "Vinter-OS 1994 hölls i Lillehammer i Norge.",
+  "source": "https://sv.wikipedia.org/wiki/Olympiska_vinterspelen_1994",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är en kroppkaka?",
+  "options": [
+   "En potatisbulle med fläskfyllning",
+   "En kaka med russin",
+   "En sorts korv",
+   "En fiskbulle"
+  ],
+  "answer": 0,
+  "why": "Kroppkakor är kokta potatisbullar fyllda med fläsk och lök, populära på Öland, i Småland och på Gotland.",
+  "source": "https://sv.wikipedia.org/wiki/Kroppkaka",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken stad är känd för polkagrisar?",
+  "options": [
+   "Gränna",
+   "Ystad",
+   "Mora",
+   "Visby"
+  ],
+  "answer": 0,
+  "why": "Polkagrisar förknippas med Gränna, där Amalia Eriksson fick tillstånd att tillverka karameller 1859. Hon är den första kända tillverkaren av polkagrisar i Sverige.",
+  "source": "https://sv.wikipedia.org/wiki/Polkagris",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken stad brukar kallas Sveriges sydligaste stad?",
+  "options": [
+   "Trelleborg",
+   "Ystad",
+   "Malmö",
+   "Simrishamn"
+  ],
+  "answer": 0,
+  "why": "Trelleborg på Söderslätt i Skåne är Sveriges sydligaste stad.",
+  "source": "https://sv.wikipedia.org/wiki/Trelleborg",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år spikade Martin Luther enligt traditionen upp sina 95 teser?",
+  "options": [
+   "1517",
+   "1492",
+   "1555",
+   "1617"
+  ],
+  "answer": 0,
+  "why": "Luthers 95 teser från 1517 räknas som starten på reformationen.",
+  "source": "https://sv.wikipedia.org/wiki/Martin_Luther",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken fågel kan flyga baklänges?",
+  "options": [
+   "Kolibri",
+   "Svala",
+   "Fiskmås",
+   "Hackspett"
+  ],
+  "answer": 0,
+  "why": "Kolibrier kan stå still i luften och är de enda fåglar som kan flyga baklänges.",
+  "source": "https://sv.wikipedia.org/wiki/Kolibrier",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas ett ord som härmar ett ljud, som \"pang\" eller \"mjau\"?",
+  "options": [
+   "Onomatopoetiskt ord",
+   "Palindrom",
+   "Synonym",
+   "Akronym"
+  ],
+  "answer": 0,
+  "why": "Ljudhärmande ord kallas onomatopoetiska.",
+  "source": "https://sv.wikipedia.org/wiki/Onomatopoesi",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken svensk skådespelerska spelade Ilsa i filmen \"Casablanca\"?",
+  "options": [
+   "Ingrid Bergman",
+   "Greta Garbo",
+   "Anita Ekberg",
+   "Liv Ullmann"
+  ],
+  "answer": 0,
+  "why": "Ingrid Bergman spelade Ilsa Lund mot Humphrey Bogart i Casablanca från 1942.",
+  "source": "https://sv.wikipedia.org/wiki/Casablanca_%28film%29",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket grundämne har kemiskt tecken Fe?",
+  "options": [
+   "Järn",
+   "Fosfor",
+   "Fluor",
+   "Bly"
+  ],
+  "answer": 0,
+  "why": "Fe kommer från latinets ferrum, järn.",
+  "source": "https://sv.wikipedia.org/wiki/J%C3%A4rn",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vad heter sporten där man åker skidor och skjuter prick?",
+  "options": [
+   "Skidskytte",
+   "Nordisk kombination",
+   "Orientering",
+   "Freestyle"
+  ],
+  "answer": 0,
+  "why": "Skidskytte kombinerar längdskidåkning med gevärsskytte.",
+  "source": "https://sv.wikipedia.org/wiki/Skidskytte",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad heter den varma, kryddade vindrycken som dricks kring jul?",
+  "options": [
+   "Glögg",
+   "Must",
+   "Punsch",
+   "Cider"
+  ],
+  "answer": 0,
+  "why": "Glögg görs på kryddat vin, och den alkoholfria varianten på saft. Vanliga kryddor är kanel, kardemumma och kryddnejlika.",
+  "source": "https://sv.wikipedia.org/wiki/Gl%C3%B6gg",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket är världens högsta berg?",
+  "options": [
+   "Mount Everest",
+   "K2",
+   "Kilimanjaro",
+   "Mont Blanc"
+  ],
+  "answer": 0,
+  "why": "Mount Everest i Himalaya är drygt 8 800 meter högt och världens högsta berg över havsytan.",
+  "source": "https://sv.wikipedia.org/wiki/Mount_Everest",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem var USA:s första president?",
+  "options": [
+   "George Washington",
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "John Adams"
+  ],
+  "answer": 0,
+  "why": "George Washington var USA:s första president 1789–1797.",
+  "source": "https://sv.wikipedia.org/wiki/George_Washington",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket lövträd känns igen på sin vita bark?",
+  "options": [
+   "Björk",
+   "Ek",
+   "Lönn",
+   "Asp"
+  ],
+  "answer": 0,
+  "why": "Björken har vit näver och är Sveriges vanligaste lövträd.",
+  "source": "https://sv.wikipedia.org/wiki/Bj%C3%B6rkar",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas ett ord som bildats genom att två ord smälts ihop, som \"brunch\"?",
+  "options": [
+   "Teleskopord",
+   "Palindrom",
+   "Homonym",
+   "Akronym"
+  ],
+  "answer": 0,
+  "why": "Brunch är ett teleskopord av breakfast och lunch.",
+  "source": "https://sv.wikipedia.org/wiki/Teleskopord",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem målade \"Stjärnenatt\" från 1889?",
+  "options": [
+   "Vincent van Gogh",
+   "Claude Monet",
+   "Paul Cézanne",
+   "Paul Gauguin"
+  ],
+  "answer": 0,
+  "why": "Vincent van Gogh målade Stjärnenatt 1889. Tavlan finns på MoMA i New York.",
+  "source": "https://sv.wikipedia.org/wiki/Stj%C3%A4rnenatt",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vad kallas kraften som får saker att falla mot marken?",
+  "options": [
+   "Gravitation",
+   "Magnetism",
+   "Friktion",
+   "Elektricitet"
+  ],
+  "answer": 0,
+  "why": "Gravitationen drar föremål mot jorden och håller planeterna i sina banor.",
+  "source": "https://sv.wikipedia.org/wiki/Gravitation",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många spelare har ett handbollslag på planen samtidigt, målvakten inräknad?",
+  "options": [
+   "Sju",
+   "Sex",
+   "Elva",
+   "Fem"
+  ],
+  "answer": 0,
+  "why": "Ett handbollslag har sex utespelare och en målvakt på planen.",
+  "source": "https://sv.wikipedia.org/wiki/Handboll",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken grönsak ger borsjtj dess röda färg?",
+  "options": [
+   "Rödbetor",
+   "Morötter",
+   "Rödkål",
+   "Tomater"
+  ],
+  "answer": 0,
+  "why": "Borsjtj är en östeuropeisk soppa som får sin färg av rödbetor.",
+  "source": "https://sv.wikipedia.org/wiki/Borsjtj",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket landskap kallas \"Sveriges trädgård\"?",
+  "options": [
+   "Blekinge",
+   "Skåne",
+   "Öland",
+   "Halland"
+  ],
+  "answer": 0,
+  "why": "Blekinge kallas ofta Sveriges trädgård för sin lummiga natur och skärgård.",
+  "source": "https://sv.wikipedia.org/wiki/Blekinge",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken är Afrikas längsta flod?",
+  "options": [
+   "Nilen",
+   "Kongofloden",
+   "Niger",
+   "Zambezi"
+  ],
+  "answer": 0,
+  "why": "Nilen är Afrikas längsta flod och rinner ut i Medelhavet i Egypten.",
+  "source": "https://sv.wikipedia.org/wiki/Nilen",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år nådde Christofer Columbus Amerika?",
+  "options": [
+   "1492",
+   "1500",
+   "1453",
+   "1519"
+  ],
+  "answer": 0,
+  "why": "Columbus gick i land på en ö i Bahamas den 12 oktober 1492.",
+  "source": "https://sv.wikipedia.org/wiki/Christofer_Columbus",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket av de här djuren är ett däggdjur som lägger ägg?",
+  "options": [
+   "Näbbdjur",
+   "Delfin",
+   "Fladdermus",
+   "Känguru"
+  ],
+  "answer": 0,
+  "why": "Näbbdjuret i Australien är ett av få däggdjur som lägger ägg.",
+  "source": "https://sv.wikipedia.org/wiki/N%C3%A4bbdjur",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder uttrycket \"att ha is i magen\"?",
+  "options": [
+   "Att vara lugn",
+   "Att vara hungrig",
+   "Att frysa",
+   "Att vara arg"
+  ],
+  "answer": 0,
+  "why": "Den som har is i magen håller sig lugn och förhastar sig inte.",
+  "source": "https://svenska.se/so/?sok=is",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev \"Sagan om ringen\"?",
+  "options": [
+   "J.R.R. Tolkien",
+   "C.S. Lewis",
+   "J.K. Rowling",
+   "Roald Dahl"
+  ],
+  "answer": 0,
+  "why": "J.R.R. Tolkien gav ut Sagan om ringen 1954–1955.",
+  "source": "https://sv.wikipedia.org/wiki/Sagan_om_ringen",
+  "cat": "kultur"
+ },
+ {
+  "q": "Hur många sekunder har en timme?",
+  "options": [
+   "3 600",
+   "360",
+   "6 000",
+   "1 000"
+  ],
+  "answer": 0,
+  "why": "En timme är 60 minuter à 60 sekunder, alltså 3 600 sekunder.",
+  "source": "https://sv.wikipedia.org/wiki/Timme",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilket land uppstod curling?",
+  "options": [
+   "Skottland",
+   "Kanada",
+   "Sverige",
+   "Schweiz"
+  ],
+  "answer": 0,
+  "why": "Curling tros ha spelats i Skottland sedan slutet av 1400-talet och spreds därifrån över världen.",
+  "source": "https://sv.wikipedia.org/wiki/Curling",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad heter den italienska ugnsrätten med pastaplattor, köttfärssås och béchamelsås?",
+  "options": [
+   "Lasagne",
+   "Cannelloni",
+   "Risotto",
+   "Gnocchi"
+  ],
+  "answer": 0,
+  "why": "Lasagne lagas i lager av pastaplattor, sås och ost.",
+  "source": "https://sv.wikipedia.org/wiki/Lasagne",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken är Sveriges näst största ö?",
+  "options": [
+   "Öland",
+   "Orust",
+   "Hisingen",
+   "Värmdö"
+  ],
+  "answer": 0,
+  "why": "Öland är Sveriges näst största ö efter Gotland.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%96land",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket litet land ligger i Pyrenéerna mellan Spanien och Frankrike?",
+  "options": [
+   "Andorra",
+   "Monaco",
+   "San Marino",
+   "Liechtenstein"
+  ],
+  "answer": 0,
+  "why": "Andorra ligger högt upp i Pyrenéerna mellan Spanien och Frankrike.",
+  "source": "https://sv.wikipedia.org/wiki/Andorra",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken svensk diplomat räddade tusentals judar i Budapest 1944?",
+  "options": [
+   "Raoul Wallenberg",
+   "Folke Bernadotte",
+   "Dag Hammarskjöld",
+   "Hans Blix"
+  ],
+  "answer": 0,
+  "why": "Raoul Wallenberg utfärdade skyddspass och räddade tusentals ungerska judar.",
+  "source": "https://sv.wikipedia.org/wiki/Raoul_Wallenberg",
+  "cat": "historia"
+ },
+ {
+  "q": "Hur många armar har en sjöstjärna oftast?",
+  "options": [
+   "Fem",
+   "Sex",
+   "Åtta",
+   "Fyra"
+  ],
+  "answer": 0,
+  "why": "De flesta sjöstjärnor har fem armar, men vissa arter har betydligt fler.",
+  "source": "https://sv.wikipedia.org/wiki/Sj%C3%B6stj%C3%A4rnor",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder uttrycket \"att gå som katten kring het gröt\"?",
+  "options": [
+   "Att undvika att komma till saken",
+   "Att vara hungrig",
+   "Att gå långsamt",
+   "Att vara nyfiken"
+  ],
+  "answer": 0,
+  "why": "Uttrycket betyder att man undviker det viktiga och pratar runt det.",
+  "source": "https://svenska.se/so/?sok=gr%C3%B6t",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken kompositör skrev sin nionde symfoni trots att han var nästan helt döv?",
+  "options": [
+   "Ludwig van Beethoven",
+   "Wolfgang Amadeus Mozart",
+   "Joseph Haydn",
+   "Franz Schubert"
+  ],
+  "answer": 0,
+  "why": "Beethoven var nästan helt döv när den nionde symfonin uruppfördes 1824.",
+  "source": "https://sv.wikipedia.org/wiki/Ludwig_van_Beethoven",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken planet kallas den röda planeten?",
+  "options": [
+   "Mars",
+   "Venus",
+   "Jupiter",
+   "Merkurius"
+  ],
+  "answer": 0,
+  "why": "Mars ser röd ut på grund av järnoxid i marken.",
+  "source": "https://sv.wikipedia.org/wiki/Mars_(planet)",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur långt är Vasaloppet?",
+  "options": [
+   "90 km",
+   "45 km",
+   "60 km",
+   "120 km"
+  ],
+  "answer": 0,
+  "why": "Vasaloppet är nio mil, 90 kilometer, från Berga by i Sälen till Mora.",
+  "source": "https://sv.wikipedia.org/wiki/Vasaloppet",
+  "cat": "sport"
+ },
+ {
+  "q": "Från vilket land kommer tacos?",
+  "options": [
+   "Mexiko",
+   "Spanien",
+   "Peru",
+   "Kuba"
+  ],
+  "answer": 0,
+  "why": "Tacos är en mexikansk rätt med fyllda majs- eller vetetortillor.",
+  "source": "https://sv.wikipedia.org/wiki/Taco",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket år invigdes Ölandsbron?",
+  "options": [
+   "1972",
+   "1965",
+   "1980",
+   "1958"
+  ],
+  "answer": 0,
+  "why": "Ölandsbron mellan Kalmar och Öland invigdes 1972 och är drygt 6 km lång.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%96landsbron",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter Estlands huvudstad?",
+  "options": [
+   "Tallinn",
+   "Tartu",
+   "Riga",
+   "Vilnius"
+  ],
+  "answer": 0,
+  "why": "Tallinn är Estlands huvudstad. Riga är Lettlands och Vilnius Litauens huvudstad.",
+  "source": "https://sv.wikipedia.org/wiki/Tallinn",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken svensk var FN:s generalsekreterare 1953–1961?",
+  "options": [
+   "Dag Hammarskjöld",
+   "Hans Blix",
+   "Folke Bernadotte",
+   "Olof Palme"
+  ],
+  "answer": 0,
+  "why": "Dag Hammarskjöld var FN:s andre generalsekreterare och omkom i en flygolycka i Afrika 1961.",
+  "source": "https://sv.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket djur bygger dammar i bäckar och åar?",
+  "options": [
+   "Bäver",
+   "Utter",
+   "Bisam",
+   "Mink"
+  ],
+  "answer": 0,
+  "why": "Bävern fäller träd och bygger dammar för att höja vattennivån kring sin hydda.",
+  "source": "https://sv.wikipedia.org/wiki/B%C3%A4ver",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilken ordklass hör ordet \"hen\" till?",
+  "options": [
+   "Pronomen",
+   "Substantiv",
+   "Verb",
+   "Adjektiv"
+  ],
+  "answer": 0,
+  "why": "Hen är ett könsneutralt personligt pronomen som togs in i SAOL 2015.",
+  "source": "https://sv.wikipedia.org/wiki/Hen",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skapade Pettson och Findus?",
+  "options": [
+   "Sven Nordqvist",
+   "Gunilla Bergström",
+   "Lennart Hellsing",
+   "Ulf Stark"
+  ],
+  "answer": 0,
+  "why": "Sven Nordqvist gav ut den första boken om Pettson och Findus 1984.",
+  "source": "https://sv.wikipedia.org/wiki/Pettson_och_Findus",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket grundämne har kemiskt tecken Na?",
+  "options": [
+   "Natrium",
+   "Kväve",
+   "Nickel",
+   "Neon"
+  ],
+  "answer": 0,
+  "why": "Na kommer från latinets natrium. Kväve har tecknet N och neon Ne.",
+  "source": "https://sv.wikipedia.org/wiki/Natrium",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur högt sitter en basketkorg över golvet?",
+  "options": [
+   "3,05 meter",
+   "2,50 meter",
+   "3,50 meter",
+   "2,85 meter"
+  ],
+  "answer": 0,
+  "why": "Korgen sitter 3,05 meter över golvet, alltså tio fot.",
+  "source": "https://sv.wikipedia.org/wiki/Basket",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är pytt i panna?",
+  "options": [
+   "Tärnad potatis och kött stekt i panna",
+   "En soppa",
+   "En efterrätt",
+   "Ett bröd"
+  ],
+  "answer": 0,
+  "why": "Pytt i panna är tärnad potatis, kött och lök som steks och ofta serveras med stekt ägg och rödbetor.",
+  "source": "https://sv.wikipedia.org/wiki/Pytt_i_panna",
+  "cat": "mat"
+ },
+ {
+  "q": "I vilken byggnad i Gamla stan har Svenska Akademien sitt säte?",
+  "options": [
+   "Börshuset",
+   "Stadshuset",
+   "Riddarhuset",
+   "Konserthuset"
+  ],
+  "answer": 0,
+  "why": "Svenska Akademien har sitt säte i Börshuset vid Stortorget, där även Nobelmuseet finns.",
+  "source": "https://sv.wikipedia.org/wiki/B%C3%B6rshuset",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken älv rinner genom Umeå?",
+  "options": [
+   "Umeälven",
+   "Skellefteälven",
+   "Indalsälven",
+   "Ångermanälven"
+  ],
+  "answer": 0,
+  "why": "Umeälven rinner genom Umeå och mynnar i Bottniska viken.",
+  "source": "https://sv.wikipedia.org/wiki/Ume%C3%A4lven",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år mördades statsminister Olof Palme?",
+  "options": [
+   "1986",
+   "1982",
+   "1989",
+   "1976"
+  ],
+  "answer": 0,
+  "why": "Olof Palme sköts på Sveavägen i Stockholm den 28 februari 1986.",
+  "source": "https://sv.wikipedia.org/wiki/Mordet_p%C3%A5_Olof_Palme",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket är det största kattdjuret?",
+  "options": [
+   "Tiger",
+   "Lejon",
+   "Jaguar",
+   "Leopard"
+  ],
+  "answer": 0,
+  "why": "Tigern är det största nu levande kattdjuret.",
+  "source": "https://sv.wikipedia.org/wiki/Tiger",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket av de här orden är ett verb?",
+  "options": [
+   "Springa",
+   "Snabb",
+   "Hus",
+   "Under"
+  ],
+  "answer": 0,
+  "why": "Springa är ett verb. Snabb är adjektiv, hus substantiv och under preposition.",
+  "source": "https://sv.wikipedia.org/wiki/Verb",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev böckerna om Alfons Åberg?",
+  "options": [
+   "Gunilla Bergström",
+   "Sven Nordqvist",
+   "Inger Sandberg",
+   "Barbro Lindgren"
+  ],
+  "answer": 0,
+  "why": "Gunilla Bergström skrev och illustrerade böckerna om Alfons Åberg, den första 1972.",
+  "source": "https://sv.wikipedia.org/wiki/Alfons_%C3%85berg",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vad mäter en barometer?",
+  "options": [
+   "Lufttryck",
+   "Temperatur",
+   "Luftfuktighet",
+   "Vindhastighet"
+  ],
+  "answer": 0,
+  "why": "En barometer mäter lufttrycket, som används för att förutsäga väder.",
+  "source": "https://sv.wikipedia.org/wiki/Barometer",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken svensk tog OS-guld i höjdhopp i Aten 2004?",
+  "options": [
+   "Stefan Holm",
+   "Patrik Sjöberg",
+   "Kajsa Bergqvist",
+   "Linus Thörnblad"
+  ],
+  "answer": 0,
+  "why": "Stefan Holm vann höjdhoppet i Aten 2004 på 2,36 meter.",
+  "source": "https://sv.wikipedia.org/wiki/Stefan_Holm",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilket datum är våffeldagen i Sverige?",
+  "options": [
+   "25 mars",
+   "1 april",
+   "15 maj",
+   "4 oktober"
+  ],
+  "answer": 0,
+  "why": "Våffeldagen den 25 mars kommer av Vårfrudagen; namnet uttalades så att det lät som \"våffeldagen\".",
+  "source": "https://sv.wikipedia.org/wiki/V%C3%A5ffeldagen",
+  "cat": "mat"
+ },
+ {
+  "q": "Var hålls Nobelfesten efter prisutdelningen?",
+  "options": [
+   "Stockholms stadshus",
+   "Konserthuset",
+   "Kungliga slottet",
+   "Grand Hôtel"
+  ],
+  "answer": 0,
+  "why": "Nobelpriserna delas ut i Stockholms konserthus (fredspriset i Oslo), och banketten hålls sedan i Blå hallen i Stockholms stadshus.",
+  "source": "https://sv.wikipedia.org/wiki/Nobelfesten",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket land har huvudstaden Canberra?",
+  "options": [
+   "Australien",
+   "Nya Zeeland",
+   "Kanada",
+   "Sydafrika"
+  ],
+  "answer": 0,
+  "why": "Canberra är Australiens huvudstad, trots att Sydney och Melbourne är större.",
+  "source": "https://sv.wikipedia.org/wiki/Canberra",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken romersk stad begravdes av vulkanen Vesuvius år 79?",
+  "options": [
+   "Pompeji",
+   "Rom",
+   "Ostia",
+   "Syrakusa"
+  ],
+  "answer": 0,
+  "why": "Pompeji täcktes av aska vid Vesuvius utbrott år 79 och grävdes fram från 1700-talet.",
+  "source": "https://sv.wikipedia.org/wiki/Pompeji",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad kallas stadiet mellan larv och färdig fjäril?",
+  "options": [
+   "Puppa",
+   "Nymf",
+   "Yngel",
+   "Grodyngel"
+  ],
+  "answer": 0,
+  "why": "Fjärilslarven förvandlas till en puppa, och ur puppan kommer den färdiga fjärilen.",
+  "source": "https://sv.wikipedia.org/wiki/Fj%C3%A4rilar",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder förkortningen \"etc.\"?",
+  "options": [
+   "och så vidare",
+   "till exempel",
+   "det vill säga",
+   "efter Kristus"
+  ],
+  "answer": 0,
+  "why": "Etc. kommer från latinets et cetera, \"och så vidare\".",
+  "source": "https://svenska.se/so/?sok=etcetera",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken opera av Mozart handlar om prins Tamino och fågelfängaren Papageno?",
+  "options": [
+   "Trollflöjten",
+   "Figaros bröllop",
+   "Don Giovanni",
+   "Così fan tutte"
+  ],
+  "answer": 0,
+  "why": "Trollflöjten hade premiär i Wien 1791, samma år som Mozart dog.",
+  "source": "https://sv.wikipedia.org/wiki/Trollfl%C3%B6jten",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vem formulerade den allmänna gravitationslagen?",
+  "options": [
+   "Isaac Newton",
+   "Galileo Galilei",
+   "Johannes Kepler",
+   "Albert Einstein"
+  ],
+  "answer": 0,
+  "why": "Isaac Newton presenterade gravitationslagen i Principia 1687.",
+  "source": "https://sv.wikipedia.org/wiki/Isaac_Newton",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Var hölls olympiska sommarspelen 2000?",
+  "options": [
+   "Sydney",
+   "Atlanta",
+   "Aten",
+   "Peking"
+  ],
+  "answer": 0,
+  "why": "Sommar-OS 2000 hölls i Sydney i Australien.",
+  "source": "https://sv.wikipedia.org/wiki/Olympiska_sommarspelen_2000",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken nöt används för att göra marsipan?",
+  "options": [
+   "Mandel",
+   "Hasselnöt",
+   "Valnöt",
+   "Jordnöt"
+  ],
+  "answer": 0,
+  "why": "Marsipan görs av mald mandel och socker.",
+  "source": "https://sv.wikipedia.org/wiki/Marsipan",
+  "cat": "mat"
+ },
+ {
+  "q": "Vad heter den största ön i Gamla stan i Stockholm?",
+  "options": [
+   "Stadsholmen",
+   "Helgeandsholmen",
+   "Riddarholmen",
+   "Strömsborg"
+  ],
+  "answer": 0,
+  "why": "Stadsholmen är den största ön i Gamla stan och den där Kungliga slottet ligger.",
+  "source": "https://sv.wikipedia.org/wiki/Stadsholmen",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter sundet mellan Skåne och Själland?",
+  "options": [
+   "Öresund",
+   "Kattegatt",
+   "Skagerrak",
+   "Lilla Bält"
+  ],
+  "answer": 0,
+  "why": "Öresund skiljer Skåne från Själland och är som smalast cirka 3,5 km, mellan Helsingborg och Helsingör.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%96resund",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år slutade Sveriges senaste krig?",
+  "options": [
+   "1814",
+   "1809",
+   "1905",
+   "1658"
+  ],
+  "answer": 0,
+  "why": "Sveriges senaste krig var fälttåget mot Norge sommaren 1814.",
+  "source": "https://sv.wikipedia.org/wiki/F%C3%A4ltt%C3%A5get_mot_Norge",
+  "cat": "historia"
+ },
+ {
+  "q": "Ungefär hur länge är en elefant dräktig?",
+  "options": [
+   "22 månader",
+   "9 månader",
+   "12 månader",
+   "36 månader"
+  ],
+  "answer": 0,
+  "why": "Elefanter har den längsta dräktigheten bland landdjur, omkring 22 månader.",
+  "source": "https://sv.wikipedia.org/wiki/Elefanter",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket språk har engelskan lånat ordet \"smorgasbord\" från?",
+  "options": [
+   "Svenska",
+   "Danska",
+   "Norska",
+   "Tyska"
+  ],
+  "answer": 0,
+  "why": "Smorgasbord är lånat från svenskans smörgåsbord, av smörgås och bord.",
+  "source": "https://en.wiktionary.org/wiki/smorgasbord",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem vann Eurovision Song Contest 2012 för Sverige med \"Euphoria\"?",
+  "options": [
+   "Loreen",
+   "Måns Zelmerlöw",
+   "Carola",
+   "Charlotte Perrelli"
+  ],
+  "answer": 0,
+  "why": "Loreen vann i Baku 2012 med Euphoria och vann igen 2023 med Tattoo.",
+  "source": "https://sv.wikipedia.org/wiki/Euphoria_(s%C3%A5ng)",
+  "cat": "kultur"
+ },
+ {
+  "q": "Hur många kromosomer har en människa normalt?",
+  "options": [
+   "46",
+   "23",
+   "48",
+   "44"
+  ],
+  "answer": 0,
+  "why": "Människan har normalt 46 kromosomer, ordnade i 23 par.",
+  "source": "https://sv.wikipedia.org/wiki/Kromosom",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken gren tog Carolina Klüft OS-guld 2004?",
+  "options": [
+   "Sjukamp",
+   "Höjdhopp",
+   "Längdhopp",
+   "Spjutkastning"
+  ],
+  "answer": 0,
+  "why": "Carolina Klüft vann sjukampen i Aten 2004.",
+  "source": "https://sv.wikipedia.org/wiki/Carolina_Kl%C3%BCft",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad görs tofu av?",
+  "options": [
+   "Sojabönor",
+   "Ris",
+   "Kikärter",
+   "Vete"
+  ],
+  "answer": 0,
+  "why": "Tofu görs av sojamjölk som får koagulera och pressas till block.",
+  "source": "https://sv.wikipedia.org/wiki/Tofu",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken stad är residensstad i Västerbottens län?",
+  "options": [
+   "Umeå",
+   "Skellefteå",
+   "Luleå",
+   "Lycksele"
+  ],
+  "answer": 0,
+  "why": "Umeå är residensstad i Västerbottens län. Luleå är residensstad i Norrbottens län.",
+  "source": "https://sv.wikipedia.org/wiki/V%C3%A4sterbottens_l%C3%A4n",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken världsdel är störst till ytan?",
+  "options": [
+   "Asien",
+   "Afrika",
+   "Nordamerika",
+   "Antarktis"
+  ],
+  "answer": 0,
+  "why": "Asien är den största världsdelen, både till yta och folkmängd.",
+  "source": "https://sv.wikipedia.org/wiki/Asien",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem utvecklade boktryckarkonsten med lösa typer i Europa på 1400-talet?",
+  "options": [
+   "Johannes Gutenberg",
+   "Leonardo da Vinci",
+   "Galileo Galilei",
+   "Martin Luther"
+  ],
+  "answer": 0,
+  "why": "Johannes Gutenberg i Mainz tryckte sin berömda bibel på 1450-talet.",
+  "source": "https://sv.wikipedia.org/wiki/Johannes_Gutenberg",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket djur har den längsta halsen?",
+  "options": [
+   "Giraff",
+   "Struts",
+   "Kamel",
+   "Flamingo"
+  ],
+  "answer": 0,
+  "why": "Giraffens hals kan vara omkring två meter lång men har bara sju halskotor, som de flesta däggdjur.",
+  "source": "https://sv.wikipedia.org/wiki/Giraff",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas en del som läggs till först i ett ord, som \"o-\" i \"olycklig\"?",
+  "options": [
+   "Prefix",
+   "Suffix",
+   "Stam",
+   "Ändelse"
+  ],
+  "answer": 0,
+  "why": "Ett prefix läggs före ordstammen. Ett suffix läggs efter.",
+  "source": "https://sv.wikipedia.org/wiki/Prefix",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem målade \"Midsommardans\"?",
+  "options": [
+   "Anders Zorn",
+   "Carl Larsson",
+   "Bruno Liljefors",
+   "Albert Engström"
+  ],
+  "answer": 0,
+  "why": "Anders Zorn målade Midsommardans 1897. Tavlan finns på Nationalmuseum.",
+  "source": "https://sv.wikipedia.org/wiki/Midsommardans_(m%C3%A5lning)",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken svensk kemist införde de kemiska tecknen med bokstäver, som O och H?",
+  "options": [
+   "Jöns Jacob Berzelius",
+   "Carl Wilhelm Scheele",
+   "Svante Arrhenius",
+   "Alfred Nobel"
+  ],
+  "answer": 0,
+  "why": "Jöns Jacob Berzelius införde de bokstavsbaserade kemiska tecknen i början av 1800-talet.",
+  "source": "https://sv.wikipedia.org/wiki/J%C3%B6ns_Jacob_Berzelius",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken sport spelas i den svenska högstaligan Allsvenskan?",
+  "options": [
+   "Fotboll",
+   "Ishockey",
+   "Handboll",
+   "Bandy"
+  ],
+  "answer": 0,
+  "why": "Allsvenskan är Sveriges högsta division i fotboll för herrar och startade 1924.",
+  "source": "https://sv.wikipedia.org/wiki/Allsvenskan",
+  "cat": "sport"
+ },
+ {
+  "q": "Från vilket land kommer fetaost?",
+  "options": [
+   "Grekland",
+   "Italien",
+   "Frankrike",
+   "Spanien"
+  ],
+  "answer": 0,
+  "why": "Feta är en skyddad grekisk ost, traditionellt gjord på får- och getmjölk.",
+  "source": "https://sv.wikipedia.org/wiki/Feta",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken är Nordens högsta kyrkobyggnad?",
+  "options": [
+   "Uppsala domkyrka",
+   "Lunds domkyrka",
+   "Storkyrkan",
+   "Linköpings domkyrka"
+  ],
+  "answer": 0,
+  "why": "Uppsala domkyrka är Nordens högsta kyrka; tornen är 118,7 meter höga. Den är också Nordens största gotiska kyrkobyggnad.",
+  "source": "https://sv.wikipedia.org/wiki/Uppsala_domkyrka",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket EU-land har flest invånare?",
+  "options": [
+   "Tyskland",
+   "Frankrike",
+   "Italien",
+   "Spanien"
+  ],
+  "answer": 0,
+  "why": "Tyskland är EU:s folkrikaste land och har näst flest invånare i Europa efter Ryssland.",
+  "source": "https://sv.wikipedia.org/wiki/Tyskland",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år blev Finland självständigt?",
+  "options": [
+   "1917",
+   "1809",
+   "1905",
+   "1945"
+  ],
+  "answer": 0,
+  "why": "Finland förklarade sig självständigt från Ryssland den 6 december 1917.",
+  "source": "https://sv.wikipedia.org/wiki/Finlands_sj%C3%A4lvst%C3%A4ndighet",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken fågel används ofta som symbol för fred?",
+  "options": [
+   "Duva",
+   "Svan",
+   "Stork",
+   "Örn"
+  ],
+  "answer": 0,
+  "why": "Den vita duvan, ofta med en olivkvist, är en gammal symbol för fred.",
+  "source": "https://sv.wikipedia.org/wiki/Fredsduva",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket ord är en synonym till \"ledsen\"?",
+  "options": [
+   "Sorgsen",
+   "Glad",
+   "Arg",
+   "Pigg"
+  ],
+  "answer": 0,
+  "why": "Sorgsen betyder ledsen eller bedrövad.",
+  "source": "https://svenska.se/so/?sok=sorgsen",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilket svenskt band hade en världshit med \"It Must Have Been Love\"?",
+  "options": [
+   "Roxette",
+   "Europe",
+   "ABBA",
+   "Ace of Base"
+  ],
+  "answer": 0,
+  "why": "Roxettes låt blev en världshit när den användes i filmen Pretty Woman 1990.",
+  "source": "https://sv.wikipedia.org/wiki/It_Must_Have_Been_Love",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket slags blodkärl leder blodet bort från hjärtat?",
+  "options": [
+   "Artär",
+   "Ven",
+   "Lymfkärl",
+   "Gallgång"
+  ],
+  "answer": 0,
+  "why": "Artärer leder blod från hjärtat ut i kroppen; vener leder det tillbaka.",
+  "source": "https://sv.wikipedia.org/wiki/Art%C3%A4r",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många set kan en herrmatch i Wimbledon som mest bestå av?",
+  "options": [
+   "Fem",
+   "Tre",
+   "Fyra",
+   "Sju"
+  ],
+  "answer": 0,
+  "why": "I Grand Slam-turneringarna spelar herrarna bäst av fem set.",
+  "source": "https://sv.wikipedia.org/wiki/Tennis",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är en semla fylld med?",
+  "options": [
+   "Mandelmassa och grädde",
+   "Sylt och grädde",
+   "Vaniljkräm",
+   "Chokladkräm"
+  ],
+  "answer": 0,
+  "why": "Semlan är en vetebulle fylld med mandelmassa och vispad grädde.",
+  "source": "https://sv.wikipedia.org/wiki/Semla",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket land har huvudstaden Ottawa?",
+  "options": [
+   "Kanada",
+   "USA",
+   "Australien",
+   "Irland"
+  ],
+  "answer": 0,
+  "why": "Ottawa i provinsen Ontario är Kanadas huvudstad.",
+  "source": "https://sv.wikipedia.org/wiki/Ottawa",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem ledde Sovjetunionen under andra världskriget?",
+  "options": [
+   "Josef Stalin",
+   "Vladimir Lenin",
+   "Nikita Chrusjtjov",
+   "Leonid Brezjnev"
+  ],
+  "answer": 0,
+  "why": "Josef Stalin var Sovjetunionens ledare från slutet av 1920-talet till sin död 1953.",
+  "source": "https://sv.wikipedia.org/wiki/Josef_Stalin",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket djur är känt för att kunna byta färg?",
+  "options": [
+   "Kameleont",
+   "Leguan",
+   "Gecko",
+   "Salamander"
+  ],
+  "answer": 0,
+  "why": "Kameleonter kan ändra färg, bland annat för att visa sinnesstämning och reglera värme.",
+  "source": "https://sv.wikipedia.org/wiki/Kameleonter",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad är motsatsen till \"tung\"?",
+  "options": [
+   "Lätt",
+   "Stor",
+   "Svag",
+   "Mjuk"
+  ],
+  "answer": 0,
+  "why": "Tung och lätt är antonymer när det gäller vikt.",
+  "source": "https://svenska.se/so/?sok=tung",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev romanen \"Kejsarn av Portugallien\"?",
+  "options": [
+   "Selma Lagerlöf",
+   "Hjalmar Bergman",
+   "August Strindberg",
+   "Vilhelm Moberg"
+  ],
+  "answer": 0,
+  "why": "Selma Lagerlöf gav ut Kejsarn av Portugallien 1914.",
+  "source": "https://sv.wikipedia.org/wiki/Kejsarn_av_Portugallien",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket är det hårdaste naturliga materialet?",
+  "options": [
+   "Diamant",
+   "Granit",
+   "Järn",
+   "Kvarts"
+  ],
+  "answer": 0,
+  "why": "Diamant är det hårdaste naturligt förekommande materialet och består av kol.",
+  "source": "https://sv.wikipedia.org/wiki/Diamant",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur många spelare har ett volleybollag på planen samtidigt?",
+  "options": [
+   "Sex",
+   "Fem",
+   "Sju",
+   "Nio"
+  ],
+  "answer": 0,
+  "why": "I inomhusvolleyboll har varje lag sex spelare på planen.",
+  "source": "https://sv.wikipedia.org/wiki/Volleyboll",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad heter den japanska nudelsoppan med buljong, som ofta toppas med ägg och fläsk?",
+  "options": [
+   "Ramen",
+   "Pho",
+   "Laksa",
+   "Pad thai"
+  ],
+  "answer": 0,
+  "why": "Ramen är en japansk nudelsoppa. Pho kommer från Vietnam och laksa från Malaysia och Singapore.",
+  "source": "https://sv.wikipedia.org/wiki/Ramen",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket landskap ligger längst söderut i Sverige?",
+  "options": [
+   "Skåne",
+   "Blekinge",
+   "Halland",
+   "Småland"
+  ],
+  "answer": 0,
+  "why": "Skåne är Sveriges sydligaste landskap.",
+  "source": "https://sv.wikipedia.org/wiki/Sk%C3%A5ne",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter Lettlands huvudstad?",
+  "options": [
+   "Riga",
+   "Tallinn",
+   "Vilnius",
+   "Kaunas"
+  ],
+  "answer": 0,
+  "why": "Riga är Lettlands huvudstad och den största staden i Baltikum.",
+  "source": "https://sv.wikipedia.org/wiki/Riga",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken kungaätt har suttit på Sveriges tron sedan 1818?",
+  "options": [
+   "Bernadotte",
+   "Vasa",
+   "Holstein-Gottorp",
+   "Pfalz"
+  ],
+  "answer": 0,
+  "why": "Ätten Bernadotte har regerat sedan Karl XIV Johan, född Jean Baptiste Bernadotte, blev kung 1818.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%84tten_Bernadotte",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad kallas en hane hos höns?",
+  "options": [
+   "Tupp",
+   "Höna",
+   "Kyckling",
+   "Kalkon"
+  ],
+  "answer": 0,
+  "why": "Hanen kallas tupp och honan höna.",
+  "source": "https://sv.wikipedia.org/wiki/Tamh%C3%B6ns",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket ord rimmar på \"katt\"?",
+  "options": [
+   "Hatt",
+   "Kalv",
+   "Kast",
+   "Kort"
+  ],
+  "answer": 0,
+  "why": "Katt och hatt slutar på samma ljud och rimmar.",
+  "source": "https://sv.wikipedia.org/wiki/Rim",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken film av Ruben Östlund vann Guldpalmen i Cannes 2017?",
+  "options": [
+   "The Square",
+   "Triangle of Sadness",
+   "Turist",
+   "Play"
+  ],
+  "answer": 0,
+  "why": "The Square vann Guldpalmen 2017. Östlund vann igen 2022 med Triangle of Sadness.",
+  "source": "https://sv.wikipedia.org/wiki/The_Square",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vad heter galaxen som solsystemet ligger i?",
+  "options": [
+   "Vintergatan",
+   "Andromedagalaxen",
+   "Stora magellanska molnet",
+   "Triangelgalaxen"
+  ],
+  "answer": 0,
+  "why": "Solsystemet ligger i Vintergatan, en spiralgalax.",
+  "source": "https://sv.wikipedia.org/wiki/Vintergatan",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilket land arrangerade fotbolls-VM för herrar 1958?",
+  "options": [
+   "Sverige",
+   "Schweiz",
+   "Chile",
+   "England"
+  ],
+  "answer": 0,
+  "why": "VM 1958 spelades i Sverige, som tog silver efter förlust mot Brasilien i finalen.",
+  "source": "https://sv.wikipedia.org/wiki/V%C3%A4rldsm%C3%A4sterskapet_i_fotboll_1958",
+  "cat": "sport"
+ },
+ {
+  "q": "Från vilket land kommer gulasch?",
+  "options": [
+   "Ungern",
+   "Österrike",
+   "Tjeckien",
+   "Polen"
+  ],
+  "answer": 0,
+  "why": "Gulasch är en ungersk gryta kryddad med paprika.",
+  "source": "https://sv.wikipedia.org/wiki/Gulasch",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken stad brukar kallas Sveriges äldsta stad?",
+  "options": [
+   "Sigtuna",
+   "Uppsala",
+   "Örebro",
+   "Visby"
+  ],
+  "answer": 0,
+  "why": "Sigtuna grundades omkring år 980 av Erik Segersäll och brukar kallas Sveriges äldsta stad.",
+  "source": "https://sv.wikipedia.org/wiki/Sigtuna",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken svensk stad ligger vägg i vägg med finska Torneå?",
+  "options": [
+   "Haparanda",
+   "Pajala",
+   "Övertorneå",
+   "Kalix"
+  ],
+  "answer": 0,
+  "why": "Haparanda och Torneå ligger vid Torneälvens mynning och har växt ihop över riksgränsen.",
+  "source": "https://sv.wikipedia.org/wiki/Haparanda",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år landsteg de allierade i Normandie?",
+  "options": [
+   "1944",
+   "1942",
+   "1945",
+   "1943"
+  ],
+  "answer": 0,
+  "why": "Landstigningen i Normandie, D-dagen, skedde den 6 juni 1944.",
+  "source": "https://sv.wikipedia.org/wiki/Operation_Overlord",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket är världens största landlevande rovdjur?",
+  "options": [
+   "Isbjörn",
+   "Tiger",
+   "Lejon",
+   "Varg"
+  ],
+  "answer": 0,
+  "why": "Isbjörnen är det största landlevande rovdjuret; hanar kan väga över 500 kg.",
+  "source": "https://sv.wikipedia.org/wiki/Isbj%C3%B6rn",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder det spanska ordet \"gracias\"?",
+  "options": [
+   "Tack",
+   "Hej",
+   "Ja",
+   "God natt"
+  ],
+  "answer": 0,
+  "why": "Gracias betyder tack på spanska.",
+  "source": "https://en.wiktionary.org/wiki/gracias",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev romanen \"Bröderna Karamazov\"?",
+  "options": [
+   "Fjodor Dostojevskij",
+   "Lev Tolstoj",
+   "Anton Tjechov",
+   "Nikolaj Gogol"
+  ],
+  "answer": 0,
+  "why": "Fjodor Dostojevskij gav ut Bröderna Karamazov 1879–1880.",
+  "source": "https://sv.wikipedia.org/wiki/Br%C3%B6derna_Karamazov",
+  "cat": "kultur"
+ },
+ {
+  "q": "Ungefär vilken temperatur är den absoluta nollpunkten?",
+  "options": [
+   "−273 °C",
+   "−100 °C",
+   "−459 °C",
+   "−200 °C"
+  ],
+  "answer": 0,
+  "why": "Absoluta nollpunkten är 0 kelvin, ungefär −273,15 °C.",
+  "source": "https://sv.wikipedia.org/wiki/Absoluta_nollpunkten",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur lång är ordinarie speltid i en fotbollsmatch?",
+  "options": [
+   "90 minuter",
+   "80 minuter",
+   "100 minuter",
+   "60 minuter"
+  ],
+  "answer": 0,
+  "why": "En fotbollsmatch är två halvlekar om 45 minuter.",
+  "source": "https://sv.wikipedia.org/wiki/Fotboll",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad heter den franska grytan med nötkött långkokt i rött vin?",
+  "options": [
+   "Boeuf bourguignon",
+   "Coq au vin",
+   "Ratatouille",
+   "Quiche lorraine"
+  ],
+  "answer": 0,
+  "why": "Boeuf bourguignon kommer från Bourgogne. Coq au vin görs i stället på kyckling.",
+  "source": "https://sv.wikipedia.org/wiki/Boeuf_bourguignon",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken svensk stad brukar kallas \"Lilla London\"?",
+  "options": [
+   "Göteborg",
+   "Malmö",
+   "Norrköping",
+   "Karlskrona"
+  ],
+  "answer": 0,
+  "why": "Göteborg kallas Lilla London på grund av sina starka handelsband med Storbritannien.",
+  "source": "https://sv.wikipedia.org/wiki/G%C3%B6teborg",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket hav ligger mellan Grekland och Turkiet?",
+  "options": [
+   "Egeiska havet",
+   "Joniska havet",
+   "Adriatiska havet",
+   "Svarta havet"
+  ],
+  "answer": 0,
+  "why": "Egeiska havet ligger mellan Grekland och Turkiet och är fullt av öar.",
+  "source": "https://sv.wikipedia.org/wiki/Egeiska_havet",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken egyptisk drottning var allierad med Marcus Antonius?",
+  "options": [
+   "Kleopatra",
+   "Nefertiti",
+   "Hatshepsut",
+   "Ankhesenamun"
+  ],
+  "answer": 0,
+  "why": "Kleopatra VII och Marcus Antonius besegrades vid Actium 31 f.Kr.",
+  "source": "https://sv.wikipedia.org/wiki/Kleopatra_VII",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken fisk vandrar upp i älvarna för att leka?",
+  "options": [
+   "Lax",
+   "Torsk",
+   "Sill",
+   "Makrill"
+  ],
+  "answer": 0,
+  "why": "Laxen lever i havet men vandrar upp i älvarna för att leka där den själv kläcktes.",
+  "source": "https://sv.wikipedia.org/wiki/Lax",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas tecknet @ på svenska?",
+  "options": [
+   "Snabel-a",
+   "Et-tecken",
+   "Paragraf",
+   "Tilde"
+  ],
+  "answer": 0,
+  "why": "@ kallas snabel-a på svenska. & kallas et-tecken.",
+  "source": "https://sv.wikipedia.org/wiki/Snabel-a",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem gjorde skulpturen \"Tänkaren\"?",
+  "options": [
+   "Auguste Rodin",
+   "Michelangelo",
+   "Carl Milles",
+   "Gian Lorenzo Bernini"
+  ],
+  "answer": 0,
+  "why": "Den franske skulptören Auguste Rodin skapade Tänkaren i slutet av 1800-talet.",
+  "source": "https://sv.wikipedia.org/wiki/T%C3%A4nkaren",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vem fick Nobelpris i både fysik och kemi?",
+  "options": [
+   "Marie Curie",
+   "Lise Meitner",
+   "Rosalind Franklin",
+   "Ada Lovelace"
+  ],
+  "answer": 0,
+  "why": "Marie Curie fick fysikpriset 1903 och kemipriset 1911.",
+  "source": "https://sv.wikipedia.org/wiki/Marie_Curie",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken svensk golfspelare vann tio majortävlingar för damer?",
+  "options": [
+   "Annika Sörenstam",
+   "Liselotte Neumann",
+   "Helen Alfredsson",
+   "Anna Nordqvist"
+  ],
+  "answer": 0,
+  "why": "Annika Sörenstam vann tio majortitlar och räknas som en av de bästa golfspelarna genom tiderna.",
+  "source": "https://sv.wikipedia.org/wiki/Annika_S%C3%B6renstam",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är raggmunk?",
+  "options": [
+   "Potatispannkaka",
+   "Risgrynsgröt",
+   "Fiskbulle",
+   "Kanelbulle"
+  ],
+  "answer": 0,
+  "why": "Raggmunk är stekt pannkaka på riven rå potatis, ofta med fläsk och lingon.",
+  "source": "https://sv.wikipedia.org/wiki/Raggmunk",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken landsdel är störst i Sverige?",
+  "options": [
+   "Norrland",
+   "Svealand",
+   "Götaland",
+   "Lappland"
+  ],
+  "answer": 0,
+  "why": "Norrland utgör ungefär tre femtedelar av Sveriges yta.",
+  "source": "https://sv.wikipedia.org/wiki/Norrland",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken är världens längsta bergskedja på land?",
+  "options": [
+   "Anderna",
+   "Himalaya",
+   "Klippiga bergen",
+   "Alperna"
+  ],
+  "answer": 0,
+  "why": "Anderna löper omkring 7 000 km längs Sydamerikas västkust.",
+  "source": "https://sv.wikipedia.org/wiki/Anderna",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år avskaffades slaveriet i hela USA genom det 13:e tillägget till konstitutionen?",
+  "options": [
+   "1865",
+   "1776",
+   "1812",
+   "1901"
+  ],
+  "answer": 0,
+  "why": "Det 13:e tillägget som förbjöd slaveri trädde i kraft i december 1865.",
+  "source": "https://sv.wikipedia.org/wiki/Trettonde_till%C3%A4gget_till_USA%3As_konstitution",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken fågel lägger sina ägg i andra fåglars bon?",
+  "options": [
+   "Gök",
+   "Skata",
+   "Kråka",
+   "Ringduva"
+  ],
+  "answer": 0,
+  "why": "Göken lägger ägg i andra fåglars bon och låter dem föda upp ungen.",
+  "source": "https://sv.wikipedia.org/wiki/G%C3%B6k",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket ord betyder \"mycket gammal\"?",
+  "options": [
+   "Uråldrig",
+   "Nymodig",
+   "Färsk",
+   "Ungdomlig"
+  ],
+  "answer": 0,
+  "why": "Uråldrig betyder mycket gammal.",
+  "source": "https://svenska.se/so/?sok=ur%C3%A5ldrig",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken skulptör hade sitt hem och sin ateljé på Millesgården på Lidingö?",
+  "options": [
+   "Carl Milles",
+   "Johan Tobias Sergel",
+   "Christian Eriksson",
+   "Bror Hjorth"
+  ],
+  "answer": 0,
+  "why": "Carl Milles och Olga Milles byggde Millesgården, som i dag är museum.",
+  "source": "https://sv.wikipedia.org/wiki/Millesg%C3%A5rden",
+  "cat": "kultur"
+ },
+ {
+  "q": "Hur många grader är en rät vinkel?",
+  "options": [
+   "90",
+   "45",
+   "180",
+   "60"
+  ],
+  "answer": 0,
+  "why": "En rät vinkel är 90 grader.",
+  "source": "https://sv.wikipedia.org/wiki/R%C3%A4t_vinkel",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken stad ligger fotbollsarenan Camp Nou?",
+  "options": [
+   "Barcelona",
+   "Madrid",
+   "Sevilla",
+   "Valencia"
+  ],
+  "answer": 0,
+  "why": "Camp Nou är FC Barcelonas hemmaarena.",
+  "source": "https://sv.wikipedia.org/wiki/Camp_Nou",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är en smörgåstårta?",
+  "options": [
+   "En tårta av bröd med smörgåspålägg",
+   "En sockerkaka",
+   "En glasstårta",
+   "En ostkaka"
+  ],
+  "answer": 0,
+  "why": "Smörgåstårtan byggs av bröd i lager med fyllning av till exempel räkor, skinka eller lax.",
+  "source": "https://sv.wikipedia.org/wiki/Sm%C3%B6rg%C3%A5st%C3%A5rta",
+  "cat": "mat"
+ },
+ {
+  "q": "Vad heter vandringsleden mellan Abisko och Hemavan?",
+  "options": [
+   "Kungsleden",
+   "Sörmlandsleden",
+   "Skåneleden",
+   "Pilgrimsleden"
+  ],
+  "answer": 0,
+  "why": "Kungsleden är omkring 440 km lång och går genom fjällen mellan Abisko och Hemavan.",
+  "source": "https://sv.wikipedia.org/wiki/Kungsleden",
+  "cat": "sverige"
+ },
+ {
+  "q": "I vilket land ligger berget Kilimanjaro?",
+  "options": [
+   "Tanzania",
+   "Kenya",
+   "Uganda",
+   "Etiopien"
+  ],
+  "answer": 0,
+  "why": "Kilimanjaro, Afrikas högsta berg, ligger i norra Tanzania nära gränsen mot Kenya.",
+  "source": "https://sv.wikipedia.org/wiki/Kilimanjaro",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken stad var huvudstad i Bysantinska riket?",
+  "options": [
+   "Konstantinopel",
+   "Rom",
+   "Aten",
+   "Alexandria"
+  ],
+  "answer": 0,
+  "why": "Konstantinopel, dagens Istanbul, var Bysantinska rikets huvudstad fram till 1453.",
+  "source": "https://sv.wikipedia.org/wiki/Bysantinska_riket",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken är världens största ödla?",
+  "options": [
+   "Komodovaran",
+   "Grön leguan",
+   "Kameleont",
+   "Gilaödla"
+  ],
+  "answer": 0,
+  "why": "Komodovaranen i Indonesien kan bli omkring tre meter lång.",
+  "source": "https://sv.wikipedia.org/wiki/Komodovaran",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder uttrycket \"att ta tjuren vid hornen\"?",
+  "options": [
+   "Att ta itu med ett problem",
+   "Att bli arg",
+   "Att arbeta på en gård",
+   "Att vara dumdristig"
+  ],
+  "answer": 0,
+  "why": "Att ta tjuren vid hornen är att modigt ta itu med en svår uppgift.",
+  "source": "https://svenska.se/so/?sok=tjur",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilka skrev musikalen \"Kristina från Duvemåla\"?",
+  "options": [
+   "Benny Andersson och Björn Ulvaeus",
+   "Tim Rice och Andrew Lloyd Webber",
+   "Povel Ramel och Hasse Alfredson",
+   "Tomas Ledin och Per Gessle"
+  ],
+  "answer": 0,
+  "why": "Benny Andersson och Björn Ulvaeus skrev musikalen, som bygger på Vilhelm Mobergs utvandrarromaner och hade premiär 1995.",
+  "source": "https://sv.wikipedia.org/wiki/Kristina_fr%C3%A5n_Duvem%C3%A5la",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket organ renar blodet och bildar urin?",
+  "options": [
+   "Njurarna",
+   "Levern",
+   "Lungorna",
+   "Mjälten"
+  ],
+  "answer": 0,
+  "why": "Njurarna filtrerar blodet och bildar urin.",
+  "source": "https://sv.wikipedia.org/wiki/Njure",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vad kallas det när en spelare gör tre mål i samma match?",
+  "options": [
+   "Hattrick",
+   "Hole in one",
+   "Strike",
+   "Serveess"
+  ],
+  "answer": 0,
+  "why": "Tre mål av samma spelare i en match kallas hattrick.",
+  "source": "https://sv.wikipedia.org/wiki/Hattrick",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken frukt används i en klassisk tarte tatin?",
+  "options": [
+   "Äpplen",
+   "Päron",
+   "Plommon",
+   "Persikor"
+  ],
+  "answer": 0,
+  "why": "Tarte tatin är en upp-och-nedvänd fransk äppelpaj.",
+  "source": "https://sv.wikipedia.org/wiki/Tarte_Tatin",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken ö kallas \"solens och vindarnas ö\"?",
+  "options": [
+   "Öland",
+   "Gotland",
+   "Orust",
+   "Ven"
+  ],
+  "answer": 0,
+  "why": "Öland kallas solens och vindarnas ö.",
+  "source": "https://sv.wikipedia.org/wiki/%C3%96land",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken amerikansk stad kallas \"The Big Apple\"?",
+  "options": [
+   "New York",
+   "Chicago",
+   "Los Angeles",
+   "Boston"
+  ],
+  "answer": 0,
+  "why": "New York har smeknamnet The Big Apple.",
+  "source": "https://sv.wikipedia.org/wiki/New_York",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem var Sveriges kung under andra världskriget?",
+  "options": [
+   "Gustaf V",
+   "Gustaf VI Adolf",
+   "Oscar II",
+   "Carl XVI Gustaf"
+  ],
+  "answer": 0,
+  "why": "Gustaf V var kung 1907–1950, alltså under hela andra världskriget.",
+  "source": "https://sv.wikipedia.org/wiki/Gustaf_V",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad kallas en fårhona?",
+  "options": [
+   "Tacka",
+   "Get",
+   "Sugga",
+   "Kviga"
+  ],
+  "answer": 0,
+  "why": "Fårhonan kallas tacka och hanen bagge.",
+  "source": "https://sv.wikipedia.org/wiki/F%C3%A5r",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket av de här orden är ett adjektiv?",
+  "options": [
+   "Vacker",
+   "Springa",
+   "Bord",
+   "Och"
+  ],
+  "answer": 0,
+  "why": "Vacker är ett adjektiv. Springa är verb, bord substantiv och och konjunktion.",
+  "source": "https://sv.wikipedia.org/wiki/Adjektiv",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem sjöng \"Gabriellas sång\" i filmen \"Så som i himmelen\"?",
+  "options": [
+   "Helen Sjöholm",
+   "Carola Häggkvist",
+   "Sarah Dawn Finer",
+   "Lisa Nilsson"
+  ],
+  "answer": 0,
+  "why": "Helen Sjöholm spelade Gabriella och sjöng sången i filmen från 2004.",
+  "source": "https://sv.wikipedia.org/wiki/Gabriellas_s%C3%A5ng",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket grundämne är vanligast i universum?",
+  "options": [
+   "Väte",
+   "Helium",
+   "Syre",
+   "Kol"
+  ],
+  "answer": 0,
+  "why": "Väte är det vanligaste grundämnet i universum, följt av helium.",
+  "source": "https://sv.wikipedia.org/wiki/V%C3%A4te",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Ungefär hur långt är ett halvmaraton?",
+  "options": [
+   "21,1 km",
+   "25 km",
+   "20 km",
+   "15 km"
+  ],
+  "answer": 0,
+  "why": "Ett halvmaraton är hälften av ett maraton, 21,0975 km.",
+  "source": "https://sv.wikipedia.org/wiki/Halvmaraton",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad heter den mexikanska såsen av tomat, lök och chili?",
+  "options": [
+   "Salsa",
+   "Pesto",
+   "Aioli",
+   "Tzatziki"
+  ],
+  "answer": 0,
+  "why": "Salsa betyder sås på spanska; den mexikanska varianten görs ofta av tomat, lök och chili.",
+  "source": "https://sv.wikipedia.org/wiki/Salsa_%28s%C3%A5s%29",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken svensk stad kallas ibland \"Nordens Venedig\"?",
+  "options": [
+   "Stockholm",
+   "Göteborg",
+   "Karlstad",
+   "Norrköping"
+  ],
+  "answer": 0,
+  "why": "Stockholm, byggt på öar mellan Mälaren och Saltsjön, kallas ibland Nordens Venedig.",
+  "source": "https://sv.wikipedia.org/wiki/Stockholm",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken är Sveriges djupaste sjö?",
+  "options": [
+   "Hornavan",
+   "Vättern",
+   "Torneträsk",
+   "Siljan"
+  ],
+  "answer": 0,
+  "why": "Hornavan i Lappland är Sveriges djupaste sjö, omkring 210 meter på det djupaste stället.",
+  "source": "https://sv.wikipedia.org/wiki/Hornavan",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år grundades Förenta nationerna?",
+  "options": [
+   "1945",
+   "1919",
+   "1950",
+   "1939"
+  ],
+  "answer": 0,
+  "why": "FN grundades 1945, efter andra världskriget. Nationernas förbund bildades 1920.",
+  "source": "https://sv.wikipedia.org/wiki/F%C3%B6renta_nationerna",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken svensk växt fångar insekter med klibbiga hår på bladen?",
+  "options": [
+   "Sileshår",
+   "Maskros",
+   "Blåklocka",
+   "Ljung"
+  ],
+  "answer": 0,
+  "why": "Sileshår är en köttätande växt som fångar insekter med klibbiga körtelhår.",
+  "source": "https://sv.wikipedia.org/wiki/Silesh%C3%A5r",
+  "cat": "natur"
+ },
+ {
+  "q": "Hur många vokaler har det svenska alfabetet?",
+  "options": [
+   "Nio",
+   "Sex",
+   "Sju",
+   "Åtta"
+  ],
+  "answer": 0,
+  "why": "Svenskan har nio vokalbokstäver: a, e, i, o, u, y, å, ä och ö.",
+  "source": "https://sv.wikipedia.org/wiki/Svenska_alfabetet",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skrev \"Röde Orm\"?",
+  "options": [
+   "Frans G. Bengtsson",
+   "Vilhelm Moberg",
+   "Jan Guillou",
+   "Eyvind Johnson"
+  ],
+  "answer": 0,
+  "why": "Frans G. Bengtsson gav ut vikingaromanen Röde Orm i två delar 1941 och 1945.",
+  "source": "https://sv.wikipedia.org/wiki/R%C3%B6de_Orm",
+  "cat": "kultur"
+ },
+ {
+  "q": "Hur många hörn har en kub?",
+  "options": [
+   "Åtta",
+   "Sex",
+   "Tolv",
+   "Fyra"
+  ],
+  "answer": 0,
+  "why": "En kub har åtta hörn, tolv kanter och sex sidor.",
+  "source": "https://sv.wikipedia.org/wiki/Kub",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken boxare kallade sig \"The Greatest\"?",
+  "options": [
+   "Muhammad Ali",
+   "Mike Tyson",
+   "Joe Frazier",
+   "George Foreman"
+  ],
+  "answer": 0,
+  "why": "Muhammad Ali, född Cassius Clay, kallade sig The Greatest.",
+  "source": "https://sv.wikipedia.org/wiki/Muhammad_Ali",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilket land förknippas mest med \"fish and chips\"?",
+  "options": [
+   "Storbritannien",
+   "Frankrike",
+   "Spanien",
+   "Tyskland"
+  ],
+  "answer": 0,
+  "why": "Fish and chips, friterad fisk med pommes frites, är en klassisk brittisk rätt.",
+  "source": "https://sv.wikipedia.org/wiki/Fish_and_chips",
+  "cat": "mat"
+ },
+ {
+  "q": "I vilket landskap ligger sjön Siljan?",
+  "options": [
+   "Dalarna",
+   "Värmland",
+   "Jämtland",
+   "Härjedalen"
+  ],
+  "answer": 0,
+  "why": "Siljan ligger i Dalarna, med orter som Mora, Rättvik och Leksand runt sjön.",
+  "source": "https://sv.wikipedia.org/wiki/Siljan",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilket av de här länderna består av flest öar?",
+  "options": [
+   "Indonesien",
+   "Japan",
+   "Grekland",
+   "Island"
+  ],
+  "answer": 0,
+  "why": "Indonesien består av över 17 000 öar och är världens största önation.",
+  "source": "https://sv.wikipedia.org/wiki/Indonesien",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken svensk tog patent på en förbättrad skiftnyckel 1892?",
+  "options": [
+   "Johan Petter Johansson",
+   "Gustaf de Laval",
+   "Lars Magnus Ericsson",
+   "Baltzar von Platen"
+  ],
+  "answer": 0,
+  "why": "Johan Petter Johansson i Enköping fick patent på sin skiftnyckel 1892.",
+  "source": "https://sv.wikipedia.org/wiki/Johan_Petter_Johansson",
+  "cat": "historia"
+ },
+ {
+  "q": "Hur många ben har en krabba, klorna inräknade?",
+  "options": [
+   "Tio",
+   "Åtta",
+   "Sex",
+   "Tolv"
+  ],
+  "answer": 0,
+  "why": "Krabbor tillhör de tiofotade kräftdjuren; det främsta benparet är klor.",
+  "source": "https://sv.wikipedia.org/wiki/Krabbor",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder det engelska ordet \"library\"?",
+  "options": [
+   "Bibliotek",
+   "Bokhandel",
+   "Laboratorium",
+   "Lärosal"
+  ],
+  "answer": 0,
+  "why": "Library betyder bibliotek. En bokhandel heter bookshop eller bookstore.",
+  "source": "https://en.wiktionary.org/wiki/library",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skapade kommissarie Kurt Wallander?",
+  "options": [
+   "Henning Mankell",
+   "Stieg Larsson",
+   "Maj Sjöwall",
+   "Håkan Nesser"
+  ],
+  "answer": 0,
+  "why": "Henning Mankell skrev den första Wallanderromanen, Mördare utan ansikte, 1991.",
+  "source": "https://sv.wikipedia.org/wiki/Kurt_Wallander",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vad kallas vetenskapen om arv och gener?",
+  "options": [
+   "Genetik",
+   "Ekologi",
+   "Geologi",
+   "Botanik"
+  ],
+  "answer": 0,
+  "why": "Genetik är läran om arvsanlag och hur egenskaper ärvs.",
+  "source": "https://sv.wikipedia.org/wiki/Genetik",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken sport tävlar man i Tour de France?",
+  "options": [
+   "Cykling",
+   "Löpning",
+   "Rodd",
+   "Bilsport"
+  ],
+  "answer": 0,
+  "why": "Tour de France är världens mest kända etapplopp i cykel och kördes första gången 1903.",
+  "source": "https://sv.wikipedia.org/wiki/Tour_de_France",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilket sädesslag görs popcorn av?",
+  "options": [
+   "Majs",
+   "Ris",
+   "Vete",
+   "Havre"
+  ],
+  "answer": 0,
+  "why": "Popcorn görs av en majssort vars kärnor exploderar när de hettas upp.",
+  "source": "https://sv.wikipedia.org/wiki/Popcorn",
+  "cat": "mat"
+ },
+ {
+  "q": "Vad heter Portugals huvudstad?",
+  "options": [
+   "Lissabon",
+   "Porto",
+   "Madrid",
+   "Sevilla"
+  ],
+  "answer": 0,
+  "why": "Lissabon vid floden Tejo är Portugals huvudstad och största stad.",
+  "source": "https://sv.wikipedia.org/wiki/Lissabon",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket år började första världskriget?",
+  "options": [
+   "1914",
+   "1912",
+   "1918",
+   "1905"
+  ],
+  "answer": 0,
+  "why": "Första världskriget bröt ut sommaren 1914 och slutade i november 1918.",
+  "source": "https://sv.wikipedia.org/wiki/F%C3%B6rsta_v%C3%A4rldskriget",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad äter pandor nästan uteslutande?",
+  "options": [
+   "Bambu",
+   "Eukalyptus",
+   "Bär",
+   "Fisk"
+  ],
+  "answer": 0,
+  "why": "Jättepandan lever nästan helt på bambu. Eukalyptus äts av koalor.",
+  "source": "https://sv.wikipedia.org/wiki/J%C3%A4ttepanda",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad är motsatsen till \"tidig\"?",
+  "options": [
+   "Sen",
+   "Snabb",
+   "Ny",
+   "Kort"
+  ],
+  "answer": 0,
+  "why": "Tidig och sen är antonymer.",
+  "source": "https://svenska.se/so/?sok=tidig",
+  "cat": "språk"
+ },
+ {
+  "q": "Vad heter planeten närmast solen?",
+  "options": [
+   "Merkurius",
+   "Venus",
+   "Mars",
+   "Jorden"
+  ],
+  "answer": 0,
+  "why": "Merkurius är solsystemets innersta planet.",
+  "source": "https://sv.wikipedia.org/wiki/Merkurius",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken sport använder man en fjäderboll?",
+  "options": [
+   "Badminton",
+   "Squash",
+   "Pingis",
+   "Tennis"
+  ],
+  "answer": 0,
+  "why": "Badminton spelas med en fjäderboll, även kallad volant.",
+  "source": "https://sv.wikipedia.org/wiki/Badminton",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad kallas den japanska rätten med rå fisk skuren i skivor, utan ris?",
+  "options": [
+   "Sashimi",
+   "Sushi",
+   "Tempura",
+   "Teriyaki"
+  ],
+  "answer": 0,
+  "why": "Sashimi är rå fisk utan ris. Sushi bygger alltid på kryddat ris.",
+  "source": "https://sv.wikipedia.org/wiki/Sashimi",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken stad ligger vid Göta älvs mynning?",
+  "options": [
+   "Göteborg",
+   "Trollhättan",
+   "Uddevalla",
+   "Kungälv"
+  ],
+  "answer": 0,
+  "why": "Göta älv mynnar i Kattegatt vid Göteborg.",
+  "source": "https://sv.wikipedia.org/wiki/G%C3%B6ta_%C3%A4lv",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken svensk skald skrev \"Fredmans epistlar\"?",
+  "options": [
+   "Carl Michael Bellman",
+   "Evert Taube",
+   "Esaias Tegnér",
+   "Erik Axel Karlfeldt"
+  ],
+  "answer": 0,
+  "why": "Carl Michael Bellman gav ut Fredmans epistlar 1790.",
+  "source": "https://sv.wikipedia.org/wiki/Fredmans_epistlar",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken flod rinner genom Wien, Budapest och Belgrad?",
+  "options": [
+   "Donau",
+   "Rhen",
+   "Elbe",
+   "Oder"
+  ],
+  "answer": 0,
+  "why": "Donau rinner genom fyra huvudstäder: Wien, Bratislava, Budapest och Belgrad.",
+  "source": "https://sv.wikipedia.org/wiki/Donau",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem målade taket i Sixtinska kapellet?",
+  "options": [
+   "Michelangelo",
+   "Rafael",
+   "Leonardo da Vinci",
+   "Botticelli"
+  ],
+  "answer": 0,
+  "why": "Michelangelo målade Sixtinska kapellets tak 1508–1512.",
+  "source": "https://sv.wikipedia.org/wiki/Sixtinska_kapellet",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket träd ger kottar och har barr som sitter två och två?",
+  "options": [
+   "Tall",
+   "Gran",
+   "En",
+   "Lärk"
+  ],
+  "answer": 0,
+  "why": "Tallens barr sitter parvis. Granens barr sitter ett och ett runt kvisten.",
+  "source": "https://sv.wikipedia.org/wiki/Tall",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder det engelska ordet \"weather\"?",
+  "options": [
+   "Väder",
+   "Vatten",
+   "Vecka",
+   "Vind"
+  ],
+  "answer": 0,
+  "why": "Weather betyder väder. Vind heter wind.",
+  "source": "https://en.wiktionary.org/wiki/weather",
+  "cat": "språk"
+ },
+ {
+  "q": "Hur många sidor har en hexagon?",
+  "options": [
+   "Sex",
+   "Fem",
+   "Sju",
+   "Åtta"
+  ],
+  "answer": 0,
+  "why": "En hexagon, eller sexhörning, har sex sidor.",
+  "source": "https://sv.wikipedia.org/wiki/Hexagon",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Hur ofta hålls olympiska sommarspel normalt?",
+  "options": [
+   "Vart fjärde år",
+   "Vartannat år",
+   "Varje år",
+   "Vart femte år"
+  ],
+  "answer": 0,
+  "why": "Sommar-OS hålls normalt vart fjärde år; vinter-OS ligger förskjutet två år.",
+  "source": "https://sv.wikipedia.org/wiki/Olympiska_spelen",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad heter den grekiska yoghurtsåsen med gurka och vitlök?",
+  "options": [
+   "Tzatziki",
+   "Hummus",
+   "Aioli",
+   "Raita"
+  ],
+  "answer": 0,
+  "why": "Tzatziki görs av yoghurt, riven gurka och vitlök.",
+  "source": "https://sv.wikipedia.org/wiki/Tzatziki",
+  "cat": "mat"
+ },
+ {
+  "q": "Var ligger skeppssättningen Ales stenar?",
+  "options": [
+   "Kåseberga utanför Ystad",
+   "Trelleborg",
+   "Simrishamn",
+   "Lund"
+  ],
+  "answer": 0,
+  "why": "Ales stenar är en skeppssättning med 59 stenar på åsen vid Kåseberga i Ystads kommun.",
+  "source": "https://sv.wikipedia.org/wiki/Ales_stenar",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vem skrev visan \"Så skimrande var aldrig havet\"?",
+  "options": [
+   "Evert Taube",
+   "Cornelis Vreeswijk",
+   "Lasse Dahlquist",
+   "Nils Ferlin"
+  ],
+  "answer": 0,
+  "why": "Evert Taube skrev visan, som kom ut på 1940-talet.",
+  "source": "https://sv.wikipedia.org/wiki/Evert_Taube",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket land har flest invånare i Norden?",
+  "options": [
+   "Sverige",
+   "Danmark",
+   "Finland",
+   "Norge"
+  ],
+  "answer": 0,
+  "why": "Sverige har drygt tio miljoner invånare, fler än något annat nordiskt land.",
+  "source": "https://sv.wikipedia.org/wiki/Norden",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken drottning abdikerade från Sveriges tron 1654?",
+  "options": [
+   "Kristina",
+   "Ulrika Eleonora",
+   "Lovisa Ulrika",
+   "Margareta"
+  ],
+  "answer": 0,
+  "why": "Drottning Kristina abdikerade 1654, konverterade till katolicismen och flyttade till Rom.",
+  "source": "https://sv.wikipedia.org/wiki/Drottning_Kristina",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken insekt gör honung?",
+  "options": [
+   "Bi",
+   "Geting",
+   "Fjäril",
+   "Myra"
+  ],
+  "answer": 0,
+  "why": "Honungsbin samlar nektar och gör honung av den.",
+  "source": "https://sv.wikipedia.org/wiki/Honungsbi",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder \"att slå två flugor i en smäll\"?",
+  "options": [
+   "Att klara två saker på en gång",
+   "Att vara snabb",
+   "Att bli arg",
+   "Att jaga insekter"
+  ],
+  "answer": 0,
+  "why": "Uttrycket betyder att uträtta två saker med en och samma handling.",
+  "source": "https://svenska.se/so/?sok=fluga",
+  "cat": "språk"
+ },
+ {
+  "q": "Vem skapade det system för att namnge växter och djur som fortfarande används?",
+  "options": [
+   "Carl von Linné",
+   "Anders Celsius",
+   "Jöns Jacob Berzelius",
+   "Carl Wilhelm Scheele"
+  ],
+  "answer": 0,
+  "why": "Carl von Linné införde binomial nomenklatur, med släkt- och artnamn, i mitten av 1700-talet.",
+  "source": "https://sv.wikipedia.org/wiki/Carl_von_Linn%C3%A9",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken svensk slalomåkare vann 86 världscuptävlingar?",
+  "options": [
+   "Ingemar Stenmark",
+   "Pernilla Wiberg",
+   "Anja Pärson",
+   "André Myhrer"
+  ],
+  "answer": 0,
+  "why": "Ingemar Stenmark vann 86 världscuplopp, ett rekord som stod sig i årtionden.",
+  "source": "https://sv.wikipedia.org/wiki/Ingemar_Stenmark",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är huvudingrediensen i Janssons frestelse, förutom potatis?",
+  "options": [
+   "Ansjovis",
+   "Sill",
+   "Lax",
+   "Räkor"
+  ],
+  "answer": 0,
+  "why": "Janssons frestelse görs med svensk ansjovis, som egentligen är skarpsill i kryddlag.",
+  "source": "https://sv.wikipedia.org/wiki/Janssons_frestelse",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken kanal går från Vänern via Vättern till Östersjön?",
+  "options": [
+   "Göta kanal",
+   "Dalslands kanal",
+   "Södertälje kanal",
+   "Strömsholms kanal"
+  ],
+  "answer": 0,
+  "why": "Göta kanal invigdes 1832 och går från Sjötorp vid Vänern via Vättern till Slätbaken vid Mem. Tillsammans med Trollhätte kanal och Göta älv bildar den en vattenväg tvärs genom Sverige.",
+  "source": "https://sv.wikipedia.org/wiki/G%C3%B6ta_kanal",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken svensk sopran kallades \"den svenska näktergalen\"?",
+  "options": [
+   "Jenny Lind",
+   "Birgit Nilsson",
+   "Zarah Leander",
+   "Elisabeth Söderström"
+  ],
+  "answer": 0,
+  "why": "Jenny Lind (1820–1887) blev världsberömd och kallades den svenska näktergalen.",
+  "source": "https://sv.wikipedia.org/wiki/Jenny_Lind",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilket hav ligger norr om Turkiet?",
+  "options": [
+   "Svarta havet",
+   "Kaspiska havet",
+   "Röda havet",
+   "Egeiska havet"
+  ],
+  "answer": 0,
+  "why": "Svarta havet ligger mellan Turkiet i söder och Ukraina och Ryssland i norr.",
+  "source": "https://sv.wikipedia.org/wiki/Svarta_havet",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken romersk fältherre korsade Rubicon år 49 f.Kr.?",
+  "options": [
+   "Julius Caesar",
+   "Pompejus",
+   "Augustus",
+   "Hannibal"
+  ],
+  "answer": 0,
+  "why": "Julius Caesar gick över floden Rubicon med sin armé, vilket utlöste ett inbördeskrig.",
+  "source": "https://sv.wikipedia.org/wiki/Rubicon",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket är Sveriges enda vilda kattdjur?",
+  "options": [
+   "Lodjur",
+   "Järv",
+   "Mård",
+   "Utter"
+  ],
+  "answer": 0,
+  "why": "Lodjuret är Sveriges enda vilda kattdjur. Järven är ett mårddjur.",
+  "source": "https://sv.wikipedia.org/wiki/Lodjur",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas en person som inte äter kött men äter fisk?",
+  "options": [
+   "Pescetarian",
+   "Vegan",
+   "Flexitarian",
+   "Lakto-ovo-vegetarian"
+  ],
+  "answer": 0,
+  "why": "En pescetarian avstår från kött men äter fisk och skaldjur.",
+  "source": "https://sv.wikipedia.org/wiki/Pescetarianism",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken svensk uppfinnare kallas \"den svenska mekanikens fader\"?",
+  "options": [
+   "Christopher Polhem",
+   "Alfred Nobel",
+   "John Ericsson",
+   "Gustaf Dalén"
+  ],
+  "answer": 0,
+  "why": "Christopher Polhem (1661–1751) konstruerade bland annat maskiner för gruvdriften i Falun och grundade Stjärnsunds manufakturverk.",
+  "source": "https://sv.wikipedia.org/wiki/Christopher_Polhem",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken sport tävlar man om Stanley Cup?",
+  "options": [
+   "Ishockey",
+   "Basket",
+   "Fotboll",
+   "Baseboll"
+  ],
+  "answer": 0,
+  "why": "Stanley Cup delas ut till vinnaren av slutspelet i NHL.",
+  "source": "https://sv.wikipedia.org/wiki/Stanley_Cup",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilket datum firas samernas nationaldag?",
+  "options": [
+   "6 februari",
+   "6 juni",
+   "13 december",
+   "1 maj"
+  ],
+  "answer": 0,
+  "why": "Samernas nationaldag firas den 6 februari, till minne av det första samiska landsmötet i Trondheim 1917.",
+  "source": "https://sv.wikipedia.org/wiki/Samernas_nationaldag",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken svensk konstnär, känd för porträtt och nakenstudier, hade sitt hem i Mora?",
+  "options": [
+   "Anders Zorn",
+   "Carl Larsson",
+   "Bruno Liljefors",
+   "Ernst Josephson"
+  ],
+  "answer": 0,
+  "why": "Anders Zorn bodde i Mora, där Zornmuseet och Zorngården finns i dag.",
+  "source": "https://sv.wikipedia.org/wiki/Anders_Zorn",
+  "cat": "kultur"
+ },
+ {
+  "q": "I vilket land ligger staden Marrakech?",
+  "options": [
+   "Marocko",
+   "Tunisien",
+   "Egypten",
+   "Algeriet"
+  ],
+  "answer": 0,
+  "why": "Marrakech är en av Marockos största och mest kända städer.",
+  "source": "https://sv.wikipedia.org/wiki/Marrakech",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vem ledde upproret mot unionskungen Erik av Pommern som bröt ut 1434?",
+  "options": [
+   "Engelbrekt Engelbrektsson",
+   "Sten Sture den äldre",
+   "Gustav Vasa",
+   "Karl Knutsson"
+  ],
+  "answer": 0,
+  "why": "Bergsmannen och frälsemannen Engelbrekt Engelbrektsson ledde upproret mot Erik av Pommern 1434 och blev rikshövitsman 1435.",
+  "source": "https://sv.wikipedia.org/wiki/Engelbrekt_Engelbrektsson",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilken fågel är Sveriges största hönsfågel?",
+  "options": [
+   "Tjäder",
+   "Orre",
+   "Fasan",
+   "Järpe"
+  ],
+  "answer": 0,
+  "why": "Tjädertuppen kan väga över fyra kilo och är Sveriges största hönsfågel.",
+  "source": "https://sv.wikipedia.org/wiki/Tj%C3%A4der",
+  "cat": "natur"
+ },
+ {
+  "q": "Vilket ord stavas rätt?",
+  "options": [
+   "Intressant",
+   "Intresant",
+   "Interessant",
+   "Interesant"
+  ],
+  "answer": 0,
+  "why": "Intressant stavas med två s men bara ett r.",
+  "source": "https://svenska.se/so/?sok=intressant",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken metall utvanns i Falu gruva?",
+  "options": [
+   "Koppar",
+   "Silver",
+   "Järn",
+   "Guld"
+  ],
+  "answer": 0,
+  "why": "Falu gruva var under 1600-talet en av världens största kopparproducenter.",
+  "source": "https://sv.wikipedia.org/wiki/Falu_gruva",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "Vilken svensk tennisspelare vann Wimbledon 1988 och 1990?",
+  "options": [
+   "Stefan Edberg",
+   "Mats Wilander",
+   "Björn Borg",
+   "Joakim Nyström"
+  ],
+  "answer": 0,
+  "why": "Stefan Edberg vann Wimbledon 1988 och 1990.",
+  "source": "https://sv.wikipedia.org/wiki/Stefan_Edberg",
+  "cat": "sport"
+ },
+ {
+  "q": "Från vilka landskap kommer kroppkakor traditionellt?",
+  "options": [
+   "Öland och Småland",
+   "Skåne",
+   "Norrbotten",
+   "Dalarna"
+  ],
+  "answer": 0,
+  "why": "Kroppkakor finns i olika varianter från Småland, Blekinge, Öland och Gotland.",
+  "source": "https://sv.wikipedia.org/wiki/Kroppkakor",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilken stad är känd för sina tändstickor och har ett tändsticksmuseum?",
+  "options": [
+   "Jönköping",
+   "Kalmar",
+   "Växjö",
+   "Gävle"
+  ],
+  "answer": 0,
+  "why": "Jönköping var centrum för svensk tändsticksindustri från 1840-talet.",
+  "source": "https://sv.wikipedia.org/wiki/T%C3%A4ndsticksmuseet",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vilken svensk skådespelerska blev Hollywoodstjärna och sa \"I want to be alone\"?",
+  "options": [
+   "Greta Garbo",
+   "Ingrid Bergman",
+   "Anita Ekberg",
+   "Zarah Leander"
+  ],
+  "answer": 0,
+  "why": "Greta Garbo sa repliken i filmen Grand Hotel 1932 och drog sig senare helt undan offentligheten.",
+  "source": "https://sv.wikipedia.org/wiki/Greta_Garbo",
+  "cat": "kultur"
+ },
+ {
+  "q": "Vilken av dessa öar tillhör Danmark?",
+  "options": [
+   "Bornholm",
+   "Gotland",
+   "Åland",
+   "Saaremaa"
+  ],
+  "answer": 0,
+  "why": "Bornholm i Östersjön tillhör Danmark. Åland är finskt och Saaremaa estniskt.",
+  "source": "https://sv.wikipedia.org/wiki/Bornholm",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilket svenskt helgon grundade klostret i Vadstena?",
+  "options": [
+   "Heliga Birgitta",
+   "Sankta Ragnhild",
+   "Sankt Erik",
+   "Sankta Elin"
+  ],
+  "answer": 0,
+  "why": "Birgitta Birgersdotter grundade Birgittinorden. Klostret i Vadstena invigdes 1384, elva år efter hennes död 1373.",
+  "source": "https://sv.wikipedia.org/wiki/Heliga_Birgitta",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket djur samlar på sig mat i form av svamp som det torkar i träden?",
+  "options": [
+   "Ekorre",
+   "Igelkott",
+   "Grävling",
+   "Hare"
+  ],
+  "answer": 0,
+  "why": "Ekorrar lägger upp förråd och hänger ibland upp svamp i träden för att torka.",
+  "source": "https://sv.wikipedia.org/wiki/Ekorre",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad betyder \"att ana ugglor i mossen\"?",
+  "options": [
+   "Att misstänka att något är fel",
+   "Att vara ute sent",
+   "Att vara klok",
+   "Att gå vilse"
+  ],
+  "answer": 0,
+  "why": "Att ana ugglor i mossen betyder att misstänka att något inte står rätt till.",
+  "source": "https://svenska.se/so/?sok=uggla",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilken svensk fick Nobelpriset i fysik 1912 för den automatiska fyren?",
+  "options": [
+   "Gustaf Dalén",
+   "Hannes Alfvén",
+   "Manne Siegbahn",
+   "Svante Arrhenius"
+  ],
+  "answer": 0,
+  "why": "Gustaf Dalén fick fysikpriset 1912 för sina självverkande regulatorer till fyrar och lysbojar. Den mest kända är solventilen.",
+  "source": "https://sv.wikipedia.org/wiki/Gustaf_Dal%C3%A9n",
+  "cat": "vetenskap"
+ },
+ {
+  "q": "I vilken gren tävlar man med en stav och en ribba?",
+  "options": [
+   "Stavhopp",
+   "Höjdhopp",
+   "Längdhopp",
+   "Häcklöpning"
+  ],
+  "answer": 0,
+  "why": "I stavhopp tar sig hopparen över ribban med hjälp av en böjlig stav.",
+  "source": "https://sv.wikipedia.org/wiki/Stavhopp",
+  "cat": "sport"
+ },
+ {
+  "q": "Vad är lutfisk gjord av?",
+  "options": [
+   "Torkad fisk som lagts i lut",
+   "Rökt sill",
+   "Gravad lax",
+   "Saltad makrill"
+  ],
+  "answer": 0,
+  "why": "Lutfisk är torkad fisk, i Sverige oftast långa eller sej, som blötläggs i lut och sedan sköljs.",
+  "source": "https://sv.wikipedia.org/wiki/Lutfisk",
+  "cat": "mat"
+ },
+ {
+  "q": "I vilken stad ligger Sveriges äldsta universitet?",
+  "options": [
+   "Uppsala",
+   "Lund",
+   "Stockholm",
+   "Göteborg"
+  ],
+  "answer": 0,
+  "why": "Uppsala universitet grundades 1477 och är Nordens äldsta.",
+  "source": "https://sv.wikipedia.org/wiki/Uppsala_universitet",
+  "cat": "sverige"
+ },
+ {
+  "q": "Vad heter Schweiz huvudstad, eller förbundsstad?",
+  "options": [
+   "Bern",
+   "Zürich",
+   "Genève",
+   "Basel"
+  ],
+  "answer": 0,
+  "why": "Bern är Schweiz förbundsstad och regeringssäte. Zürich är den största staden.",
+  "source": "https://sv.wikipedia.org/wiki/Bern",
+  "cat": "geografi"
+ },
+ {
+  "q": "Vilken stad på Gotland var en viktig medlem av Hansan?",
+  "options": [
+   "Visby",
+   "Slite",
+   "Hemse",
+   "Klintehamn"
+  ],
+  "answer": 0,
+  "why": "Visby var under medeltiden en betydande hansestad och har kvar sin ringmur.",
+  "source": "https://sv.wikipedia.org/wiki/Visby",
+  "cat": "historia"
+ },
+ {
+  "q": "Vilket av dessa djur går i vinterdvala?",
+  "options": [
+   "Igelkott",
+   "Älg",
+   "Räv",
+   "Hare"
+  ],
+  "answer": 0,
+  "why": "Igelkotten går i vinterdvala. Älg, räv och hare är aktiva hela vintern.",
+  "source": "https://sv.wikipedia.org/wiki/Igelkott",
+  "cat": "natur"
+ },
+ {
+  "q": "Vad kallas en bokstav som inte är en vokal?",
+  "options": [
+   "Konsonant",
+   "Diftong",
+   "Stavelse",
+   "Accent"
+  ],
+  "answer": 0,
+  "why": "Bokstäver som inte är vokaler kallas konsonanter, till exempel b, k och s.",
+  "source": "https://sv.wikipedia.org/wiki/Konsonant",
+  "cat": "språk"
+ },
+ {
+  "q": "Vilket land vann det första fotbolls-VM för herrar 1930?",
+  "options": [
+   "Uruguay",
+   "Brasilien",
+   "Argentina",
+   "Italien"
+  ],
+  "answer": 0,
+  "why": "Uruguay arrangerade och vann det första VM 1930 efter finalseger mot Argentina.",
+  "source": "https://sv.wikipedia.org/wiki/V%C3%A4rldsm%C3%A4sterskapet_i_fotboll_1930",
+  "cat": "sport"
+ },
+ {
+  "q": "Vilken grönsak är huvudingrediensen i borsjtj?",
+  "options": [
+   "Rödbetor",
+   "Kål",
+   "Morötter",
+   "Potatis"
+  ],
+  "answer": 0,
+  "why": "Borsjtj är en östeuropeisk soppa som får sin röda färg av rödbetor.",
+  "source": "https://sv.wikipedia.org/wiki/Borsjtj",
+  "cat": "mat"
+ },
+ {
+  "q": "Vilket år inträffade kärnkraftsolyckan i Tjernobyl?",
+  "options": [
+   "1986",
+   "1979",
+   "1991",
+   "1982"
+  ],
+  "answer": 0,
+  "why": "Reaktorolyckan i Tjernobyl inträffade den 26 april 1986. Utanför Sovjetunionen upptäcktes strålningen först vid Forsmarks kärnkraftverk.",
+  "source": "https://sv.wikipedia.org/wiki/Tjernobylolyckan",
+  "cat": "historia"
+ },
+ {
+  "q": "Vad kallas björnens vinterbostad?",
+  "options": [
+   "Ide",
+   "Lya",
+   "Gryt",
+   "Rede"
+  ],
+  "answer": 0,
+  "why": "Björnen övervintrar i ett ide. Räven bor i lya och grävlingen i gryt.",
+  "source": "https://sv.wikipedia.org/wiki/Brunbj%C3%B6rn",
+  "cat": "natur"
+ }
+]

@@ -635,7 +635,7 @@ test('every JSON-LD block parses and only carries absolute URLs', () => {
       blocks++;
     }
   }
-  assert.strictEqual(blocks, 27, 'twelve games + homepage + thirteen articles + korsordshjälp');
+  assert.strictEqual(blocks, 28, 'thirteen games + homepage + thirteen articles + korsordshjälp');
 });
 
 // ------------------------------------------------------------------ 2048 ---
@@ -1554,4 +1554,113 @@ test('dagens ord answers "wordle på svenska" in the description and a section, 
   assert.match(desc, /Wordle på svenska/);
   assert.match(page, /<h2>Wordle på svenska<\/h2>/);
   assert.doesNotMatch(title, /Wordle/);
+});
+
+// ------------------------------------------------------------ frågesport ---
+
+const Quiz = require(path.join(ROOT, 'site/assets/fragesport-core.js'));
+const fakeBank = (n) => Array.from({ length: n }, (_, i) => ({
+  q: 'Q' + i, options: ['rätt' + i, 'fel a' + i, 'fel b' + i, 'fel c' + i], answer: 0, why: 'w', source: 'https://x', cat: 'natur',
+}));
+
+test('frågesport: the date is Swedish', () => {
+  assert.strictEqual(Quiz.swedishDate(new Date('2026-12-21T23:30:00Z')), '2026-12-22');
+  assert.strictEqual(Quiz.swedishDate(new Date('2026-12-21T22:59:00Z')), '2026-12-21');
+});
+
+test('frågesport: day N takes questions 5N..5N+4 and wraps', () => {
+  const bank = fakeBank(23);
+  const t = (d) => Quiz.today(bank, d, '2026-12-21');
+  assert.deepStrictEqual(t('2026-12-21').questions.map((x) => x.q), ['Q0', 'Q1', 'Q2', 'Q3', 'Q4']);
+  assert.strictEqual(t('2026-12-21').no, 1);
+  assert.deepStrictEqual(t('2026-12-22').questions.map((x) => x.q), ['Q5', 'Q6', 'Q7', 'Q8', 'Q9']);
+  assert.deepStrictEqual(t('2026-12-25').questions.map((x) => x.q), ['Q0', 'Q1', 'Q2', 'Q3', 'Q4']);
+  assert.strictEqual(Quiz.dayNumber('2026-12-20', '2026-12-21'), -1);
+});
+
+test('frågesport: options are shuffled per date but the answer follows its text', () => {
+  const bank = fakeBank(300);
+  let moved = false;
+  for (let d = 0; d < 60; d++) {
+    const date = new Date(Date.UTC(2026, 11, 21 + d)).toISOString().slice(0, 10);
+    const { questions } = Quiz.today(bank, date, '2026-12-21');
+    for (const x of questions) {
+      const i = +x.q.slice(1);
+      assert.strictEqual(x.options[x.answer], 'rätt' + i, date);
+      assert.deepStrictEqual([...x.options].sort(), [...bank[i].options].sort());
+      if (x.answer !== 0) moved = true;
+    }
+    assert.deepStrictEqual(Quiz.today(bank, date, '2026-12-21'), Quiz.today(bank, date, '2026-12-21'));
+  }
+  assert.ok(moved, 'correct option never moved');
+  assert.strictEqual(bank[0].answer, 0, 'the bank itself must not be mutated');
+});
+
+test('frågesport: the share text carries score and marks, never an answer', () => {
+  const s = Quiz.shareText(3, [true, false, true, true, false]);
+  assert.match(s, /#3/);
+  assert.match(s, /3\/5/);
+  assert.match(s, /✅❌✅✅❌/);
+  assert.doesNotMatch(s, /rätt|fel/);
+});
+
+const CATS = new Set(['geografi', 'historia', 'natur', 'språk', 'kultur', 'vetenskap', 'sport', 'mat', 'sverige']);
+const quizBank = () => JSON.parse(fs.readFileSync(path.join(ROOT, 'site/data/fragesport.json'), 'utf8'));
+
+test('frågesport bank: every record is complete', () => {
+  quizBank().forEach((r, i) => {
+    const at = `#${i} ${r.q}`;
+    assert.ok(typeof r.q === 'string' && r.q.trim().endsWith('?'), at);
+    assert.ok(Array.isArray(r.options) && r.options.length === 4, at);
+    assert.ok(r.options.every((o) => typeof o === 'string' && o.trim()), at);
+    assert.strictEqual(new Set(r.options.map((o) => o.toLowerCase())).size, 4, `${at}: duplicate option`);
+    assert.ok(Number.isInteger(r.answer) && r.answer >= 0 && r.answer <= 3, at);
+    assert.ok(typeof r.why === 'string' && r.why.trim().length > 10, at);
+    assert.match(r.source, /^https:\/\//, at);
+    assert.ok(CATS.has(r.cat), `${at}: category ${r.cat}`);
+  });
+});
+
+test('frågesport bank: no duplicates and no give-aways', () => {
+  const bank = quizBank();
+  const seen = new Set();
+  for (const r of bank) {
+    const k = r.q.toLowerCase();
+    assert.ok(!seen.has(k), `duplicate question: ${r.q}`);
+    seen.add(k);
+    const a = r.options[r.answer].toLowerCase();
+    if (a.length >= 4) assert.ok(!k.includes(a), `question gives away its answer: ${r.q}`);
+  }
+});
+
+test('frågesport bank: whole days and a category mix', () => {
+  const bank = quizBank();
+  assert.strictEqual(bank.length % 5, 0, `${bank.length} questions is not whole days`);
+  for (let d = 0; d < bank.length / 5; d++) {
+    const counts = {};
+    for (const r of bank.slice(d * 5, d * 5 + 5)) counts[r.cat] = (counts[r.cat] || 0) + 1;
+    assert.ok(Object.values(counts).every((n) => n <= 2), `day ${d}: ${JSON.stringify(counts)}`);
+  }
+});
+
+test('frågesport page aims at "frågesport" and links in', () => {
+  execFileSync('python3', [path.join(ROOT, 'tools/build.py')], { cwd: ROOT, stdio: 'pipe' });
+  const { page, title, desc, h1 } = builtPage('fragesport');
+  assert.match(title, /frågesport/i);
+  assert.match(h1, /frågesport/i);
+  assert.ok(title.length <= 70 && desc.length >= 70 && desc.length <= 160, `${title.length} / ${desc.length}`);
+  assert.match(page, /<h2>Vanliga frågor<\/h2>/);
+  assert.match(page, /src="\/assets\/fragesport-core\.js"/);
+  for (const from of ['index.html', 'spel/index.html'])
+    assert.match(fs.readFileSync(path.join(ROOT, 'dist', from), 'utf8'), /href="\/fragesport\/"/, from);
+  const words = page.match(/<main[\s\S]*<\/main>/)[0].replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean);
+  assert.ok(words.length >= 600, `only ${words.length} words`);
+});
+
+test('frågesport: a saved day from yesterday cannot leak into today', () => {
+  const old = { date: '2026-12-18', picks: [0, 1, 2, 3, 0], done: true, played: 4, best: 4 };
+  assert.deepStrictEqual(Quiz.forDate(old, '2026-12-19'), { played: 4, best: 4 });
+  const same = { date: '2026-12-19', picks: [0, null, null, null, null], played: 4, best: 4 };
+  assert.deepStrictEqual(Quiz.forDate(same, '2026-12-19'), same);
+  assert.deepStrictEqual(Quiz.forDate(null, '2026-12-19'), {});
 });

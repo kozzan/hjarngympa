@@ -733,3 +733,29 @@
 @media (min-width: 760px) {
   .kclues { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---------- Dagens frågesport ---------- */
+
+.qcard { max-width: 560px; margin: 0 auto 32px; display: grid; gap: 20px; }
+.qtext { font: 600 clamp(21px, 5vw, 26px)/1.3 var(--serif, Georgia, serif); margin: 0; }
+.qopts { display: grid; gap: 12px; }
+.qopt {
+  position: relative; min-height: 56px; padding: 12px 48px 12px 20px;
+  text-align: left; font: 500 19px/1.3 var(--sans);
+  background: var(--surface); color: var(--ink);
+  border: 2px solid var(--line); border-radius: var(--r-tile, 10px); cursor: pointer;
+}
+.qopt:not(:disabled):hover { border-color: var(--accent); }
+.qopt:disabled { cursor: default; opacity: 1; }
+/* Colour is never the only signal: right and wrong carry a mark too. */
+.qopt.right { background: var(--ok-soft); border-color: var(--ok); }
+.qopt.wrong { background: var(--error-fill); border-color: var(--error-border); }
+.qopt.right::after, .qopt.wrong::after { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-weight: 700; font-size: 22px; }
+.qopt.right::after { content: '✓'; color: var(--ok); }
+.qopt.wrong::after { content: '×'; color: var(--error); }
+.qwhy { border-left: 4px solid var(--line); padding-left: 16px; font-size: 19px; text-align: left; }
+.qwhy p { margin: 0 0 8px; }
+.qverdict { font-weight: 700; }
+.qverdict.right { color: var(--ok); }
+.qverdict.wrong { color: var(--error); }
+.qsrc { font-size: 17px; }
