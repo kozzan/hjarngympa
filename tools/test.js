@@ -570,6 +570,21 @@ test('dagens ord lists past answers exactly as the game picked them, never today
   assert.ok(!page.includes('<!--past-words-->'), 'placeholder left unreplaced');
 });
 
+test('ordle lists past answers exactly as the game picked them, never today', () => {
+  execFileSync('python3', [path.join(ROOT, 'tools/build.py')], {
+    cwd: ROOT, env: { ...process.env, TODAY: '2027-01-10' }, stdio: 'pipe',
+  });
+  const page = fs.readFileSync(path.join(ROOT, 'dist/ordle/index.html'), 'utf8');
+  const list = page.match(/<ul class="past-words">([\s\S]*?)<\/ul>/)[1];
+  const answers = data('words6.txt');
+  const pick = (d) => answers[WordGame.puzzleIndex(d, Date.UTC(2026, 11, 18)) % answers.length].toUpperCase();
+  assert.match(list, new RegExp(`9 januari: <a [^>]+><strong>${pick(new Date(2027, 0, 9))}</strong>`));
+  assert.match(list, new RegExp(`3 januari: <a [^>]+><strong>${pick(new Date(2027, 0, 3))}</strong>`));
+  assert.ok(!list.includes(`<strong>${pick(new Date(2027, 0, 10))}</strong>`), 'today\'s answer leaked');
+  assert.ok(!page.includes('<!--past-words-6-->'), 'placeholder left unreplaced');
+  assert.match(page, /data-cols="6" data-epoch="2026-12-18"/, 'board epoch must match ORDLE_EPOCH in build.py');
+});
+
 test('every JSON-LD block parses and only carries absolute URLs', () => {
   // A trailing comma here is invisible until Search Console rejects the page
   // weeks later, so parse the built output with a real parser.
@@ -610,7 +625,7 @@ test('every JSON-LD block parses and only carries absolute URLs', () => {
       blocks++;
     }
   }
-  assert.strictEqual(blocks, 26, 'eleven games + homepage + thirteen articles + korsordshjälp');
+  assert.strictEqual(blocks, 27, 'twelve games + homepage + thirteen articles + korsordshjälp');
 });
 
 // ------------------------------------------------------------------ 2048 ---
@@ -1509,6 +1524,20 @@ test('kungen targets "kungen patiens" in title, H1 and description', () => {
   assert.ok(title.length <= 70 && desc.length >= 70 && desc.length <= 160, `${title.length} / ${desc.length}`);
 });
 
+test('ordle page aims at "ordle", plays six letters, and links both ways with dagens ord', () => {
+  execFileSync('python3', [path.join(ROOT, 'tools/build.py')], { cwd: ROOT, stdio: 'pipe' });
+  const { page, title, desc, h1 } = builtPage('ordle');
+  assert.match(title, /ordle/i);
+  assert.match(h1, /ordle/i);
+  assert.ok(title.length <= 70 && desc.length >= 70 && desc.length <= 160, `${title.length} / ${desc.length}`);
+  assert.match(page, /<div id="board" data-cols="6"/);
+  assert.match(page, /<h2>Vanliga frågor<\/h2>/);
+  assert.match(page, /href="\/dagens-ord\/"/);
+  for (const from of ['index.html', 'spel/index.html', 'dagens-ord/index.html'])
+    assert.match(fs.readFileSync(path.join(ROOT, 'dist', from), 'utf8'), /href="\/ordle\/"/, from);
+  const words = page.match(/<main[\s\S]*<\/main>/)[0].replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean);
+  assert.ok(words.length >= 600, `only ${words.length} words`);
+});
 test('dagens ord answers "wordle på svenska" in the description and a section, without touching the title under test', () => {
   execFileSync('python3', [path.join(ROOT, 'tools/build.py')], { cwd: ROOT, stdio: 'pipe' });
   const { page, title, desc } = builtPage('dagens-ord');
