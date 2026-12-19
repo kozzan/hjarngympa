@@ -110,6 +110,22 @@ test('daily answers are unique and cover at least two years', () => {
   assert.ok(answers.length > 730, `only ${answers.length} answers`);
 });
 
+test('ordle: every 6-letter answer is six lowercase Swedish letters and an accepted guess', () => {
+  const answers = data('words6.txt');
+  assert.deepStrictEqual(answers.filter((w) => !/^[a-zåäö]{6}$/.test(w)), []);
+  const valid = new Set(data('words6all.txt'));
+  assert.deepStrictEqual(answers.filter((w) => !valid.has(w)), [], 'answer would be rejected as a guess');
+});
+
+test('ordle: answers are unique, cover two years, and are shuffled rather than ranked', () => {
+  const answers = data('words6.txt');
+  assert.strictEqual(new Set(answers).size, answers.length, 'duplicate answer');
+  assert.ok(answers.length >= 730, `only ${answers.length} answers`);
+  // Frequency order would make tomorrow's word simply the next most common one.
+  assert.ok(!['mycket', 'därför', 'själva'].every((w) => answers.slice(0, 15).includes(w)), 'list looks frequency-ranked');
+  assert.notDeepStrictEqual(answers, [...answers].sort(), 'list is alphabetical');
+});
+
 // The start-word article quotes figures computed from these two lists. If a
 // regeneration drops a word it recommends, the article starts lying.
 test('words the start-word article recommends are still valid guesses', () => {
